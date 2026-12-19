@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Переместить в другую панель",
+  "drag.command.splitRow": "Переместить вкладку в новую панель рядом",
+  "drag.command.splitColumn": "Переместить вкладку в новую панель снизу",
+  "drag.done.right": "{title} открыта в правой панели",
+  "drag.done.bottom": "{title} открыта в нижней панели",
+  "drag.done.left": "{title} открыта в левой панели",
+  "drag.done.top": "{title} открыта в верхней панели",
+  "drag.done.moved": "{title} перемещена в другую панель",
+  "drag.preview.row": "Разделить рядом",
+  "drag.preview.column": "Разделить друг под другом",
+  "drag.preview.move": "Переместить в эту панель",
+  "drag.preview.hint": "Отпустите у края, чтобы разделить",
+  "drag.onlyTab": "Откройте ещё одну заметку, чтобы разделить с этой",
+  "drag.splitNeedsWide": "Для разделения нужно окно пошире",
+  "drag.link.hint": "Отпустите в заметке, чтобы вставить ссылку",
+  "drag.link.plain": "Здесь ссылка осталась бы обычным текстом",
+  "drag.link.self": "Заметка не может ссылаться на себя",
+  "drag.link.moved": "Заметка тем временем изменилась. Отпустите ещё раз.",
+  "drag.link.menu": "Вставить ссылку в открытую заметку",
+  "drag.sheet.place": "{title}, {n} из {size}"
+}
