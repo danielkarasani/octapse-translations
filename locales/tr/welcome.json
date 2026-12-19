@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Hâlâ izin yok. İzin ayarlarında Octapse için “Tüm dosyalara erişim”i aç, sonra yeniden denetle.",
+  "welcome.problem": "Bu klasör açılamadı",
+  "welcome.problemOpen": "“{name}” açılamadı",
+  "welcome.problemHelp": "Devam etmek için başka bir klasör seç. Notların değişmez.",
+  "welcome.problemListed": "Klasör taşındıysa ya da silindiyse şimdi nerede olduğunu seç ya da aşağıdaki listeden kaldır. Notların değişmez.",
+  "welcome.forget": "Listeden kaldır",
+  "welcome.notFound": "Klasör bulunamadı",
+  "welcome.rowFailed": "Açılamadı"
+}

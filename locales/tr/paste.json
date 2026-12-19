@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} resim dışarıda bırakıldı: yalnızca web adresi olan resimler yapıştırılır.",
+  "paste.picturesLeftOut.one": "1 resim dışarıda bırakıldı: yalnızca web adresi olan resimler yapıştırılır.",
+  "fold.fold": "Katla: “{title}”",
+  "fold.unfold": "Aç: “{title}”",
+  "fold.all": "Tümünü katla",
+  "fold.unfoldAll": "Tümünü aç",
+  "fold.nothingToFold": "Bu notta katlanan bir şey yok: altında metin olan başlıklar, iç içe satırlı liste öğeleri ve katlama işaretli vurgu kutuları katlanır.",
+  "fold.nothingFolded": "Bu notta katlı bir şey yok.",
+  "fold.allFolded": "Bu notta katlanabilen her şey katlı."
+}

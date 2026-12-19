@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "şu an açık",
+  "vaults.another": "Başka bir klasör aç…",
+  "vaults.private": "Özel not klasörü",
+  "vaults.privateHint": "Uygulamanın içinde, paylaşılmaz",
+  "vaults.opening": "Açılıyor: {name}…",
+  "vaults.cannotOpen": "Açılamıyor: {error}",
+  "vaults.opened": "Açıldı: {name} · {count} not",
+  "vaults.opened.one": "Açıldı: {name} · 1 not",
+  "vaults.where": "{place} · {count} not",
+  "vaults.where.one": "{place} · 1 not"
+}

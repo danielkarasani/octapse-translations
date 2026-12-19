@@ -1,0 +1,11 @@
+{
+  "hover.label": "Önizleme: {title}",
+  "hover.changed": "değişti: {date}",
+  "hover.open": "Aç",
+  "hover.create": "Not oluştur",
+  "hover.loading": "Önizleme yükleniyor",
+  "hover.more": "Not devam ediyor",
+  "hover.missing": "Bu adla henüz not yok",
+  "hover.ambiguous": "Birden çok notun adı bu",
+  "hover.attachment": "Bir dosya, not değil"
+}

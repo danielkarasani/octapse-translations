@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Bağla",
+  "mentions.linkLabel": "Bu anmayı bağla: {title}, satır {line}",
+  "mentions.linking": "Bağlanıyor…",
+  "mentions.notLinkable": "Tablo içinde bağlanamaz: takma ad gerekir",
+  "mentions.linkAll": "Her notta ilkini bağla",
+  "mentions.linkAllTitle": "Her notta ilk anma bağlansın mı?",
+  "mentions.linkAllText": "Listenin gösterdiği her nottan, en fazla 500 not, şu nota bağlantı eklenir: {title}. Diğer anmalar düz metin kalır. Geri alabilirsin.",
+  "mentions.linkAllFiltered": "Listenin gösterdiği her nottan, en fazla 500 not, şu nota bağlantı eklenir: {title} (süzgeç: {filter}). Diğer anmalar düz metin kalır. Geri alabilirsin.",
+  "mentions.cancel": "Vazgeç",
+  "mentions.confirm": "Bağla",
+  "mentions.linked": "Bağlandı: {title}",
+  "mentions.linkedAll": "{count} not bağlandı",
+  "mentions.linkedOne": "1 not bağlandı",
+  "mentions.skipped": "{count} not olduğu gibi bırakıldı: bu arada değişti ya da okunamadı",
+  "mentions.skipped.one": "{count} not olduğu gibi bırakıldı: bu arada değişti ya da okunamadı",
+  "mentions.changed": "Bu not değişti; liste güncellendi",
+  "mentions.noneLinked": "Hiçbiri bağlanmadı: notlar değişti ya da okunamadı; liste güncellendi",
+  "mentions.next": "Sonraki 500’ü bağla",
+  "mentions.notReady": "Dizin hâlâ notları okuyor; biraz sonra yeniden dene"
+}

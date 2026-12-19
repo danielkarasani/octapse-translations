@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Odak modu",
+  "focus.on": "Odak modu açık",
+  "focus.off": "Odak modu kapalı",
+  "focus.leave": "Odaktan çık",
+  "calmSettings.section": "Odak ve sakinlik",
+  "calmSettings.help": "Dikkatin kolay dağılıyorsa bu seçenekler yardımcı olur.",
+  "calmSettings.focusHint": "Notun çevresindeki yan panelleri gizler. Notun ⋯ menüsü, komut paleti ve klavyede F11 de bunu açıp kapatır.",
+  "calmSettings.hideToolbar": "Araç çubuğunu da gizle",
+  "calmSettings.counters": "Sayaçları ve rozetleri gizle",
+  "calmSettings.countersHint": "Listenin üstündeki not sayısını, etiket ağacındaki ve geri bağlantı başlıklarındaki sayıları gizler. Arama sonuçları ve sözcük sayısı kalır.",
+  "calmSettings.motion": "Azaltılmış hareket",
+  "calmSettings.motion.system": "Sistemi izle",
+  "calmSettings.motion.reduce": "Açık",
+  "calmSettings.motion.full": "Kapalı",
+  "calmSettings.overdue": "Geciken görevleri sakin göster",
+  "calmSettings.overdueHint": "Gecikmiş tarih yazı rengini korur ve kırmızıya dönmek yerine “gecikti” der."
+}

@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Yaparak öğren",
+  "tour.offer.body": "Alıştırma notlarıyla dört kısa adım, yaklaşık üç dakika. Kendi notlarına dokunulmaz.",
+  "tour.offer.start": "Göster",
+  "tour.offer.later": "Şimdi değil",
+  "tour.help.start": "Öğreticiyi başlat",
+  "tour.help.continue": "Öğreticiye devam et (adım {n} / {total})",
+  "tour.help.again": "Yeniden başla",
+  "tour.help.remove": "Alıştırma notlarını kaldır",
+  "hint.gotIt": "Anladım",
+  "hint.welcome.openFolder": "Markdown notların zaten var mı? Klasörünü seç: Octapse dosyaları olduğu yerde kullanır ve sen düzenleyene kadar hiçbir şeyi değiştirmez.",
+  "hint.export.first": "Dışa aktarma bir kopya yapar. Notun olduğu gibi kalır; “bağlı notlarla” bağlandığı notları da kopyalar.",
+  "hint.sync.first": "Eşitleme, bu not klasörünü seçtiğin bir WebDAV sunucusuna, örneğin Nextcloud’a kopyalar. Başlat’a basana kadar bu cihazdan hiçbir şey çıkmaz.",
+  "settings.tourHints": "Öğretici ipuçları",
+  "settings.tourHints.note": "Birkaç özelliği ilk açışında kısa bir ipucu."
+}

@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Sabitlenenler",
+  "start.recent": "Son açılanlar",
+  "start.noPins": "Burada tutmak için bir notu menüsünden sabitle.",
+  "start.noRecent": "Açtığın notlar burada görünür.",
+  "start.yesterday": "Dün",
+  "pins.pin": "Başlangıç sayfasına sabitle",
+  "pins.unpin": "Sabitlemeyi kaldır",
+  "pins.pinned": "Başlangıç sayfasına sabitlendi",
+  "pins.unpinned": "Sabitleme kaldırıldı"
+}

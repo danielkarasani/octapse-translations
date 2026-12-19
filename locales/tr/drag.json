@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Diğer bölmeye taşı",
+  "drag.command.splitRow": "Sekmeyi yan yana yeni bir bölmeye taşı",
+  "drag.command.splitColumn": "Sekmeyi alt alta yeni bir bölmeye taşı",
+  "drag.done.right": "{title} sağ bölmede açıldı",
+  "drag.done.bottom": "{title} alt bölmede açıldı",
+  "drag.done.left": "{title} sol bölmede açıldı",
+  "drag.done.top": "{title} üst bölmede açıldı",
+  "drag.done.moved": "{title} diğer bölmeye taşındı",
+  "drag.preview.row": "Yan yana böl",
+  "drag.preview.column": "Alt alta böl",
+  "drag.preview.move": "Bu bölmeye taşı",
+  "drag.preview.hint": "Bölmek için bir kenara bırak",
+  "drag.onlyTab": "Bununla bölmek için başka bir not aç",
+  "drag.splitNeedsWide": "Bölmek için daha geniş bir pencere gerekir",
+  "drag.link.hint": "Bağlamak için bir nota bırak",
+  "drag.link.plain": "Burada bağlantı düz metin kalırdı",
+  "drag.link.self": "Bir not kendine bağlanamaz",
+  "drag.link.moved": "Not bu arada değişti. Yeniden bırak.",
+  "drag.link.menu": "Açık nota bağlantı ekle",
+  "drag.sheet.place": "{title}, {n} / {size}"
+}
