@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Immer na nöd erlaubt. Schalt i de Bewilligigsiistellige «Zuegriff uf alli Dateie» für Octapse a und prüef nomal.",
+  "welcome.problem": "Dä Ordner het nöd chöne göffnet werde",
+  "welcome.problemOpen": "«{name}» het nöd chöne göffnet werde",
+  "welcome.problemHelp": "Wähl en anderen Ordner, zum wiiter z mache. Dini Notize wärded nöd gänderet.",
+  "welcome.problemListed": "Wenn dä Ordner verschobe oder glöscht worde isch, wähl, wo er jetzt isch, oder entfern en us de Liste unde. Dini Notize wärded nöd gänderet.",
+  "welcome.forget": "Us de Liste entferne",
+  "welcome.notFound": "Ordner nöd gfunde",
+  "welcome.rowFailed": "Het nöd chöne göffnet werde"
+}

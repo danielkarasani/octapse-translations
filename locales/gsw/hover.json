@@ -1,0 +1,11 @@
+{
+  "hover.label": "Vorschau vo {title}",
+  "hover.changed": "gänderet {date}",
+  "hover.open": "Öffne",
+  "hover.create": "Notiz aalegge",
+  "hover.loading": "D Vorschau wird glade",
+  "hover.more": "D Notiz gaht wiiter",
+  "hover.missing": "No kei Notiz mit dem Name",
+  "hover.ambiguous": "Mehreri Notize heissed so",
+  "hover.attachment": "E Datei, kei Notiz"
+}
