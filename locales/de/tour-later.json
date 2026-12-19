@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Lernen durch Ausprobieren",
+  "tour.offer.body": "Vier kurze Schritte mit Übungsnotizen, etwa drei Minuten. Deine eigenen Notizen bleiben unberührt.",
+  "tour.offer.start": "Zeig es mir",
+  "tour.offer.later": "Nicht jetzt",
+  "tour.help.start": "Tutorial starten",
+  "tour.help.continue": "Tutorial fortsetzen (Schritt {n} von {total})",
+  "tour.help.again": "Neu starten",
+  "tour.help.remove": "Übungsnotizen entfernen",
+  "hint.gotIt": "Verstanden",
+  "hint.welcome.openFolder": "Du hast schon Notizen in Markdown? Wähle ihren Ordner: Octapse nutzt die Dateien dort, wo sie liegen, und ändert nichts, bis du etwas bearbeitest.",
+  "hint.export.first": "Der Export erstellt eine Kopie. Deine Notiz bleibt unverändert; „mit verlinkten Notizen“ kopiert auch die Notizen, auf die sie verlinkt.",
+  "hint.sync.first": "Die Synchronisierung kopiert diesen Notizordner auf einen WebDAV-Server deiner Wahl, etwa Nextcloud. Nichts verlässt dieses Gerät, bevor du Start wählst.",
+  "settings.tourHints": "Tutorial-Hinweise",
+  "settings.tourHints.note": "Ein kurzer Tipp, wenn du einige Funktionen zum ersten Mal öffnest."
+}

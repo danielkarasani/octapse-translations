@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} Bilder wurden ausgelassen: Nur Bilder mit Webadresse werden eingefügt.",
+  "paste.picturesLeftOut.one": "1 Bild wurde ausgelassen: Nur Bilder mit Webadresse werden eingefügt.",
+  "fold.fold": "„{title}“ einklappen",
+  "fold.unfold": "„{title}“ ausklappen",
+  "fold.all": "Alles einklappen",
+  "fold.unfoldAll": "Alles ausklappen",
+  "fold.nothingToFold": "In dieser Notiz lässt sich nichts einklappen: nur Überschriften mit Text darunter, Listenpunkte mit eingerückten Zeilen und Callouts mit Einklappmarkierung.",
+  "fold.nothingFolded": "In dieser Notiz ist nichts eingeklappt.",
+  "fold.allFolded": "Alles Einklappbare in dieser Notiz ist eingeklappt."
+}

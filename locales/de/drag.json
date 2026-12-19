@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "In anderen Bereich verschieben",
+  "drag.command.splitRow": "Tab in neuen Bereich nebenan verschieben",
+  "drag.command.splitColumn": "Tab in neuen Bereich darunter verschieben",
+  "drag.done.right": "{title} im rechten Bereich geöffnet",
+  "drag.done.bottom": "{title} im unteren Bereich geöffnet",
+  "drag.done.left": "{title} im linken Bereich geöffnet",
+  "drag.done.top": "{title} im oberen Bereich geöffnet",
+  "drag.done.moved": "{title} in den anderen Bereich verschoben",
+  "drag.preview.row": "Nebeneinander teilen",
+  "drag.preview.column": "Untereinander teilen",
+  "drag.preview.move": "In diesen Bereich verschieben",
+  "drag.preview.hint": "Zum Teilen am Rand ablegen",
+  "drag.onlyTab": "Öffne eine weitere Notiz, um die Ansicht mit dieser zu teilen",
+  "drag.splitNeedsWide": "Zum Teilen ist ein breiteres Fenster nötig",
+  "drag.link.hint": "In einer Notiz ablegen, um zu verlinken",
+  "drag.link.plain": "Ein Link würde hier einfacher Text bleiben",
+  "drag.link.self": "Eine Notiz kann nicht auf sich selbst verlinken",
+  "drag.link.moved": "Die Notiz hat sich inzwischen geändert. Lege sie noch einmal ab.",
+  "drag.link.menu": "Link in geöffnete Notiz einfügen",
+  "drag.sheet.place": "{title}, {n} von {size}"
+}

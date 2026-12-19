@@ -1,0 +1,11 @@
+{
+  "hover.label": "Vorschau von {title}",
+  "hover.changed": "geändert {date}",
+  "hover.open": "Öffnen",
+  "hover.create": "Notiz erstellen",
+  "hover.loading": "Vorschau wird geladen",
+  "hover.more": "Die Notiz geht weiter",
+  "hover.missing": "Noch keine Notiz mit diesem Namen",
+  "hover.ambiguous": "Mehrere Notizen haben diesen Namen",
+  "hover.attachment": "Eine Datei, keine Notiz"
+}

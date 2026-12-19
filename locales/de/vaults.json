@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "jetzt geöffnet",
+  "vaults.another": "Anderen Ordner öffnen…",
+  "vaults.private": "Privater Notizordner",
+  "vaults.privateHint": "In der App, nicht geteilt",
+  "vaults.opening": "{name} wird geöffnet…",
+  "vaults.cannotOpen": "Öffnen nicht möglich: {error}",
+  "vaults.opened": "{name} geöffnet · {count} Notizen",
+  "vaults.opened.one": "{name} geöffnet · 1 Notiz",
+  "vaults.where": "{place} · {count} Notizen",
+  "vaults.where.one": "{place} · 1 Notiz"
+}

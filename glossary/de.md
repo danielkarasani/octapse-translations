@@ -45,3 +45,15 @@
 | Command palette | Befehlspalette | |
 | Quick switcher | Schnellwechsel | Opening a note by typing part of its name. |
 | Focus | Fokus | "Fokusmodus" for the mode. |
+
+## Further terms
+| English | Deutsch | Note |
+|---|---|---|
+| Theme | Design | A preset of it: "Farbschema". |
+| Pane | Bereich | |
+| Toolbar | Werkzeugleiste | |
+| Upcoming | Demnächst | The second list of the task view. |
+| Pin / Unpin | Anheften / Lösen | |
+| Split side by side / stacked | Nebeneinander / Untereinander teilen | |
+| Ranking | Ranking | Verb "ranken"; tiers are "Stufen". |
+| Trash | Papierkorb | |

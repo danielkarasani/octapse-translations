@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Verlinken",
+  "mentions.linkLabel": "Erwähnung in {title}, Zeile {line} verlinken",
+  "mentions.linking": "Wird verlinkt…",
+  "mentions.notLinkable": "In einer Tabelle nicht verlinkbar: Alias nötig",
+  "mentions.linkAll": "Erste Erwähnung je Notiz verlinken",
+  "mentions.linkAllTitle": "Erste Erwähnung in jeder Notiz verlinken?",
+  "mentions.linkAllText": "Verlinkt {title} in jeder Notiz der Liste, bis zu 500 Notizen. Weitere Erwähnungen bleiben einfacher Text. Du kannst das rückgängig machen.",
+  "mentions.linkAllFiltered": "Verlinkt {title} in jeder Notiz der Liste (Filter: {filter}), bis zu 500 Notizen. Weitere Erwähnungen bleiben einfacher Text. Du kannst das rückgängig machen.",
+  "mentions.cancel": "Abbrechen",
+  "mentions.confirm": "Verlinken",
+  "mentions.linked": "In {title} verlinkt",
+  "mentions.linkedAll": "{count} Notizen verlinkt",
+  "mentions.linkedOne": "1 Notiz verlinkt",
+  "mentions.skipped": "{count} Notizen blieben unverändert: zwischenzeitlich geändert oder nicht lesbar",
+  "mentions.skipped.one": "{count} Notiz blieb unverändert: zwischenzeitlich geändert oder nicht lesbar",
+  "mentions.changed": "Diese Notiz wurde geändert; die Liste ist aktualisiert",
+  "mentions.noneLinked": "Nichts verlinkt: Die Notizen wurden geändert oder ließen sich nicht lesen; die Liste ist aktualisiert",
+  "mentions.next": "Nächste 500 verlinken",
+  "mentions.notReady": "Der Index liest noch Notizen ein; versuche es gleich noch einmal"
+}

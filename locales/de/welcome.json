@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Weiterhin nicht erlaubt. Aktiviere in den Berechtigungseinstellungen „Zugriff auf alle Dateien“ für Octapse und prüfe dann erneut.",
+  "welcome.problem": "Dieser Ordner ließ sich nicht öffnen",
+  "welcome.problemOpen": "„{name}“ ließ sich nicht öffnen",
+  "welcome.problemHelp": "Wähle einen anderen Ordner, um fortzufahren. Deine Notizen bleiben unverändert.",
+  "welcome.problemListed": "Wurde der Ordner verschoben oder gelöscht, wähle seinen neuen Ort oder entferne ihn aus der Liste unten. Deine Notizen bleiben unverändert.",
+  "welcome.forget": "Aus Liste entfernen",
+  "welcome.notFound": "Ordner nicht gefunden",
+  "welcome.rowFailed": "Ließ sich nicht öffnen"
+}

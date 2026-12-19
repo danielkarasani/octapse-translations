@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Fokusmodus",
+  "focus.on": "Fokusmodus an",
+  "focus.off": "Fokusmodus aus",
+  "focus.leave": "Fokus verlassen",
+  "calmSettings.section": "Fokus und Ruhe",
+  "calmSettings.help": "Diese Optionen helfen, wenn du dich leicht ablenken lässt.",
+  "calmSettings.focusHint": "Blendet die Seitenpanels um die Notiz aus. Auch das ⋯-Menü der Notiz, die Befehlspalette und F11 auf einer Tastatur schalten ihn ein und aus.",
+  "calmSettings.hideToolbar": "Auch die Werkzeugleiste ausblenden",
+  "calmSettings.counters": "Zähler und Badges ausblenden",
+  "calmSettings.countersHint": "Blendet die Notizanzahl über der Liste sowie die Anzahlen im Tag-Baum und in den Überschriften der Rückverweise aus. Suchergebnisse und Wortzähler bleiben.",
+  "calmSettings.motion": "Reduzierte Bewegung",
+  "calmSettings.motion.system": "System folgen",
+  "calmSettings.motion.reduce": "An",
+  "calmSettings.motion.full": "Aus",
+  "calmSettings.overdue": "Überfällige Aufgaben ruhig anzeigen",
+  "calmSettings.overdueHint": "Ein überfälliges Datum behält die Textfarbe und zeigt „überfällig“, statt rot zu werden."
+}
