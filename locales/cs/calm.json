@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Režim soustředění",
+  "focus.on": "Režim soustředění zapnut",
+  "focus.off": "Režim soustředění vypnut",
+  "focus.leave": "Ukončit soustředění",
+  "calmSettings.section": "Soustředění a klid",
+  "calmSettings.help": "Tyto volby pomáhají, když tě snadno něco vyrušuje.",
+  "calmSettings.focusHint": "Skryje postranní panely kolem poznámky. Zapnout a vypnout ho lze také v nabídce ⋯ poznámky, v paletě a klávesou F11.",
+  "calmSettings.hideToolbar": "Skrýt i panel nástrojů",
+  "calmSettings.counters": "Skrýt počty a odznaky",
+  "calmSettings.countersHint": "Skryje počet poznámek nad seznamem, počty ve stromu štítků a v nadpisech zpětných odkazů. Výsledky hledání a počet slov zůstanou.",
+  "calmSettings.motion": "Omezit pohyb",
+  "calmSettings.motion.system": "Podle systému",
+  "calmSettings.motion.reduce": "Zapnuto",
+  "calmSettings.motion.full": "Vypnuto",
+  "calmSettings.overdue": "Klidně zobrazovat úkoly po termínu",
+  "calmSettings.overdueHint": "Datum po termínu si ponechá barvu textu a místo zčervenání uvede „po termínu“."
+}

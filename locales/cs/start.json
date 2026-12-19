@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Připnuté",
+  "start.recent": "Nedávné",
+  "start.noPins": "Připni poznámku z její nabídky a zůstane tady.",
+  "start.noRecent": "Zde se ukážou poznámky, které otevřeš.",
+  "start.yesterday": "Včera",
+  "pins.pin": "Připnout na úvodní stránku",
+  "pins.unpin": "Odepnout",
+  "pins.pinned": "Připnuto na úvodní stránku",
+  "pins.unpinned": "Odepnuto"
+}

@@ -1,0 +1,11 @@
+{
+  "hover.label": "Náhled: {title}",
+  "hover.changed": "změněno {date}",
+  "hover.open": "Otevřít",
+  "hover.create": "Vytvořit poznámku",
+  "hover.loading": "Načítání náhledu",
+  "hover.more": "Poznámka pokračuje",
+  "hover.missing": "Poznámka s tímto názvem zatím neexistuje",
+  "hover.ambiguous": "Tento název má několik poznámek",
+  "hover.attachment": "Soubor, ne poznámka"
+}

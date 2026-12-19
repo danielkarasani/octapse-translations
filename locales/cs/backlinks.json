@@ -1,0 +1,22 @@
+{
+  "mentions.link": "Odkázat",
+  "mentions.linkLabel": "Odkázat na tuto zmínku v {title}, řádek {line}",
+  "mentions.linking": "Vytvářím odkazy…",
+  "mentions.notLinkable": "V tabulce nelze odkázat: je potřeba alias",
+  "mentions.linkAll": "Odkázat první v každé poznámce",
+  "mentions.linkAllTitle": "Odkázat na první zmínku v každé poznámce?",
+  "mentions.linkAllText": "Vytvoří odkazy na {title} v každé poznámce, kterou seznam ukazuje, nejvýše v 500. Ostatní zmínky zůstanou prostým textem. Můžeš to vrátit zpět.",
+  "mentions.linkAllFiltered": "Vytvoří odkazy na {title} v každé poznámce, kterou seznam ukazuje (filtr: {filter}), nejvýše v 500. Ostatní zmínky zůstanou prostým textem. Můžeš to vrátit zpět.",
+  "mentions.cancel": "Zrušit",
+  "mentions.confirm": "Odkázat",
+  "mentions.linked": "Odkaz vytvořen v {title}",
+  "mentions.linkedAll": "Poznámek s odkazem: {count}",
+  "mentions.linkedOne": "Poznámek s odkazem: 1",
+  "mentions.skipped": "Poznámek ponechaných beze změny: {count}. Mezitím se změnily nebo je nelze přečíst",
+  "mentions.skipped.one": "Poznámka ponechaná beze změny: {count}. Mezitím se změnila nebo ji nelze přečíst",
+  "mentions.skipped.few": "Poznámky ponechané beze změny: {count}. Mezitím se změnily nebo je nelze přečíst",
+  "mentions.changed": "Poznámka se změnila; seznam je aktualizován",
+  "mentions.noneLinked": "Nic nebylo propojeno: poznámky se změnily nebo je nelze přečíst; seznam je aktualizován",
+  "mentions.next": "Odkázat dalších 500",
+  "mentions.notReady": "Index ještě načítá poznámky; zkus to za chvíli"
+}

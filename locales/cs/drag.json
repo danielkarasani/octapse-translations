@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Přesunout do druhého panelu",
+  "drag.command.splitRow": "Přesunout kartu do nového panelu vedle sebe",
+  "drag.command.splitColumn": "Přesunout kartu do nového panelu pod sebe",
+  "drag.done.right": "{title} otevřeno v pravém panelu",
+  "drag.done.bottom": "{title} otevřeno v dolním panelu",
+  "drag.done.left": "{title} otevřeno v levém panelu",
+  "drag.done.top": "{title} otevřeno v horním panelu",
+  "drag.done.moved": "{title} přesunuto do druhého panelu",
+  "drag.preview.row": "Rozdělit vedle sebe",
+  "drag.preview.column": "Rozdělit pod sebe",
+  "drag.preview.move": "Přesunout do tohoto panelu",
+  "drag.preview.hint": "Pusť na okraj pro rozdělení",
+  "drag.onlyTab": "Pro rozdělení otevři ještě jednu poznámku",
+  "drag.splitNeedsWide": "Rozdělení potřebuje širší okno",
+  "drag.link.hint": "Pusť do poznámky pro vytvoření odkazu",
+  "drag.link.plain": "Odkaz by zde zůstal prostým textem",
+  "drag.link.self": "Poznámka nemůže odkazovat sama na sebe",
+  "drag.link.moved": "Poznámka se mezitím změnila. Přetáhni ji znovu.",
+  "drag.link.menu": "Vložit odkaz do otevřené poznámky",
+  "drag.sheet.place": "{title}, {n} z {size}"
+}

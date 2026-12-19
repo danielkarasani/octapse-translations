@@ -36,5 +36,6 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | Spanish | `es` | first draft (AI), needs review by native speakers |
 | French | `fr` | first draft (AI), needs review by native speakers |
 | Turkish | `tr` | first draft (AI), needs review by native speakers |
+| Czech | `cs` | first draft (AI), needs review by native speakers |
 
 Any other language is welcome: see "Add a language" in `CONTRIBUTING.md`.

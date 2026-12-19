@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Stále nepovoleno. V nastavení oprávnění zapni pro Octapse „Přístup ke všem souborům“ a pak to zkontroluj znovu.",
+  "welcome.problem": "Tuto složku nelze otevřít",
+  "welcome.problemOpen": "„{name}“ nelze otevřít",
+  "welcome.problemHelp": "Pokračuj výběrem jiné složky. Tvé poznámky se nemění.",
+  "welcome.problemListed": "Pokud byla složka přesunuta nebo smazána, vyber, kde je nyní, nebo ji odeber ze seznamu níže. Tvé poznámky se nemění.",
+  "welcome.forget": "Odebrat ze seznamu",
+  "welcome.notFound": "Složka nenalezena",
+  "welcome.rowFailed": "Nelze otevřít"
+}

@@ -1,0 +1,12 @@
+{
+  "paste.picturesLeftOut": "Vynecháno obrázků: {count}. Vkládají se jen obrázky s webovou adresou.",
+  "paste.picturesLeftOut.one": "Vynechán 1 obrázek. Vkládají se jen obrázky s webovou adresou.",
+  "paste.picturesLeftOut.few": "Vynechány {count} obrázky. Vkládají se jen obrázky s webovou adresou.",
+  "fold.fold": "Sbalit „{title}“",
+  "fold.unfold": "Rozbalit „{title}“",
+  "fold.all": "Sbalit vše",
+  "fold.unfoldAll": "Rozbalit vše",
+  "fold.nothingToFold": "V této poznámce se nic nesbaluje: sbalit lze nadpisy s textem pod sebou, položky seznamu s vnořenými řádky a bloky s příznakem sbalení.",
+  "fold.nothingFolded": "V této poznámce nic není sbaleno.",
+  "fold.allFolded": "Vše, co se v této poznámce dá sbalit, je sbaleno."
+}

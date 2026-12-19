@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Nauč se to prakticky",
+  "tour.offer.body": "Čtyři krátké kroky s cvičnými poznámkami, asi tři minuty. Tvých vlastních poznámek se to nedotkne.",
+  "tour.offer.start": "Ukázat",
+  "tour.offer.later": "Teď ne",
+  "tour.help.start": "Spustit výuku",
+  "tour.help.continue": "Pokračovat ve výuce (krok {n} z {total})",
+  "tour.help.again": "Začít znovu",
+  "tour.help.remove": "Odebrat cvičné poznámky",
+  "hint.gotIt": "Rozumím",
+  "hint.welcome.openFolder": "Už máš poznámky v Markdownu? Vyber jejich složku: Octapse použije soubory tam, kde jsou, a nic nezmění, dokud je neupravíš.",
+  "hint.export.first": "Export vytvoří kopii. Poznámka zůstane, jak je; volba „s propojenými poznámkami“ zkopíruje i poznámky, na které odkazuje.",
+  "hint.sync.first": "Synchronizace zkopíruje toto úložiště na server WebDAV, který vybereš, například Nextcloud. Nic neopustí toto zařízení, dokud nestiskneš Start.",
+  "settings.tourHints": "Nápovědy z výuky",
+  "settings.tourHints.note": "Krátká rada při prvním otevření několika funkcí."
+}

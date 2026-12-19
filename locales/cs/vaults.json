@@ -1,0 +1,14 @@
+{
+  "vaults.openNow": "právě otevřeno",
+  "vaults.another": "Otevřít jinou složku…",
+  "vaults.private": "Soukromé úložiště",
+  "vaults.privateHint": "Uvnitř aplikace, nesdíleno",
+  "vaults.opening": "Otevírání {name}…",
+  "vaults.cannotOpen": "Nelze otevřít: {error}",
+  "vaults.opened": "Otevřeno {name} · {count} poznámek",
+  "vaults.opened.one": "Otevřeno {name} · 1 poznámka",
+  "vaults.opened.few": "Otevřeno {name} · {count} poznámky",
+  "vaults.where": "{place} · {count} poznámek",
+  "vaults.where.one": "{place} · 1 poznámka",
+  "vaults.where.few": "{place} · {count} poznámky"
+}
