@@ -11,7 +11,7 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | `source/en/` | The English source texts, one JSON file per area of the app (`files.json`, `tasks.json`, …). Exported from the app; never edit them here, they are overwritten on the next export. |
 | `locales/<language>/` | One translation per language, with the same files and the same keys as `source/en/`. `<language>` is a BCP 47 code: `de`, `it`, `pt-BR`. |
 | `glossary/` | How the app's terms are translated in each language. Read it before translating. |
-| `tools/` | Scripts: `export.mjs` writes `source/en/` from the app; `check.mjs <language>` checks a translation (unknown keys, broken JSON, changed placeholders) and prints its coverage. Run with Node, no installation. |
+| `tools/` | Scripts: `export.mjs` writes `source/en/` from the app; `check.mjs <language>` checks a translation (unknown keys, broken JSON, changed placeholders, plural forms) and prints its coverage; `check.mjs --complete <language>` also reports every missing key and every CLDR plural form the language needs. Run with Node, no installation. |
 | `STYLE.md` | Rules for every language: placeholders, plurals, tone, what stays English. |
 | `CONTRIBUTING.md` | How to fix a text, add a language and review a change. |
 
