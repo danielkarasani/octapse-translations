@@ -1,0 +1,11 @@
+{
+  "hover.label": "{title} のプレビュー",
+  "hover.changed": "{date} に変更",
+  "hover.open": "開く",
+  "hover.create": "ノートを作成",
+  "hover.loading": "プレビューを読み込み中",
+  "hover.more": "ノートはこの先も続きます",
+  "hover.missing": "この名前のノートはまだありません",
+  "hover.ambiguous": "この名前のノートが複数あります",
+  "hover.attachment": "ノートではなく、ファイルです"
+}

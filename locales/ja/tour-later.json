@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "操作しながら覚える",
+  "tour.offer.body": "練習用ノートを使った4つの短いステップです。所要時間は約3分。自分のノートには触れません。",
+  "tour.offer.start": "見てみる",
+  "tour.offer.later": "今はしない",
+  "tour.help.start": "チュートリアルを始める",
+  "tour.help.continue": "チュートリアルを続ける（ステップ {n} / {total}）",
+  "tour.help.again": "最初からやり直す",
+  "tour.help.remove": "練習用ノートを削除",
+  "hint.gotIt": "わかりました",
+  "hint.welcome.openFolder": "すでに Markdown のノートがありますか？そのフォルダを選んでください。Octapse はファイルをそのままの場所で使い、編集するまで何も変更しません。",
+  "hint.export.first": "書き出しはコピーを作ります。ノートはそのまま残ります。「つながったノートも含める」を選ぶと、リンク先のノートもコピーされます。",
+  "hint.sync.first": "同期は、このノートフォルダを、Nextcloud などの選んだ WebDAV サーバーにコピーします。開始を押すまで、この端末から何も送信されません。",
+  "settings.tourHints": "チュートリアルのヒント",
+  "settings.tourHints.note": "いくつかの機能を初めて開いたときに、短いヒントが表示されます。"
+}

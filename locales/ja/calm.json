@@ -1,0 +1,18 @@
+{
+  "focus.menu": "フォーカスモード",
+  "focus.on": "フォーカスモード オン",
+  "focus.off": "フォーカスモード オフ",
+  "focus.leave": "フォーカスを終了",
+  "calmSettings.section": "フォーカスと落ち着き",
+  "calmSettings.help": "気が散りやすいときに役立つオプションです。",
+  "calmSettings.focusHint": "ノートの周りのサイドパネルを隠します。ノートの ⋯ メニュー、パレット、キーボードの F11 でもオンとオフを切り替えられます。",
+  "calmSettings.hideToolbar": "ツールバーも隠す",
+  "calmSettings.counters": "カウンターとバッジを隠す",
+  "calmSettings.countersHint": "一覧の上のノート数、タグツリーの件数、バックリンクの見出しの件数を隠します。検索結果と文字数は表示されたままです。",
+  "calmSettings.motion": "動きを抑える",
+  "calmSettings.motion.system": "システムに合わせる",
+  "calmSettings.motion.reduce": "オン",
+  "calmSettings.motion.full": "オフ",
+  "calmSettings.overdue": "期限切れのタスクを穏やかに表示",
+  "calmSettings.overdueHint": "期限切れの日付は赤くならず、文字色のまま「期限切れ」と表示されます。"
+}

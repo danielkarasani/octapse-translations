@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "もう一方のペインへ移動",
+  "drag.command.splitRow": "タブを新しいペインへ左右に並べて移動",
+  "drag.command.splitColumn": "タブを新しいペインへ上下に並べて移動",
+  "drag.done.right": "{title} を右のペインで開きました",
+  "drag.done.bottom": "{title} を下のペインで開きました",
+  "drag.done.left": "{title} を左のペインで開きました",
+  "drag.done.top": "{title} を上のペインで開きました",
+  "drag.done.moved": "{title} をもう一方のペインへ移動しました",
+  "drag.preview.row": "左右に分割",
+  "drag.preview.column": "上下に分割",
+  "drag.preview.move": "このペインへ移動",
+  "drag.preview.hint": "端にドロップして分割",
+  "drag.onlyTab": "分割するには、別のノートを開いてください",
+  "drag.splitNeedsWide": "分割にはウィンドウの幅が必要です",
+  "drag.link.hint": "ノートにドロップしてリンクを作成",
+  "drag.link.plain": "ここではリンクにならず、テキストのままです",
+  "drag.link.self": "ノート自身へはリンクできません",
+  "drag.link.moved": "その間にノートが変更されました。もう一度ドロップしてください。",
+  "drag.link.menu": "開いているノートにリンクを挿入",
+  "drag.sheet.place": "{title}、{n} / {size}"
+}

@@ -31,5 +31,6 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | Italian | `it` | first draft (AI), needs review by native speakers |
 | Chinese (Simplified) | `zh-Hans` | first draft (AI), needs review by native speakers |
 | Albanian | `sq` | first draft (AI), needs review by native speakers |
+| Japanese | `ja` | first draft (AI), needs review by native speakers |
 
 Any other language is welcome: see "Add a language" in `CONTRIBUTING.md`.

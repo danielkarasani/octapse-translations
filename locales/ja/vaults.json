@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "現在開いています",
+  "vaults.another": "別のフォルダを開く…",
+  "vaults.private": "プライベートのノートフォルダ",
+  "vaults.privateHint": "アプリ内にあり、共有されません",
+  "vaults.opening": "{name} を開いています…",
+  "vaults.cannotOpen": "開けません：{error}",
+  "vaults.opened": "{name} を開きました · {count}件のノート",
+  "vaults.opened.one": "{name} を開きました · 1件のノート",
+  "vaults.where": "{place} · {count}件のノート",
+  "vaults.where.one": "{place} · 1件のノート"
+}

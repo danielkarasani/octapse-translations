@@ -1,0 +1,11 @@
+{
+  "start.pinned": "ピン留め",
+  "start.recent": "最近",
+  "start.noPins": "ノートのメニューからピン留めすると、ここに表示されます。",
+  "start.noRecent": "開いたノートがここに表示されます。",
+  "start.yesterday": "昨日",
+  "pins.pin": "スタートページにピン留め",
+  "pins.unpin": "ピン留めを外す",
+  "pins.pinned": "スタートページにピン留めしました",
+  "pins.unpinned": "ピン留めを外しました"
+}

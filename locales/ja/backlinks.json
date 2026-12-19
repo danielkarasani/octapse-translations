@@ -1,0 +1,21 @@
+{
+  "mentions.link": "リンク",
+  "mentions.linkLabel": "{title} の {line} 行目のこのメンションをリンクにする",
+  "mentions.linking": "リンクを作成中…",
+  "mentions.notLinkable": "表の中にはリンクを作れません：別名が必要です",
+  "mentions.linkAll": "各ノートの最初をリンクにする",
+  "mentions.linkAllTitle": "各ノートの最初のメンションをリンクにしますか？",
+  "mentions.linkAllText": "一覧に表示されているすべてのノートで、{title} へのリンクを作ります（最大500件）。ほかのメンションはそのままテキストとして残ります。元に戻すこともできます。",
+  "mentions.linkAllFiltered": "一覧に表示されているすべてのノート（絞り込み：{filter}）で、{title} へのリンクを作ります（最大500件）。ほかのメンションはそのままテキストとして残ります。元に戻すこともできます。",
+  "mentions.cancel": "キャンセル",
+  "mentions.confirm": "リンクにする",
+  "mentions.linked": "{title} でリンクにしました",
+  "mentions.linkedAll": "{count}件のノートでリンクにしました",
+  "mentions.linkedOne": "1件のノートでリンクにしました",
+  "mentions.skipped": "{count}件のノートは変更しませんでした：途中で変更されたか、読み取れませんでした",
+  "mentions.skipped.one": "{count}件のノートは変更しませんでした：途中で変更されたか、読み取れませんでした",
+  "mentions.changed": "このノートは変更されたため、一覧を更新しました",
+  "mentions.noneLinked": "リンクは作成されませんでした：ノートが変更されたか、読み取れませんでした。一覧を更新しました",
+  "mentions.next": "次の500件をリンクにする",
+  "mentions.notReady": "インデックスがまだノートを読み込み中です。しばらくしてからもう一度お試しください"
+}

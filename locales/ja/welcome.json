@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "まだ許可されていません。権限の設定で、Octapse の「すべてのファイルへのアクセス」をオンにしてから、もう一度確認してください。",
+  "welcome.problem": "そのフォルダを開けませんでした",
+  "welcome.problemOpen": "「{name}」を開けませんでした",
+  "welcome.problemHelp": "別のフォルダを選んで続けてください。ノートは変更されていません。",
+  "welcome.problemListed": "フォルダが移動または削除された場合は、現在の場所を選ぶか、下の一覧から削除してください。ノートは変更されていません。",
+  "welcome.forget": "一覧から削除",
+  "welcome.notFound": "フォルダが見つかりません",
+  "welcome.rowFailed": "開けませんでした"
+}
