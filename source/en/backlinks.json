@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Link",
+  "mentions.linkLabel": "Link this mention in {title}, line {line}",
+  "mentions.linking": "Linking…",
+  "mentions.notLinkable": "Can't link inside a table: alias needed",
+  "mentions.linkAll": "Link first in each note",
+  "mentions.linkAllTitle": "Link the first mention in each note?",
+  "mentions.linkAllText": "Links to {title} in every note the list shows, up to 500 notes. Other mentions stay plain text. You can undo it.",
+  "mentions.linkAllFiltered": "Links to {title} in every note the list shows (filter: {filter}), up to 500 notes. Other mentions stay plain text. You can undo it.",
+  "mentions.cancel": "Cancel",
+  "mentions.confirm": "Link",
+  "mentions.linked": "Linked in {title}",
+  "mentions.linkedAll": "{count} notes linked",
+  "mentions.linkedOne": "1 note linked",
+  "mentions.skipped": "{count} notes were left as they are: changed in the meantime or unreadable",
+  "mentions.skipped.one": "{count} note was left as it is: changed in the meantime or unreadable",
+  "mentions.changed": "This note changed; the list is updated",
+  "mentions.noneLinked": "Nothing linked: the notes changed or could not be read; the list is updated",
+  "mentions.next": "Link the next 500",
+  "mentions.notReady": "The index is still reading notes; try again in a moment"
+}

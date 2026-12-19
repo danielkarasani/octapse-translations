@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Still not allowed. Switch on “All files access” for Octapse in the permission settings, then check again.",
+  "welcome.problem": "That folder could not be opened",
+  "welcome.problemOpen": "“{name}” could not be opened",
+  "welcome.problemHelp": "Choose another folder to carry on. Your notes are not changed.",
+  "welcome.problemListed": "If the folder was moved or deleted, choose where it is now, or remove it from the list below. Your notes are not changed.",
+  "welcome.forget": "Remove from list",
+  "welcome.notFound": "Folder not found",
+  "welcome.rowFailed": "Could not be opened"
+}

@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Move to other pane",
+  "drag.command.splitRow": "Move tab to a new pane side by side",
+  "drag.command.splitColumn": "Move tab to a new pane stacked",
+  "drag.done.right": "{title} opened in the right pane",
+  "drag.done.bottom": "{title} opened in the lower pane",
+  "drag.done.left": "{title} opened in the left pane",
+  "drag.done.top": "{title} opened in the upper pane",
+  "drag.done.moved": "{title} moved to the other pane",
+  "drag.preview.row": "Split side by side",
+  "drag.preview.column": "Split stacked",
+  "drag.preview.move": "Move to this pane",
+  "drag.preview.hint": "Drop on an edge to split",
+  "drag.onlyTab": "Open another note to split with this one",
+  "drag.splitNeedsWide": "Splitting needs a wider window",
+  "drag.link.hint": "Drop in a note to link",
+  "drag.link.plain": "A link here would stay plain text",
+  "drag.link.self": "A note cannot link to itself",
+  "drag.link.moved": "The note changed meanwhile. Drop it again.",
+  "drag.link.menu": "Insert link in open note",
+  "drag.sheet.place": "{title}, {n} of {size}"
+}

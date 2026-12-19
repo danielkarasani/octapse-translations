@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} pictures were left out: only pictures with a web address are pasted.",
+  "paste.picturesLeftOut.one": "1 picture was left out: only pictures with a web address are pasted.",
+  "fold.fold": "Fold “{title}”",
+  "fold.unfold": "Unfold “{title}”",
+  "fold.all": "Fold all",
+  "fold.unfoldAll": "Unfold all",
+  "fold.nothingToFold": "Nothing in this note folds: headings with text under them, list items with nested lines and callouts with a fold mark do.",
+  "fold.nothingFolded": "Nothing in this note is folded.",
+  "fold.allFolded": "Everything in this note that folds is folded."
+}

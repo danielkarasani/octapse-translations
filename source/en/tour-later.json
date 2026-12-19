@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Learn by doing",
+  "tour.offer.body": "Four short steps with practice notes, about three minutes. Your own notes are not touched.",
+  "tour.offer.start": "Show me",
+  "tour.offer.later": "Not now",
+  "tour.help.start": "Start the tutorial",
+  "tour.help.continue": "Continue the tutorial (step {n} of {total})",
+  "tour.help.again": "Start again",
+  "tour.help.remove": "Remove the practice notes",
+  "hint.gotIt": "Got it",
+  "hint.welcome.openFolder": "Already have notes in Markdown? Pick their folder: Octapse uses the files where they are and changes nothing until you edit.",
+  "hint.export.first": "Export makes a copy. Your note stays as it is; “with linked notes” copies the notes it links to as well.",
+  "hint.sync.first": "Sync copies this vault to a WebDAV server you choose, such as Nextcloud. Nothing leaves this device until you press Start.",
+  "settings.tourHints": "Tutorial hints",
+  "settings.tourHints.note": "A short tip the first time you open a few features."
+}

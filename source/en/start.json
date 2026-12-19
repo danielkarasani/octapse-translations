@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Pinned",
+  "start.recent": "Recent",
+  "start.noPins": "Pin a note from its menu to keep it here.",
+  "start.noRecent": "Notes you open show here.",
+  "start.yesterday": "Yesterday",
+  "pins.pin": "Pin to start page",
+  "pins.unpin": "Unpin",
+  "pins.pinned": "Pinned to the start page",
+  "pins.unpinned": "Unpinned"
+}

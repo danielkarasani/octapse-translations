@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Focus mode",
+  "focus.on": "Focus mode on",
+  "focus.off": "Focus mode off",
+  "focus.leave": "Leave focus",
+  "calmSettings.section": "Focus and calm",
+  "calmSettings.help": "These options help if you are easily distracted.",
+  "calmSettings.focusHint": "Hides the side panels around the note. The note’s ⋯ menu, the palette and F11 on a keyboard turn it on and off too.",
+  "calmSettings.hideToolbar": "Also hide the toolbar",
+  "calmSettings.counters": "Hide counters and badges",
+  "calmSettings.countersHint": "Hides the note count above the list, the counts in the tag tree and in the backlinks headings. Search results and the word count stay.",
+  "calmSettings.motion": "Reduced motion",
+  "calmSettings.motion.system": "Follow the system",
+  "calmSettings.motion.reduce": "On",
+  "calmSettings.motion.full": "Off",
+  "calmSettings.overdue": "Show overdue tasks calmly",
+  "calmSettings.overdueHint": "An overdue date keeps the text colour and says “overdue” instead of turning red."
+}

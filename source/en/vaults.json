@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "open now",
+  "vaults.another": "Open another folder…",
+  "vaults.private": "Private vault",
+  "vaults.privateHint": "Inside the app, not shared",
+  "vaults.opening": "Opening {name}…",
+  "vaults.cannotOpen": "Can’t open: {error}",
+  "vaults.opened": "Opened {name} · {count} notes",
+  "vaults.opened.one": "Opened {name} · 1 note",
+  "vaults.where": "{place} · {count} notes",
+  "vaults.where.one": "{place} · 1 note"
+}
