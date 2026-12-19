@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Enlazar",
+  "mentions.linkLabel": "Enlazar esta mención en {title}, línea {line}",
+  "mentions.linking": "Enlazando…",
+  "mentions.notLinkable": "No se puede enlazar dentro de una tabla: hace falta un alias",
+  "mentions.linkAll": "Enlazar la primera de cada nota",
+  "mentions.linkAllTitle": "¿Enlazar la primera mención de cada nota?",
+  "mentions.linkAllText": "Enlaza a {title} en todas las notas que muestra la lista, hasta 500 notas. Las demás menciones quedan como texto normal. Puedes deshacerlo.",
+  "mentions.linkAllFiltered": "Enlaza a {title} en todas las notas que muestra la lista (filtro: {filter}), hasta 500 notas. Las demás menciones quedan como texto normal. Puedes deshacerlo.",
+  "mentions.cancel": "Cancelar",
+  "mentions.confirm": "Enlazar",
+  "mentions.linked": "Enlazado en {title}",
+  "mentions.linkedAll": "{count} notas enlazadas",
+  "mentions.linkedOne": "1 nota enlazada",
+  "mentions.skipped": "{count} notas se dejaron como estaban: cambiaron entretanto o no se pueden leer",
+  "mentions.skipped.one": "{count} nota se dejó como estaba: cambió entretanto o no se puede leer",
+  "mentions.changed": "Esta nota cambió; la lista se ha actualizado",
+  "mentions.noneLinked": "No se enlazó nada: las notas cambiaron o no se pudieron leer; la lista se ha actualizado",
+  "mentions.next": "Enlazar las 500 siguientes",
+  "mentions.notReady": "El índice aún está leyendo notas; inténtalo de nuevo en un momento"
+}

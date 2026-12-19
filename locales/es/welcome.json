@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Aún no está permitido. Activa «Acceso a todos los archivos» para Octapse en los ajustes de permisos y vuelve a comprobar.",
+  "welcome.problem": "No se pudo abrir esa carpeta",
+  "welcome.problemOpen": "No se pudo abrir «{name}»",
+  "welcome.problemHelp": "Elige otra carpeta para continuar. Tus notas no se modifican.",
+  "welcome.problemListed": "Si la carpeta se movió o se eliminó, elige dónde está ahora o quítala de la lista de abajo. Tus notas no se modifican.",
+  "welcome.forget": "Quitar de la lista",
+  "welcome.notFound": "Carpeta no encontrada",
+  "welcome.rowFailed": "No se pudo abrir"
+}

@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Mover al otro panel",
+  "drag.command.splitRow": "Mover la pestaña a un panel nuevo en columnas",
+  "drag.command.splitColumn": "Mover la pestaña a un panel nuevo en filas",
+  "drag.done.right": "{title} se abrió en el panel derecho",
+  "drag.done.bottom": "{title} se abrió en el panel inferior",
+  "drag.done.left": "{title} se abrió en el panel izquierdo",
+  "drag.done.top": "{title} se abrió en el panel superior",
+  "drag.done.moved": "{title} se movió al otro panel",
+  "drag.preview.row": "Dividir en columnas",
+  "drag.preview.column": "Dividir en filas",
+  "drag.preview.move": "Mover a este panel",
+  "drag.preview.hint": "Suelta en un borde para dividir",
+  "drag.onlyTab": "Abre otra nota para dividir con esta",
+  "drag.splitNeedsWide": "Dividir requiere una ventana más ancha",
+  "drag.link.hint": "Suelta en una nota para enlazar",
+  "drag.link.plain": "Un enlace aquí quedaría como texto normal",
+  "drag.link.self": "Una nota no puede enlazarse a sí misma",
+  "drag.link.moved": "La nota cambió entretanto. Suéltala de nuevo.",
+  "drag.link.menu": "Insertar enlace en la nota abierta",
+  "drag.sheet.place": "{title}, {n} de {size}"
+}

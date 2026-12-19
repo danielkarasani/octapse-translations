@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Modo enfoque",
+  "focus.on": "Modo enfoque activado",
+  "focus.off": "Modo enfoque desactivado",
+  "focus.leave": "Salir del enfoque",
+  "calmSettings.section": "Enfoque y calma",
+  "calmSettings.help": "Estas opciones ayudan si te distraes con facilidad.",
+  "calmSettings.focusHint": "Oculta los paneles laterales alrededor de la nota. El menú ⋯ de la nota, la paleta y F11 en un teclado también lo activan y desactivan.",
+  "calmSettings.hideToolbar": "Ocultar también la barra de herramientas",
+  "calmSettings.counters": "Ocultar contadores e insignias",
+  "calmSettings.countersHint": "Oculta el número de notas sobre la lista, los contadores del árbol de etiquetas y de los encabezados de retroenlaces. Los resultados de búsqueda y el recuento de palabras se mantienen.",
+  "calmSettings.motion": "Movimiento reducido",
+  "calmSettings.motion.system": "Seguir el sistema",
+  "calmSettings.motion.reduce": "Sí",
+  "calmSettings.motion.full": "No",
+  "calmSettings.overdue": "Mostrar con calma las tareas vencidas",
+  "calmSettings.overdueHint": "Una fecha vencida conserva el color del texto y dice «vencida» en lugar de ponerse en rojo."
+}

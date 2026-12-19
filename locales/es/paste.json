@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "Se omitieron {count} imágenes: solo se pegan las imágenes con dirección web.",
+  "paste.picturesLeftOut.one": "Se omitió 1 imagen: solo se pegan las imágenes con dirección web.",
+  "fold.fold": "Plegar «{title}»",
+  "fold.unfold": "Desplegar «{title}»",
+  "fold.all": "Plegar todo",
+  "fold.unfoldAll": "Desplegar todo",
+  "fold.nothingToFold": "Nada de esta nota se puede plegar: sí se pliegan los encabezados con texto debajo, los elementos de lista con líneas anidadas y los avisos con marca de plegado.",
+  "fold.nothingFolded": "Nada de esta nota está plegado.",
+  "fold.allFolded": "Todo lo que se puede plegar en esta nota está plegado."
+}

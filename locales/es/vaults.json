@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "abierta ahora",
+  "vaults.another": "Abrir otra carpeta…",
+  "vaults.private": "Carpeta de notas privada",
+  "vaults.privateHint": "Dentro de la app, no compartida",
+  "vaults.opening": "Abriendo {name}…",
+  "vaults.cannotOpen": "No se puede abrir: {error}",
+  "vaults.opened": "Se abrió {name} · {count} notas",
+  "vaults.opened.one": "Se abrió {name} · 1 nota",
+  "vaults.where": "{place} · {count} notas",
+  "vaults.where.one": "{place} · 1 nota"
+}
