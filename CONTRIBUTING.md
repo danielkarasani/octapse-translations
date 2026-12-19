@@ -23,3 +23,6 @@ Not sure of the fix? Open an issue with the template **Translation error** inste
 - Translate from the English source, not from another translation, and never paste machine output unchecked.
 - Do not edit `source/en/`: report a wrong English text as an issue.
 - Be kind in reviews. Disagreements about a term are settled in its glossary file.
+
+## Licence
+Everything in this repository is under the MIT licence (`LICENSE`). By opening a pull request you agree that your contribution is shared under it, so that it can ship in the app.
