@@ -1,0 +1,11 @@
+{
+  "hover.label": "“{title}”的预览",
+  "hover.changed": "修改于 {date}",
+  "hover.open": "打开",
+  "hover.create": "新建笔记",
+  "hover.loading": "正在加载预览",
+  "hover.more": "后面还有内容",
+  "hover.missing": "还没有这个名称的笔记",
+  "hover.ambiguous": "有多条笔记使用此名称",
+  "hover.attachment": "这是文件，不是笔记"
+}

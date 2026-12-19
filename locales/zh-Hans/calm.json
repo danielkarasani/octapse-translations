@@ -1,0 +1,18 @@
+{
+  "focus.menu": "专注模式",
+  "focus.on": "专注模式已开启",
+  "focus.off": "专注模式已关闭",
+  "focus.leave": "退出专注",
+  "calmSettings.section": "专注与减少干扰",
+  "calmSettings.help": "如果你容易分心，这些选项会有帮助。",
+  "calmSettings.focusHint": "隐藏笔记周围的侧边面板。也可以通过笔记的 ⋯ 菜单、命令面板或键盘上的 F11 开关。",
+  "calmSettings.hideToolbar": "同时隐藏工具栏",
+  "calmSettings.counters": "隐藏计数和角标",
+  "calmSettings.countersHint": "隐藏列表上方的笔记数量、标签树中的计数和反向链接标题中的计数。搜索结果和字数统计仍会显示。",
+  "calmSettings.motion": "减少动态效果",
+  "calmSettings.motion.system": "跟随系统",
+  "calmSettings.motion.reduce": "开启",
+  "calmSettings.motion.full": "关闭",
+  "calmSettings.overdue": "平和地显示已逾期任务",
+  "calmSettings.overdueHint": "已逾期的日期保持原有文字颜色，并显示“已逾期”，而不是变成红色。"
+}

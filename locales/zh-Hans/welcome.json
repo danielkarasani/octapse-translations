@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "仍未获得权限。在权限设置中为 Octapse 开启“所有文件访问权限”，然后再检查一次。",
+  "welcome.problem": "无法打开该文件夹",
+  "welcome.problemOpen": "无法打开“{name}”",
+  "welcome.problemHelp": "选择其他文件夹继续。你的笔记不会被更改。",
+  "welcome.problemListed": "如果文件夹已被移动或删除，请选择它现在的位置，或将它从下方列表中移除。你的笔记不会被更改。",
+  "welcome.forget": "从列表中移除",
+  "welcome.notFound": "未找到文件夹",
+  "welcome.rowFailed": "无法打开"
+}

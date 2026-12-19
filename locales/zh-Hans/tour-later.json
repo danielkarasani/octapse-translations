@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "边做边学",
+  "tour.offer.body": "四个简短步骤，配有练习笔记，大约三分钟。不会改动你自己的笔记。",
+  "tour.offer.start": "带我看看",
+  "tour.offer.later": "以后再说",
+  "tour.help.start": "开始教程",
+  "tour.help.continue": "继续教程（第 {n} 步，共 {total} 步）",
+  "tour.help.again": "重新开始",
+  "tour.help.remove": "移除练习笔记",
+  "hint.gotIt": "知道了",
+  "hint.welcome.openFolder": "已有 Markdown 笔记？选择它们所在的文件夹：Octapse 直接使用原位置的文件，在你编辑之前不做任何改动。",
+  "hint.export.first": "导出会生成一份副本，原笔记保持不变；选择“包含链接的笔记”会一并复制它链接到的笔记。",
+  "hint.sync.first": "同步会把这个笔记库复制到你选择的 WebDAV 服务器，例如 Nextcloud。在你点击“开始”之前，不会有任何数据离开这台设备。",
+  "settings.tourHints": "教程提示",
+  "settings.tourHints.note": "首次打开部分功能时显示简短提示。"
+}

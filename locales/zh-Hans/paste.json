@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "有 {count} 张图片未粘贴：只粘贴带网址的图片。",
+  "paste.picturesLeftOut.one": "有 1 张图片未粘贴：只粘贴带网址的图片。",
+  "fold.fold": "折叠“{title}”",
+  "fold.unfold": "展开“{title}”",
+  "fold.all": "全部折叠",
+  "fold.unfoldAll": "全部展开",
+  "fold.nothingToFold": "这条笔记中没有可折叠的内容：下方有文字的标题、含嵌套行的列表项和带折叠标记的标注块才能折叠。",
+  "fold.nothingFolded": "这条笔记中没有已折叠的内容。",
+  "fold.allFolded": "这条笔记中可折叠的内容已全部折叠。"
+}

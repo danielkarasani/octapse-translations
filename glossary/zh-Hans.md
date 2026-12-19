@@ -85,3 +85,18 @@ Mainland usage. Written to sound like good current mainland software: short, pla
 | Front matter / Properties | Front Matter / 属性 | |
 | Alias | 别名 | |
 | Device / Phone / Tablet | 设备 / 手机 / 平板 | |
+| Replace / Exact / Regular expression | 替换 / 精确 / 正则表达式 | Search and replace. |
+| Damaged / Doesn’t match its check | 已损坏 / 校验不符 | |
+| Order (folder order) | 顺序 | By hand 手动, Sorted 自动排序; order file 排序文件. |
+| Outgoing links / Linked | 出链 / 已链接 | |
+| Upcoming / Agenda | 即将到来 / 议程 | |
+| Split side by side / stacked | 左右分屏 / 上下分屏 | |
+| Tick box | 复选框 | |
+| Markdown source / Live preview | Markdown 源码 / 实时预览 | |
+| Note (callout type) / Comment | 备注 / 注释 | 备注 keeps the callout apart from 笔记. |
+| Tier (ranking) | 档位 | Top 首选, Good 不错, Maybe 待定, Not now 暂不; take back 撤回. |
+| Estimate | 预估时长 | Task duration. |
+| Conflicted copy / Slash menu | 冲突副本 / 斜杠菜单 | |
+| Tap / Click | 点按 / 点击 | |
+| Welcome screen | 欢迎页 | |
+| Footnote / Header row | 脚注 / 表头行 | |

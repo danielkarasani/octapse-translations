@@ -1,0 +1,21 @@
+{
+  "mentions.link": "链接",
+  "mentions.linkLabel": "链接“{title}”第 {line} 行中的这处提及",
+  "mentions.linking": "正在链接…",
+  "mentions.notLinkable": "无法在表格中链接：需要别名",
+  "mentions.linkAll": "链接每条笔记中的第一处",
+  "mentions.linkAllTitle": "链接每条笔记中的第一处提及？",
+  "mentions.linkAllText": "在列表显示的每条笔记中链接到“{title}”，最多 500 条笔记。其他提及保持纯文本。可以撤销。",
+  "mentions.linkAllFiltered": "在列表显示的每条笔记中链接到“{title}”（筛选：{filter}），最多 500 条笔记。其他提及保持纯文本。可以撤销。",
+  "mentions.cancel": "取消",
+  "mentions.confirm": "链接",
+  "mentions.linked": "已在“{title}”中链接",
+  "mentions.linkedAll": "已链接 {count} 条笔记",
+  "mentions.linkedOne": "已链接 1 条笔记",
+  "mentions.skipped": "{count} 条笔记保持原样：已被更改或无法读取",
+  "mentions.skipped.one": "{count} 条笔记保持原样：已被更改或无法读取",
+  "mentions.changed": "这条笔记已更改，列表已更新",
+  "mentions.noneLinked": "未链接任何内容：笔记已更改或无法读取，列表已更新",
+  "mentions.next": "链接接下来的 500 条",
+  "mentions.notReady": "索引仍在读取笔记，请稍后再试"
+}

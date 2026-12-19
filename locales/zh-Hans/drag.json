@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "移到另一个窗格",
+  "drag.command.splitRow": "将标签页移到左右并排的新窗格",
+  "drag.command.splitColumn": "将标签页移到上下堆叠的新窗格",
+  "drag.done.right": "“{title}”已在右侧窗格打开",
+  "drag.done.bottom": "“{title}”已在下方窗格打开",
+  "drag.done.left": "“{title}”已在左侧窗格打开",
+  "drag.done.top": "“{title}”已在上方窗格打开",
+  "drag.done.moved": "“{title}”已移到另一个窗格",
+  "drag.preview.row": "左右分屏",
+  "drag.preview.column": "上下分屏",
+  "drag.preview.move": "移到此窗格",
+  "drag.preview.hint": "拖到边缘可分屏",
+  "drag.onlyTab": "再打开一条笔记才能分屏",
+  "drag.splitNeedsWide": "窗口更宽时才能分屏",
+  "drag.link.hint": "拖到笔记中以插入链接",
+  "drag.link.plain": "在这里插入的链接会保持为纯文本",
+  "drag.link.self": "笔记不能链接到自身",
+  "drag.link.moved": "笔记已被更改，请重新拖放。",
+  "drag.link.menu": "在打开的笔记中插入链接",
+  "drag.sheet.place": "“{title}”，第 {n} 项，共 {size} 项"
+}

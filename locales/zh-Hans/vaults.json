@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "当前打开",
+  "vaults.another": "打开其他文件夹…",
+  "vaults.private": "私有笔记库",
+  "vaults.privateHint": "位于应用内部，不共享",
+  "vaults.opening": "正在打开“{name}”…",
+  "vaults.cannotOpen": "无法打开：{error}",
+  "vaults.opened": "已打开“{name}” · {count} 条笔记",
+  "vaults.opened.one": "已打开“{name}” · 1 条笔记",
+  "vaults.where": "{place} · {count} 条笔记",
+  "vaults.where.one": "{place} · 1 条笔记"
+}

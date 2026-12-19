@@ -1,0 +1,11 @@
+{
+  "start.pinned": "已固定",
+  "start.recent": "最近",
+  "start.noPins": "在笔记的菜单中固定笔记，它就会显示在这里。",
+  "start.noRecent": "你打开的笔记会显示在这里。",
+  "start.yesterday": "昨天",
+  "pins.pin": "固定到首页",
+  "pins.unpin": "取消固定",
+  "pins.pinned": "已固定到首页",
+  "pins.unpinned": "已取消固定"
+}
