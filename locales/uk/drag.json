@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Перемістити в іншу панель",
+  "drag.command.splitRow": "Перемістити вкладку в нову панель поруч",
+  "drag.command.splitColumn": "Перемістити вкладку в нову панель знизу",
+  "drag.done.right": "{title} відкрито в правій панелі",
+  "drag.done.bottom": "{title} відкрито в нижній панелі",
+  "drag.done.left": "{title} відкрито в лівій панелі",
+  "drag.done.top": "{title} відкрито у верхній панелі",
+  "drag.done.moved": "{title} переміщено в іншу панель",
+  "drag.preview.row": "Поділити поруч",
+  "drag.preview.column": "Поділити одна під одною",
+  "drag.preview.move": "Перемістити в цю панель",
+  "drag.preview.hint": "Відпустіть на край, щоб поділити",
+  "drag.onlyTab": "Відкрийте ще одну нотатку, щоб поділити екран із цією",
+  "drag.splitNeedsWide": "Для поділу потрібне ширше вікно",
+  "drag.link.hint": "Відпустіть у нотатку, щоб додати посилання",
+  "drag.link.plain": "Тут посилання залишилося б звичайним текстом",
+  "drag.link.self": "Нотатка не може посилатися на себе",
+  "drag.link.moved": "Тим часом нотатка змінилася. Відпустіть ще раз.",
+  "drag.link.menu": "Вставити посилання у відкриту нотатку",
+  "drag.sheet.place": "{title}, {n} із {size}"
+}
