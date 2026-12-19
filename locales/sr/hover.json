@@ -1,0 +1,11 @@
+{
+  "hover.label": "Преглед: {title}",
+  "hover.changed": "измењено {date}",
+  "hover.open": "Отвори",
+  "hover.create": "Направи белешку",
+  "hover.loading": "Учитавање прегледа",
+  "hover.more": "Белешка се наставља",
+  "hover.missing": "Још нема белешке с овим називом",
+  "hover.ambiguous": "Више белешки има овај назив",
+  "hover.attachment": "Датотека, није белешка"
+}

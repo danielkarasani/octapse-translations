@@ -1,0 +1,14 @@
+{
+  "vaults.openNow": "отворено сада",
+  "vaults.another": "Отвори другу фасциклу…",
+  "vaults.private": "Приватно складиште",
+  "vaults.privateHint": "Унутар апликације, није подељено",
+  "vaults.opening": "Отварање: {name}…",
+  "vaults.cannotOpen": "Није могуће отворити: {error}",
+  "vaults.opened": "Отворено {name} · белешки: {count}",
+  "vaults.opened.one": "Отворено {name} · 1 белешка",
+  "vaults.opened.few": "Отворено {name} · белешке: {count}",
+  "vaults.where": "{place} · белешки: {count}",
+  "vaults.where.one": "{place} · 1 белешка",
+  "vaults.where.few": "{place} · белешке: {count}"
+}
