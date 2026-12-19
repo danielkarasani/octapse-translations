@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} figura u lanë jashtë: ngjiten vetëm figurat me adresë uebi.",
+  "paste.picturesLeftOut.one": "1 figurë u la jashtë: ngjiten vetëm figurat me adresë uebi.",
+  "fold.fold": "Palos „{title}“",
+  "fold.unfold": "Shpalos „{title}“",
+  "fold.all": "Palos të gjitha",
+  "fold.unfoldAll": "Shpalos të gjitha",
+  "fold.nothingToFold": "Asgjë në këtë shënim nuk paloset: palosen titujt me tekst nën to, elementet e listës me rreshta të futur brenda dhe kutitë e theksimit me shenjë palosjeje.",
+  "fold.nothingFolded": "Asgjë në këtë shënim nuk është e palosur.",
+  "fold.allFolded": "Gjithçka që paloset në këtë shënim është e palosur."
+}

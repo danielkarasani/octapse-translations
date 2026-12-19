@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Modaliteti i përqendrimit",
+  "focus.on": "Modaliteti i përqendrimit u aktivizua",
+  "focus.off": "Modaliteti i përqendrimit u çaktivizua",
+  "focus.leave": "Dil nga përqendrimi",
+  "calmSettings.section": "Përqendrim dhe qetësi",
+  "calmSettings.help": "Këto opsione ndihmojnë nëse shpërqendroheni lehtë.",
+  "calmSettings.focusHint": "Fsheh panelet anësore rreth shënimit. Edhe menyja ⋯ e shënimit, paleta dhe F11 në tastierë e aktivizojnë dhe e çaktivizojnë.",
+  "calmSettings.hideToolbar": "Fshih edhe shiritin e veglave",
+  "calmSettings.counters": "Fshih numëruesit dhe shenjat",
+  "calmSettings.countersHint": "Fsheh numrin e shënimeve mbi listë, numrat në pemën e etiketave dhe në titujt e lidhjeve kthyese. Rezultatet e kërkimit dhe numri i fjalëve mbeten.",
+  "calmSettings.motion": "Lëvizje e pakësuar",
+  "calmSettings.motion.system": "Ndiq sistemin",
+  "calmSettings.motion.reduce": "Aktive",
+  "calmSettings.motion.full": "Joaktive",
+  "calmSettings.overdue": "Shfaq me qetësi detyrat me afat të kaluar",
+  "calmSettings.overdueHint": "Një datë me afat të kaluar ruan ngjyrën e tekstit dhe shkruan „afati ka kaluar“ në vend që të bëhet e kuqe."
+}

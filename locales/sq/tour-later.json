@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Mësoni duke vepruar",
+  "tour.offer.body": "Katër hapa të shkurtër me shënime ushtrimi, rreth tre minuta. Shënimet tuaja nuk preken.",
+  "tour.offer.start": "Më trego",
+  "tour.offer.later": "Jo tani",
+  "tour.help.start": "Nis udhëzuesin",
+  "tour.help.continue": "Vazhdo udhëzuesin (hapi {n} nga {total})",
+  "tour.help.again": "Nis nga e para",
+  "tour.help.remove": "Hiq shënimet e ushtrimit",
+  "hint.gotIt": "E kuptova",
+  "hint.welcome.openFolder": "Keni tashmë shënime në Markdown? Zgjidhni dosjen e tyre: Octapse i përdor skedarët aty ku janë dhe nuk ndryshon asgjë derisa t’i redaktoni.",
+  "hint.export.first": "Eksportimi krijon një kopje. Shënimi juaj mbetet siç është; „me shënimet e lidhura“ kopjon edhe shënimet te të cilat ai lidhet.",
+  "hint.sync.first": "Sinkronizimi e kopjon këtë depo në një server WebDAV që zgjidhni ju, si Nextcloud. Asgjë nuk del nga kjo pajisje derisa të shtypni „Nis“.",
+  "settings.tourHints": "Këshillat e udhëzuesit",
+  "settings.tourHints.note": "Një këshillë e shkurtër herën e parë që hapni disa veçori."
+}

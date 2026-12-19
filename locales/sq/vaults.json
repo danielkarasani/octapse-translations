@@ -1,0 +1,12 @@
+{
+  "vaults.openNow": "e hapur tani",
+  "vaults.another": "Hap një dosje tjetër…",
+  "vaults.private": "Depo private",
+  "vaults.privateHint": "Brenda aplikacionit, nuk ndahet",
+  "vaults.opening": "Po hapet {name}…",
+  "vaults.cannotOpen": "Nuk mund të hapet: {error}",
+  "vaults.opened": "U hap {name} · {count} shënime",
+  "vaults.opened.one": "U hap {name} · 1 shënim",
+  "vaults.where": "{place} · {count} shënime",
+  "vaults.where.one": "{place} · 1 shënim"
+}

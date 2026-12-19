@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Zhvendos te paneli tjetër",
+  "drag.command.splitRow": "Zhvendos skedën në një panel të ri krah për krah",
+  "drag.command.splitColumn": "Zhvendos skedën në një panel të ri njëri mbi tjetrin",
+  "drag.done.right": "{title} u hap në panelin e djathtë",
+  "drag.done.bottom": "{title} u hap në panelin e poshtëm",
+  "drag.done.left": "{title} u hap në panelin e majtë",
+  "drag.done.top": "{title} u hap në panelin e sipërm",
+  "drag.done.moved": "{title} u zhvendos te paneli tjetër",
+  "drag.preview.row": "Ndaj krah për krah",
+  "drag.preview.column": "Ndaj njëri mbi tjetrin",
+  "drag.preview.move": "Zhvendos në këtë panel",
+  "drag.preview.hint": "Lëshojeni në një skaj për ta ndarë",
+  "drag.onlyTab": "Hapni një shënim tjetër për ta ndarë me këtë",
+  "drag.splitNeedsWide": "Për ndarjen nevojitet një dritare më e gjerë",
+  "drag.link.hint": "Lëshojeni në një shënim për ta lidhur",
+  "drag.link.plain": "Një lidhje këtu do të mbetej tekst i thjeshtë",
+  "drag.link.self": "Një shënim nuk mund të lidhet me veten",
+  "drag.link.moved": "Shënimi ndryshoi ndërkohë. Lëshojeni sërish.",
+  "drag.link.menu": "Fut lidhjen në shënimin e hapur",
+  "drag.sheet.place": "{title}, {n} nga {size}"
+}

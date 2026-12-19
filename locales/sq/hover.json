@@ -1,0 +1,11 @@
+{
+  "hover.label": "Parapamje: {title}",
+  "hover.changed": "ndryshuar {date}",
+  "hover.open": "Hap",
+  "hover.create": "Krijo shënimin",
+  "hover.loading": "Po ngarkohet parapamja",
+  "hover.more": "Shënimi vazhdon",
+  "hover.missing": "Ende nuk ka shënim me këtë emër",
+  "hover.ambiguous": "Disa shënime e kanë këtë emër",
+  "hover.attachment": "Skedar, jo shënim"
+}

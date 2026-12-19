@@ -28,7 +28,7 @@
 | Daily note | shënimi i ditës | |
 | Today | Sot | the view |
 | Planner | planifikuesi | |
-| Reminder | kujtesë | pl. kujtesa |
+| Reminder | kujtesë | pl. kujtesa; clipboard is „kujtesa e fragmenteve“, always in full |
 | Kanban board | tabelë Kanban | columns: "Për t'u bërë", "Në punë", "Kryer" |
 | Eisenhower matrix | matrica Eisenhower | "urgjent", "i rëndësishëm" |
 | Canvas | kanavacë | |
@@ -72,3 +72,26 @@
 | Attachment | bashkëngjitje |
 | Device | pajisje |
 | Server | server |
+| Tab | skedë |
+| Tick box | kutizë |
+| Clipboard | kujtesa e fragmenteve |
+| Callout | kuti theksimi |
+| Footnote | poshtëshënim |
+| Alias (of a note) | emër alternativ |
+| Fold / Unfold | Palos / Shpalos |
+| Replace | Zëvendëso |
+| Restore | Rikthe |
+| Match (search) | përputhje |
+| Skip | Kapërce |
+| Discard | Hidh poshtë |
+| Subfolder | nëndosje |
+| Folder order (by hand) | radhitje |
+| Ranking | renditje |
+| Priority | përparësi |
+| Upcoming | Në vijim |
+| Toolbar | shiriti i veglave |
+| Live preview | parapamje e drejtpërdrejtë |
+| Reading view | pamja e leximit |
+| Plugin | shtojcë |
+| Path | shteg |
+| Sidebar views | Fillimi, Shënimet, Skedarët, Kërkimi, Etiketat, Detyrat |

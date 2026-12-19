@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Lidh",
+  "mentions.linkLabel": "Lidh këtë përmendje në {title}, rreshti {line}",
+  "mentions.linking": "Po lidhet…",
+  "mentions.notLinkable": "Nuk mund të lidhet brenda një tabele: duhet një emër alternativ",
+  "mentions.linkAll": "Lidh të parën në çdo shënim",
+  "mentions.linkAllTitle": "Të lidhet përmendja e parë në çdo shënim?",
+  "mentions.linkAllText": "Krijon një lidhje te {title} në çdo shënim që shfaq lista, deri në 500 shënime. Përmendjet e tjera mbeten tekst i thjeshtë. Mund ta zhbëni.",
+  "mentions.linkAllFiltered": "Krijon një lidhje te {title} në çdo shënim që shfaq lista (filtri: {filter}), deri në 500 shënime. Përmendjet e tjera mbeten tekst i thjeshtë. Mund ta zhbëni.",
+  "mentions.cancel": "Anulo",
+  "mentions.confirm": "Lidh",
+  "mentions.linked": "U lidh në {title}",
+  "mentions.linkedAll": "{count} shënime u lidhën",
+  "mentions.linkedOne": "1 shënim u lidh",
+  "mentions.skipped": "{count} shënime u lanë siç ishin: kishin ndryshuar ndërkohë ose nuk lexoheshin",
+  "mentions.skipped.one": "{count} shënim u la siç ishte: kishte ndryshuar ndërkohë ose nuk lexohej",
+  "mentions.changed": "Ky shënim ndryshoi; lista u përditësua",
+  "mentions.noneLinked": "Nuk u lidh asgjë: shënimet ndryshuan ose nuk u lexuan dot; lista u përditësua",
+  "mentions.next": "Lidh 500 të radhës",
+  "mentions.notReady": "Indeksi po lexon ende shënimet; provoni sërish pas pak"
+}

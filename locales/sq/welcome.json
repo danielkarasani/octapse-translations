@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Ende nuk lejohet. Aktivizoni „Qasja te të gjithë skedarët“ për Octapse te cilësimet e lejeve, pastaj kontrolloni sërish.",
+  "welcome.problem": "Ajo dosje nuk mund të hapej",
+  "welcome.problemOpen": "„{name}“ nuk mund të hapej",
+  "welcome.problemHelp": "Zgjidhni një dosje tjetër për të vazhduar. Shënimet tuaja nuk ndryshohen.",
+  "welcome.problemListed": "Nëse dosja u zhvendos ose u fshi, zgjidhni ku ndodhet tani ose hiqeni nga lista më poshtë. Shënimet tuaja nuk ndryshohen.",
+  "welcome.forget": "Hiq nga lista",
+  "welcome.notFound": "Dosja nuk u gjet",
+  "welcome.rowFailed": "Nuk mund të hapej"
+}

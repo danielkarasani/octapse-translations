@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Të fiksuara",
+  "start.recent": "Së fundi",
+  "start.noPins": "Fiksoni një shënim nga menyja e tij që ta mbani këtu.",
+  "start.noRecent": "Shënimet që hapni shfaqen këtu.",
+  "start.yesterday": "Dje",
+  "pins.pin": "Fikso në faqen e fillimit",
+  "pins.unpin": "Hiq fiksimin",
+  "pins.pinned": "U fiksua në faqen e fillimit",
+  "pins.unpinned": "U hoq fiksimi"
+}
