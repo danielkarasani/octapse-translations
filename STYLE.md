@@ -11,7 +11,7 @@ These rules hold for every language. A language's own rules (form of address, qu
 - **Keyboard keys** such as `Ctrl`, `Shift`, `Enter`, unless the language's keyboards label them differently.
 
 ## Plurals
-A text that depends on a number has one key per plural form: `notes.count.one`, `notes.count.other`. Languages with more forms add the ones their rules need (`.zero`, `.two`, `.few`, `.many`), following the Unicode CLDR plural rules. Keep the plain key (`notes.count`) as the fallback.
+A text that depends on a number has one key per plural form: `notes.count.one`, `notes.count.other`. Languages with more forms add the ones their rules need (`.zero`, `.two`, `.few`, `.many`), following the Unicode CLDR plural rules. Keep the plain key (`notes.count`) as the fallback. A `.one` text may use the plain key's placeholders: where a language's `one` covers more than the number 1 (21 in Russian, 0 in French), write "{count} …" instead of "1 …".
 
 ## Tone
 - Short, plain and calm. Say what happens, not how clever it is. No exclamation marks.

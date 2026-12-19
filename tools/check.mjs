@@ -3,6 +3,7 @@
 // For every locales/<code>/*.json: broken JSON, keys not in source/en, placeholders that differ.
 // Plural keys: a language may add the CLDR forms its rules have (.zero .two .few .many) to any
 // text that has a plural form in source/en; they must keep the placeholders of the plain key.
+// A .one text keeps its own placeholders or the plain key's.
 // A missing key is not an error (the app shows English). Prints coverage per language.
 // --complete: also report every missing file and key, and every plural form the language needs
 // for whole numbers (CLDR, via Intl.PluralRules) that a plural text lacks.
@@ -63,7 +64,11 @@ for (const code of codes) {
         ref = plurals[f][m[1]];
       } else translated++;
       if (typeof v !== 'string') { err(`${f}: ${k}: text is not a string`); continue; }
-      if (placeholders(v) !== placeholders(ref)) {
+      // A `.one` text may name the plain key's placeholders: where CLDR `one` covers more than 1
+      // (21 in ru, 0 in fr), "1 note" must become "{count} …".
+      const one = k.match(/^(.+)\.one$/);
+      const plain = one && one[1] in plurals[f] ? placeholders(plurals[f][one[1]]) : null;
+      if (placeholders(v) !== placeholders(ref) && placeholders(v) !== plain) {
         err(`${f}: ${k}: placeholders differ (source: ${placeholders(ref) || 'none'}; here: ${placeholders(v) || 'none'})`);
       }
     }
