@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Mover para o outro painel",
+  "drag.command.splitRow": "Mover aba para um novo painel lado a lado",
+  "drag.command.splitColumn": "Mover aba para um novo painel empilhado",
+  "drag.done.right": "{title} aberta no painel da direita",
+  "drag.done.bottom": "{title} aberta no painel de baixo",
+  "drag.done.left": "{title} aberta no painel da esquerda",
+  "drag.done.top": "{title} aberta no painel de cima",
+  "drag.done.moved": "{title} movida para o outro painel",
+  "drag.preview.row": "Dividir lado a lado",
+  "drag.preview.column": "Dividir empilhado",
+  "drag.preview.move": "Mover para este painel",
+  "drag.preview.hint": "Solte na borda para dividir",
+  "drag.onlyTab": "Abra outra nota para dividir com esta",
+  "drag.splitNeedsWide": "Dividir exige uma janela mais larga",
+  "drag.link.hint": "Solte em uma nota para criar o link",
+  "drag.link.plain": "Um link aqui continuaria como texto simples",
+  "drag.link.self": "Uma nota não pode ter link para si mesma",
+  "drag.link.moved": "A nota mudou nesse meio-tempo. Solte de novo.",
+  "drag.link.menu": "Inserir link na nota aberta",
+  "drag.sheet.place": "{title}, {n} de {size}"
+}

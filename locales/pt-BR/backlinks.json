@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Criar link",
+  "mentions.linkLabel": "Criar link desta menção em {title}, linha {line}",
+  "mentions.linking": "Criando link…",
+  "mentions.notLinkable": "Não dá para criar link dentro de uma tabela: é preciso um alias",
+  "mentions.linkAll": "Criar link na primeira de cada nota",
+  "mentions.linkAllTitle": "Criar link na primeira menção de cada nota?",
+  "mentions.linkAllText": "Cria links para {title} em todas as notas da lista, até 500 notas. As outras menções continuam como texto simples. Você pode desfazer.",
+  "mentions.linkAllFiltered": "Cria links para {title} em todas as notas da lista (filtro: {filter}), até 500 notas. As outras menções continuam como texto simples. Você pode desfazer.",
+  "mentions.cancel": "Cancelar",
+  "mentions.confirm": "Criar link",
+  "mentions.linked": "Link criado em {title}",
+  "mentions.linkedAll": "{count} notas com link criado",
+  "mentions.linkedOne": "1 nota com link criado",
+  "mentions.skipped": "{count} notas foram mantidas como estavam: mudaram nesse meio-tempo ou não puderam ser lidas",
+  "mentions.skipped.one": "{count} nota foi mantida como estava: mudou nesse meio-tempo ou não pôde ser lida",
+  "mentions.changed": "Esta nota mudou; a lista foi atualizada",
+  "mentions.noneLinked": "Nenhum link criado: as notas mudaram ou não puderam ser lidas; a lista foi atualizada",
+  "mentions.next": "Criar link nas próximas 500",
+  "mentions.notReady": "O índice ainda está lendo as notas; tente de novo em instantes"
+}

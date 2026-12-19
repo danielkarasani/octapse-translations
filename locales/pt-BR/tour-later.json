@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Aprenda fazendo",
+  "tour.offer.body": "Quatro passos curtos com notas de prática, cerca de três minutos. Suas próprias notas não são tocadas.",
+  "tour.offer.start": "Mostre-me",
+  "tour.offer.later": "Agora não",
+  "tour.help.start": "Iniciar o tutorial",
+  "tour.help.continue": "Continuar o tutorial (passo {n} de {total})",
+  "tour.help.again": "Começar de novo",
+  "tour.help.remove": "Remover as notas de prática",
+  "hint.gotIt": "Entendi",
+  "hint.welcome.openFolder": "Já tem notas em Markdown? Escolha a pasta delas: o Octapse usa os arquivos onde estão e não muda nada até você editar.",
+  "hint.export.first": "Exportar faz uma cópia. Sua nota continua como está; “Com notas conectadas” copia também as notas para as quais ela tem link.",
+  "hint.sync.first": "A sincronização copia esta pasta de notas para um servidor WebDAV que você escolhe, como o Nextcloud. Nada sai deste dispositivo até você tocar em Iniciar.",
+  "settings.tourHints": "Dicas do tutorial",
+  "settings.tourHints.note": "Uma dica curta na primeira vez que você abre alguns recursos."
+}

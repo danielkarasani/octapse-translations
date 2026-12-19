@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Ainda não permitido. Ative “Acesso a todos os arquivos” para o Octapse nas configurações de permissão e verifique de novo.",
+  "welcome.problem": "Não foi possível abrir essa pasta",
+  "welcome.problemOpen": "Não foi possível abrir “{name}”",
+  "welcome.problemHelp": "Escolha outra pasta para continuar. Suas notas não são alteradas.",
+  "welcome.problemListed": "Se a pasta foi movida ou excluída, escolha onde ela está agora ou remova-a da lista abaixo. Suas notas não são alteradas.",
+  "welcome.forget": "Remover da lista",
+  "welcome.notFound": "Pasta não encontrada",
+  "welcome.rowFailed": "Não foi possível abrir"
+}

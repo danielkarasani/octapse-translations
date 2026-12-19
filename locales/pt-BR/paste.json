@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} imagens ficaram de fora: só imagens com endereço web são coladas.",
+  "paste.picturesLeftOut.one": "1 imagem ficou de fora: só imagens com endereço web são coladas.",
+  "fold.fold": "Recolher “{title}”",
+  "fold.unfold": "Expandir “{title}”",
+  "fold.all": "Recolher tudo",
+  "fold.unfoldAll": "Expandir tudo",
+  "fold.nothingToFold": "Nada nesta nota pode ser recolhido: só títulos com texto abaixo, itens de lista com linhas aninhadas e destaques com marca de recolher.",
+  "fold.nothingFolded": "Nada nesta nota está recolhido.",
+  "fold.allFolded": "Tudo o que pode ser recolhido nesta nota está recolhido."
+}

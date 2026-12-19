@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Fixadas",
+  "start.recent": "Recentes",
+  "start.noPins": "Fixe uma nota pelo menu dela para mantê-la aqui.",
+  "start.noRecent": "As notas que você abrir aparecem aqui.",
+  "start.yesterday": "Ontem",
+  "pins.pin": "Fixar no início",
+  "pins.unpin": "Desafixar",
+  "pins.pinned": "Fixada no início",
+  "pins.unpinned": "Desafixada"
+}

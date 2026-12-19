@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Modo foco",
+  "focus.on": "Modo foco ativado",
+  "focus.off": "Modo foco desativado",
+  "focus.leave": "Sair do foco",
+  "calmSettings.section": "Foco e calma",
+  "calmSettings.help": "Estas opções ajudam se você se distrai com facilidade.",
+  "calmSettings.focusHint": "Oculta os painéis laterais ao redor da nota. O menu ⋯ da nota, a paleta e F11 no teclado também ativam e desativam o modo.",
+  "calmSettings.hideToolbar": "Ocultar também a barra de ferramentas",
+  "calmSettings.counters": "Ocultar contadores e selos",
+  "calmSettings.countersHint": "Oculta o total de notas acima da lista, as contagens na árvore de tags e nos títulos de backlinks. Os resultados da busca e a contagem de palavras continuam.",
+  "calmSettings.motion": "Reduzir movimento",
+  "calmSettings.motion.system": "Seguir o sistema",
+  "calmSettings.motion.reduce": "Ativado",
+  "calmSettings.motion.full": "Desativado",
+  "calmSettings.overdue": "Mostrar tarefas atrasadas com calma",
+  "calmSettings.overdueHint": "Uma data atrasada mantém a cor do texto e diz “atrasada” em vez de ficar vermelha."
+}
