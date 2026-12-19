@@ -7,6 +7,7 @@ These rules hold for every language. A language's own rules (form of address, qu
 - **The brand name** `Octapse` and its claim stay English in every language.
 - **Keys** (the left-hand side, `notes.count`). Only the text on the right is translated.
 - **Markdown syntax** the text shows to the user: `[[link]]`, `#tag`, `@due(2026-12-24)`, `- [ ]`. These are what the user types.
+- **File names the app writes**, such as `Inbox.md`: the file in the vault keeps its English name in every language, so the text that names it does too.
 - **Keyboard keys** such as `Ctrl`, `Shift`, `Enter`, unless the language's keyboards label them differently.
 
 ## Plurals

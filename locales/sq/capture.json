@@ -1,7 +1,7 @@
 {
   "capture.settings": "Shënim i shpejtë",
   "capture.settings.hint": "Një shënim i shpejtë shtohet në fund të këtij shënimi, ashtu siç e shkruani. Ky shënim krijohet me shënimin e parë të shpejtë.",
-  "capture.inbox.default": "Kutia hyrëse.md",
+  "capture.inbox.default": "Inbox.md",
   "capture.inbox.daily": "Shënimi i ditës së sotme",
   "capture.inbox.note": "Një shënim tjetër",
   "capture.inbox.use": "Përdor këtë shënim",

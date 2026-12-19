@@ -1,7 +1,7 @@
 {
   "capture.settings": "速记",
   "capture.settings.hint": "速记内容会按原样添加到这条笔记的末尾。首次速记时会创建该笔记。",
-  "capture.inbox.default": "收集箱.md",
+  "capture.inbox.default": "Inbox.md",
   "capture.inbox.daily": "今天的日记",
   "capture.inbox.note": "其他笔记",
   "capture.inbox.use": "使用这条笔记",
