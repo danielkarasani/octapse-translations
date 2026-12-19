@@ -1,0 +1,16 @@
+{
+  "vaults.openNow": "открыто сейчас",
+  "vaults.another": "Открыть другую папку…",
+  "vaults.private": "Личное хранилище",
+  "vaults.privateHint": "Внутри приложения, не общее",
+  "vaults.opening": "Открытие {name}…",
+  "vaults.cannotOpen": "Не удаётся открыть: {error}",
+  "vaults.opened": "Открыто: {name} · заметок: {count}",
+  "vaults.opened.one": "Открыто: {name} · 1 заметка",
+  "vaults.opened.few": "Открыто: {name} · заметок: {count}",
+  "vaults.opened.many": "Открыто: {name} · заметок: {count}",
+  "vaults.where": "{place} · заметок: {count}",
+  "vaults.where.one": "{place} · 1 заметка",
+  "vaults.where.few": "{place} · заметок: {count}",
+  "vaults.where.many": "{place} · заметок: {count}"
+}

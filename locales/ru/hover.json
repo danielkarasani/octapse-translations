@@ -1,0 +1,11 @@
+{
+  "hover.label": "Просмотр: {title}",
+  "hover.changed": "изменено {date}",
+  "hover.open": "Открыть",
+  "hover.create": "Создать заметку",
+  "hover.loading": "Загрузка просмотра",
+  "hover.more": "Заметка продолжается",
+  "hover.missing": "Заметки с таким названием ещё нет",
+  "hover.ambiguous": "Есть несколько заметок с таким названием",
+  "hover.attachment": "Файл, а не заметка"
+}
