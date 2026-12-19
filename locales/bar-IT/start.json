@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Angeheftet",
+  "start.recent": "Zletzt",
+  "start.noPins": "Heft a Notiz iber ihr Menü an, damit sie do bleibt.",
+  "start.noRecent": "Göffnete Notizn erscheinen do.",
+  "start.yesterday": "Gestern",
+  "pins.pin": "An die Startseite anheftn",
+  "pins.unpin": "Lösn",
+  "pins.pinned": "An die Startseite angeheftet",
+  "pins.unpinned": "Nimmer angeheftet"
+}

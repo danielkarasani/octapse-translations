@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} Bilder sein weggelassn worn: nur Bilder mit ana Webadresse werdn eingfügt.",
+  "paste.picturesLeftOut.one": "1 Bild isch weggelassn worn: nur Bilder mit ana Webadresse werdn eingfügt.",
+  "fold.fold": "„{title}“ einklappn",
+  "fold.unfold": "„{title}“ ausklappn",
+  "fold.all": "Olle einklappn",
+  "fold.unfoldAll": "Olle ausklappn",
+  "fold.nothingToFold": "In dieser Notiz konn nix eingeklappt werdn: Überschriftn mit Text drunter, Listnpunkte mit verschachtelten Zeiln und Callouts mit ana Faltmarke schun.",
+  "fold.nothingFolded": "In dieser Notiz isch nix eingeklappt.",
+  "fold.allFolded": "Olles in dieser Notiz, wos sich einklappn losst, isch eingeklappt."
+}

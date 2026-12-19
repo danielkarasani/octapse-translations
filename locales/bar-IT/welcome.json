@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "No immer nit erlaubt. Schalt in den Berechtigungseinstellungen „Zugriff auf olle Dateien“ fir Octapse ein und prüf donn nou amol.",
+  "welcome.problem": "Der Ordner konnte nit göffnet werdn",
+  "welcome.problemOpen": "„{name}“ konnte nit göffnet werdn",
+  "welcome.problemHelp": "Wähl an anderen Ordner, um weiterzumochn. Deine Notizn werdn nit gändert.",
+  "welcome.problemListed": "Wenn der Ordner verschobn oder glöscht worn isch, wähl, wo er jetz isch, oder entfern ihn aus der Liste untn. Deine Notizn werdn nit gändert.",
+  "welcome.forget": "Aus der Liste entfernen",
+  "welcome.notFound": "Ordner nit gfundn",
+  "welcome.rowFailed": "Konnte nit göffnet werdn"
+}

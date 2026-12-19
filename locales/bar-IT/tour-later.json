@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Lernen durch Tuan",
+  "tour.offer.body": "Vier kurze Schritte mit Übungsnotizn, etwa drei Minutn. Deine eigenen Notizn werdn nit berührt.",
+  "tour.offer.start": "Zeig es mir",
+  "tour.offer.later": "Jetz nit",
+  "tour.help.start": "Anleitung starten",
+  "tour.help.continue": "Anleitung fortsetzn (Schritt {n} va {total})",
+  "tour.help.again": "Nou amol va vorn",
+  "tour.help.remove": "Übungsnotizn entfernen",
+  "hint.gotIt": "Verstandn",
+  "hint.welcome.openFolder": "Hosch schun Notizn in Markdown? Wähl ihren Ordner: Octapse nutzt die Dateien dort, wo sie sein, und ändert nix, bis du bearbeitesch.",
+  "hint.export.first": "Exportiern mocht a Kopie. Deine Notiz bleibt, wia sie isch; „mit verlinkten Notizn“ kopiert die Notizn mit, auf die sie verlinkt.",
+  "hint.sync.first": "Die Synchronisierung kopiert den Notizordner zu an WebDAV-Server, den du wählsch, zum Beispiel Nextcloud. Nix verlosst des Gerät, bis du Start drückesch.",
+  "settings.tourHints": "Tipps zur Anleitung",
+  "settings.tourHints.note": "A kurzer Tipp, wenn du ane paar Funktionen des erste Mol öffnesch."
+}

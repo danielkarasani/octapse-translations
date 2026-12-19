@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Link",
+  "mentions.linkLabel": "Diese Erwähnung in {title}, Zeile {line}, verlinkn",
+  "mentions.linking": "Verlinkt…",
+  "mentions.notLinkable": "In ana Tabelle nit verlinkbor: Alias notwendig",
+  "mentions.linkAll": "Erste in jeder Notiz verlinkn",
+  "mentions.linkAllTitle": "Die erste Erwähnung in jeder Notiz verlinkn?",
+  "mentions.linkAllText": "Verlinkt {title} in jeder Notiz, die die Liste zeigt, bis zu 500 Notizn. Andere Erwähnungen bleibm normaler Text. Du konnsch des rückgängig mochn.",
+  "mentions.linkAllFiltered": "Verlinkt {title} in jeder Notiz, die die Liste zeigt (Filter: {filter}), bis zu 500 Notizn. Andere Erwähnungen bleibm normaler Text. Du konnsch des rückgängig mochn.",
+  "mentions.cancel": "Abbrechn",
+  "mentions.confirm": "Verlinkn",
+  "mentions.linked": "In {title} verlinkt",
+  "mentions.linkedAll": "{count} Notizn verlinkt",
+  "mentions.linkedOne": "1 Notiz verlinkt",
+  "mentions.skipped": "{count} Notizn sein unverändert blieben: zwischenzeitlich gändert oder nit lesbor",
+  "mentions.skipped.one": "{count} Notiz isch unverändert blieben: zwischenzeitlich gändert oder nit lesbor",
+  "mentions.changed": "Die Notiz hot sich gändert; die Liste isch aktualisiert",
+  "mentions.noneLinked": "Nix verlinkt: die Notizn hobn sich gändert oder konntn nit gelesn werdn; die Liste isch aktualisiert",
+  "mentions.next": "Die nächstn 500 verlinkn",
+  "mentions.notReady": "Der Index liest no Notizn; probier es glei nou amol"
+}
