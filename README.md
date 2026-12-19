@@ -1,1 +1,31 @@
-# octapse-translations
+# Octapse translations
+
+Octapse is a local-first notes and planning app for Android and Linux. Its interface texts are written in English. This repository holds their translations, so that anyone can correct, improve or add a language.
+
+Found a wrong, awkward or unclear translation? Open an issue (**Translation error**) or change the file and open a pull request. No programming knowledge is needed.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `source/en/` | The English source texts, one JSON file per area of the app (`files.json`, `tasks.json`, …). Exported from the app; never edit them here, they are overwritten on the next export. |
+| `locales/<language>/` | One translation per language, with the same files and the same keys as `source/en/`. `<language>` is a BCP 47 code: `de`, `it`, `pt-BR`. |
+| `glossary/` | How the app's terms are translated in each language. Read it before translating. |
+| `STYLE.md` | Rules for every language: placeholders, plurals, tone, what stays English. |
+| `CONTRIBUTING.md` | How to fix a text, add a language and review a change. |
+
+## How texts reach the app
+
+1. The app's English texts are exported to `source/en/`.
+2. Translators change `locales/<language>/`, by pull request.
+3. Each app release imports the reviewed translations. A key that a language lacks shows in English.
+
+## Status
+
+| Language | Code | State |
+|---|---|---|
+| English | `en` | source |
+| German | `de` | wanted |
+| Italian | `it` | wanted |
+
+Any other language is welcome: see "Add a language" in `CONTRIBUTING.md`.

@@ -1,0 +1,14 @@
+name: New language
+description: Start a translation into a language the app does not have yet
+labels: [new-language]
+body:
+  - type: input
+    id: language
+    attributes: { label: Language and code, placeholder: "Portuguese (Brazil), pt-BR" }
+    validations: { required: true }
+  - type: dropdown
+    id: role
+    attributes:
+      label: You will
+      options: [Translate, Review, Both]
+    validations: { required: true }
