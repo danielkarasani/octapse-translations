@@ -39,5 +39,6 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | Czech | `cs` | first draft (AI), needs review by native speakers |
 | Polish | `pl` | first draft (AI), needs review by native speakers |
 | Ukrainian | `uk` | first draft (AI), needs review by native speakers |
+| Russian | `ru` | first draft (AI), needs review by native speakers |
 
 Any other language is welcome: see "Add a language" in `CONTRIBUTING.md`.
