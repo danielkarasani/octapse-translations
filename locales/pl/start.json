@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Przypięte",
+  "start.recent": "Ostatnie",
+  "start.noPins": "Przypnij notatkę z jej menu, aby trzymać ją tutaj.",
+  "start.noRecent": "Otwierane notatki pojawią się tutaj.",
+  "start.yesterday": "Wczoraj",
+  "pins.pin": "Przypnij do strony startowej",
+  "pins.unpin": "Odepnij",
+  "pins.pinned": "Przypięto do strony startowej",
+  "pins.unpinned": "Odpięto"
+}

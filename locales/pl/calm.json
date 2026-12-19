@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Tryb skupienia",
+  "focus.on": "Tryb skupienia włączony",
+  "focus.off": "Tryb skupienia wyłączony",
+  "focus.leave": "Wyjdź ze skupienia",
+  "calmSettings.section": "Skupienie i spokój",
+  "calmSettings.help": "Te opcje pomagają, gdy łatwo się rozpraszasz.",
+  "calmSettings.focusHint": "Ukrywa panele wokół notatki. Włączysz go i wyłączysz też menu ⋯ notatki, paleta poleceń oraz F11 na klawiaturze.",
+  "calmSettings.hideToolbar": "Ukryj też pasek narzędzi",
+  "calmSettings.counters": "Ukryj liczniki i znaczki",
+  "calmSettings.countersHint": "Ukrywa liczbę notatek nad listą oraz liczniki w drzewie tagów i w nagłówkach linków zwrotnych. Wyniki wyszukiwania i liczba słów zostają.",
+  "calmSettings.motion": "Ograniczone animacje",
+  "calmSettings.motion.system": "Jak w systemie",
+  "calmSettings.motion.reduce": "Włączone",
+  "calmSettings.motion.full": "Wyłączone",
+  "calmSettings.overdue": "Spokojnie pokazuj zadania po terminie",
+  "calmSettings.overdueHint": "Termin, który minął, zachowuje kolor tekstu i ma dopisek „po terminie” zamiast czerwieni."
+}

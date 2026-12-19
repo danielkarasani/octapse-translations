@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Przenieś do drugiego panelu",
+  "drag.command.splitRow": "Przenieś kartę do nowego panelu obok",
+  "drag.command.splitColumn": "Przenieś kartę do nowego panelu poniżej",
+  "drag.done.right": "{title} otwarto w prawym panelu",
+  "drag.done.bottom": "{title} otwarto w dolnym panelu",
+  "drag.done.left": "{title} otwarto w lewym panelu",
+  "drag.done.top": "{title} otwarto w górnym panelu",
+  "drag.done.moved": "{title} przeniesiono do drugiego panelu",
+  "drag.preview.row": "Podziel obok siebie",
+  "drag.preview.column": "Podziel jeden pod drugim",
+  "drag.preview.move": "Przenieś do tego panelu",
+  "drag.preview.hint": "Upuść przy krawędzi, aby podzielić",
+  "drag.onlyTab": "Otwórz inną notatkę, aby podzielić widok",
+  "drag.splitNeedsWide": "Podział wymaga szerszego okna",
+  "drag.link.hint": "Upuść w notatce, aby dodać link",
+  "drag.link.plain": "Link w tym miejscu zostałby zwykłym tekstem",
+  "drag.link.self": "Notatka nie może linkować do siebie",
+  "drag.link.moved": "Notatka w międzyczasie się zmieniła. Upuść ją ponownie.",
+  "drag.link.menu": "Wstaw link w otwartej notatce",
+  "drag.sheet.place": "{title}, {n} z {size}"
+}

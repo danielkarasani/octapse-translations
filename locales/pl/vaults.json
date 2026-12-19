@@ -1,0 +1,16 @@
+{
+  "vaults.openNow": "otwarty",
+  "vaults.another": "Otwórz inny folder…",
+  "vaults.private": "Prywatny folder notatek",
+  "vaults.privateHint": "Wewnątrz aplikacji, niewspółdzielony",
+  "vaults.opening": "Otwieranie: {name}…",
+  "vaults.cannotOpen": "Nie można otworzyć: {error}",
+  "vaults.opened": "Otwarto {name} · {count} notatek",
+  "vaults.opened.one": "Otwarto {name} · 1 notatka",
+  "vaults.opened.few": "Otwarto {name} · {count} notatki",
+  "vaults.opened.many": "Otwarto {name} · {count} notatek",
+  "vaults.where": "{place} · {count} notatek",
+  "vaults.where.one": "{place} · 1 notatka",
+  "vaults.where.few": "{place} · {count} notatki",
+  "vaults.where.many": "{place} · {count} notatek"
+}

@@ -1,0 +1,23 @@
+{
+  "mentions.link": "Połącz",
+  "mentions.linkLabel": "Połącz tę wzmiankę w: {title}, wiersz {line}",
+  "mentions.linking": "Łączenie…",
+  "mentions.notLinkable": "Nie można połączyć w tabeli: potrzebny alias",
+  "mentions.linkAll": "Połącz pierwszą w każdej notatce",
+  "mentions.linkAllTitle": "Połączyć pierwszą wzmiankę w każdej notatce?",
+  "mentions.linkAllText": "Dodaje linki do: {title} w każdej notatce z listy, do 500 notatek. Pozostałe wzmianki zostają zwykłym tekstem. Możesz to cofnąć.",
+  "mentions.linkAllFiltered": "Dodaje linki do: {title} w każdej notatce z listy (filtr: {filter}), do 500 notatek. Pozostałe wzmianki zostają zwykłym tekstem. Możesz to cofnąć.",
+  "mentions.cancel": "Anuluj",
+  "mentions.confirm": "Połącz",
+  "mentions.linked": "Połączono w: {title}",
+  "mentions.linkedAll": "Połączono notatek: {count}",
+  "mentions.linkedOne": "Połączono 1 notatkę",
+  "mentions.skipped": "Pominięto notatek: {count} (zmienione w międzyczasie lub nieczytelne)",
+  "mentions.skipped.one": "Pominięto notatkę: {count} (zmieniona w międzyczasie lub nieczytelna)",
+  "mentions.skipped.few": "Pominięto notatek: {count} (zmienione w międzyczasie lub nieczytelne)",
+  "mentions.skipped.many": "Pominięto notatek: {count} (zmienione w międzyczasie lub nieczytelne)",
+  "mentions.changed": "Ta notatka się zmieniła; lista jest zaktualizowana",
+  "mentions.noneLinked": "Nic nie połączono: notatki się zmieniły lub nie dało się ich odczytać; lista jest zaktualizowana",
+  "mentions.next": "Połącz kolejne 500",
+  "mentions.notReady": "Indeks wciąż czyta notatki; spróbuj za chwilę"
+}

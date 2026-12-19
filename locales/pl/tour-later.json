@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Ucz się w praktyce",
+  "tour.offer.body": "Cztery krótkie kroki z notatkami ćwiczeniowymi, około trzech minut. Twoje własne notatki pozostają nietknięte.",
+  "tour.offer.start": "Pokaż",
+  "tour.offer.later": "Nie teraz",
+  "tour.help.start": "Rozpocznij samouczek",
+  "tour.help.continue": "Kontynuuj samouczek (krok {n} z {total})",
+  "tour.help.again": "Zacznij od nowa",
+  "tour.help.remove": "Usuń notatki ćwiczeniowe",
+  "hint.gotIt": "Rozumiem",
+  "hint.welcome.openFolder": "Masz już notatki w Markdown? Wybierz ich folder: Octapse używa plików tam, gdzie są, i niczego nie zmienia, dopóki nie zaczniesz edytować.",
+  "hint.export.first": "Eksport tworzy kopię. Twoja notatka zostaje, jaka jest; „Z powiązanymi notatkami” kopiuje też notatki, do których linkuje.",
+  "hint.sync.first": "Synchronizacja kopiuje ten folder notatek na wybrany serwer WebDAV, na przykład Nextcloud. Nic nie opuszcza tego urządzenia, dopóki nie naciśniesz Start.",
+  "settings.tourHints": "Podpowiedzi samouczka",
+  "settings.tourHints.note": "Krótka wskazówka przy pierwszym otwarciu kilku funkcji."
+}

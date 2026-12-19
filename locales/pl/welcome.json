@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Wciąż brak zgody. Włącz „Dostęp do wszystkich plików” dla Octapse w ustawieniach uprawnień, potem sprawdź ponownie.",
+  "welcome.problem": "Nie udało się otworzyć tego folderu",
+  "welcome.problemOpen": "Nie udało się otworzyć: „{name}”",
+  "welcome.problemHelp": "Wybierz inny folder, aby kontynuować. Twoje notatki nie zostały zmienione.",
+  "welcome.problemListed": "Jeśli folder został przeniesiony lub usunięty, wskaż, gdzie jest teraz, albo usuń go z listy poniżej. Twoje notatki nie zostały zmienione.",
+  "welcome.forget": "Usuń z listy",
+  "welcome.notFound": "Nie znaleziono folderu",
+  "welcome.rowFailed": "Nie udało się otworzyć"
+}

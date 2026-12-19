@@ -1,0 +1,11 @@
+{
+  "hover.label": "Podgląd: {title}",
+  "hover.changed": "zmieniono {date}",
+  "hover.open": "Otwórz",
+  "hover.create": "Utwórz notatkę",
+  "hover.loading": "Wczytywanie podglądu",
+  "hover.more": "Notatka jest dłuższa",
+  "hover.missing": "Nie ma jeszcze notatki o tej nazwie",
+  "hover.ambiguous": "Kilka notatek ma tę nazwę",
+  "hover.attachment": "Plik, nie notatka"
+}

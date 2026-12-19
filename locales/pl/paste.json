@@ -1,0 +1,13 @@
+{
+  "paste.picturesLeftOut": "Pominięto obrazy: {count}; wklejane są tylko obrazy z adresem internetowym.",
+  "paste.picturesLeftOut.one": "Pominięto 1 obraz: wklejane są tylko obrazy z adresem internetowym.",
+  "paste.picturesLeftOut.few": "Pominięto obrazy: {count}; wklejane są tylko obrazy z adresem internetowym.",
+  "paste.picturesLeftOut.many": "Pominięto obrazy: {count}; wklejane są tylko obrazy z adresem internetowym.",
+  "fold.fold": "Zwiń „{title}”",
+  "fold.unfold": "Rozwiń „{title}”",
+  "fold.all": "Zwiń wszystko",
+  "fold.unfoldAll": "Rozwiń wszystko",
+  "fold.nothingToFold": "W tej notatce nic się nie zwija: zwijają się nagłówki z tekstem pod nimi, elementy listy z zagnieżdżonymi wierszami i wyróżnienia ze znakiem zwijania.",
+  "fold.nothingFolded": "W tej notatce nic nie jest zwinięte.",
+  "fold.allFolded": "Wszystko, co się zwija w tej notatce, jest zwinięte."
+}
