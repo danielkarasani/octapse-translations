@@ -1,0 +1,22 @@
+{
+  "mentions.link": "Veza",
+  "mentions.linkLabel": "Poveži ovo spominjanje u {title}, red {line}",
+  "mentions.linking": "Povezivanje…",
+  "mentions.notLinkable": "Povezivanje unutar tabele nije moguće: potreban je pseudonim",
+  "mentions.linkAll": "Poveži prvo u svakoj bilješci",
+  "mentions.linkAllTitle": "Povezati prvo spominjanje u svakoj bilješci?",
+  "mentions.linkAllText": "Pravi veze na {title} u svakoj bilješci koju popis prikazuje, do 500 bilješki. Ostala spominjanja ostaju običan tekst. Možeš to poništiti.",
+  "mentions.linkAllFiltered": "Pravi veze na {title} u svakoj bilješci koju popis prikazuje (filter: {filter}), do 500 bilješki. Ostala spominjanja ostaju običan tekst. Možeš to poništiti.",
+  "mentions.cancel": "Otkaži",
+  "mentions.confirm": "Poveži",
+  "mentions.linked": "Povezano u {title}",
+  "mentions.linkedAll": "Povezanih bilješki: {count}",
+  "mentions.linkedOne": "Povezanih bilješki: 1",
+  "mentions.skipped": "Bilješki ostavljenih kakve jesu: {count}. U međuvremenu su izmijenjene ili se ne mogu pročitati",
+  "mentions.skipped.one": "Bilješka ostavljena kakva jest: {count}. U međuvremenu je izmijenjena ili se ne može pročitati",
+  "mentions.skipped.few": "Bilješke ostavljene kakve jesu: {count}. U međuvremenu su izmijenjene ili se ne mogu pročitati",
+  "mentions.changed": "Ova bilješka je izmijenjena; popis je ažuriran",
+  "mentions.noneLinked": "Ništa nije povezano: bilješke su izmijenjene ili se ne mogu pročitati; popis je ažuriran",
+  "mentions.next": "Poveži sljedećih 500",
+  "mentions.notReady": "Indeks još čita bilješke; pokušaj ponovo za trenutak"
+}
