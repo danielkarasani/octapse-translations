@@ -29,7 +29,10 @@ for (const [f, o] of Object.entries(source)) {
   plurals[f] = {};
   for (const k of Object.keys(o)) {
     const m = k.match(/^(.+)\.(one|other)$/);
-    if (m) plurals[f][m[1]] = o[m[1]] ?? o[`${m[1]}.other`] ?? o[k];
+    // A plural text has at least two of: plain key, .one, .other (so "replace.one" alone is not one).
+    if (m && [m[1], `${m[1]}.one`, `${m[1]}.other`].filter((x) => x in o).length >= 2) {
+      plurals[f][m[1]] = o[m[1]] ?? o[`${m[1]}.other`];
+    }
   }
 }
 
