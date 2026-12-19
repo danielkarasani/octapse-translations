@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Prikvačeno",
+  "start.recent": "Nedavno",
+  "start.noPins": "Prikvači bilješku iz njezina izbornika da je zadržiš ovdje.",
+  "start.noRecent": "Bilješke koje otvoriš prikazuju se ovdje.",
+  "start.yesterday": "Jučer",
+  "pins.pin": "Prikvači na početnu stranicu",
+  "pins.unpin": "Odvoji",
+  "pins.pinned": "Prikvačeno na početnu stranicu",
+  "pins.unpinned": "Odvojeno"
+}

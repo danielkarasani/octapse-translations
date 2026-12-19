@@ -1,0 +1,11 @@
+{
+  "hover.label": "Pregled bilješke {title}",
+  "hover.changed": "promijenjeno {date}",
+  "hover.open": "Otvori",
+  "hover.create": "Stvori bilješku",
+  "hover.loading": "Učitavanje pregleda",
+  "hover.more": "Bilješka se nastavlja",
+  "hover.missing": "Još nema bilješke s ovim nazivom",
+  "hover.ambiguous": "Više bilješki ima ovaj naziv",
+  "hover.attachment": "Datoteka, a ne bilješka"
+}

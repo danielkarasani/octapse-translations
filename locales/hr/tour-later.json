@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Uči radeći",
+  "tour.offer.body": "Četiri kratka koraka s bilješkama za vježbu, oko tri minute. Tvoje bilješke ostaju netaknute.",
+  "tour.offer.start": "Pokaži mi",
+  "tour.offer.later": "Ne sada",
+  "tour.help.start": "Pokreni vodič",
+  "tour.help.continue": "Nastavi vodič (korak {n} od {total})",
+  "tour.help.again": "Počni ispočetka",
+  "tour.help.remove": "Ukloni bilješke za vježbu",
+  "hint.gotIt": "Razumijem",
+  "hint.welcome.openFolder": "Već imaš bilješke u Markdownu? Odaberi njihovu mapu: Octapse koristi datoteke gdje jesu i ništa ne mijenja dok ne urediš.",
+  "hint.export.first": "Izvoz pravi kopiju. Tvoja bilješka ostaje kakva jest; „s povezanim bilješkama“ kopira i bilješke na koje se poziva.",
+  "hint.sync.first": "Sinkronizacija kopira ovo spremište na WebDAV poslužitelj koji odabereš, poput Nextclouda. Ništa ne napušta ovaj uređaj dok ne pritisneš Pokreni.",
+  "settings.tourHints": "Savjeti iz vodiča",
+  "settings.tourHints.note": "Kratak savjet prvi put kad otvoriš nekoliko značajki."
+}
