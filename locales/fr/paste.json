@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} images ont été ignorées : seules les images avec une adresse web sont collées.",
+  "paste.picturesLeftOut.one": "1 image a été ignorée : seules les images avec une adresse web sont collées.",
+  "fold.fold": "Replier « {title} »",
+  "fold.unfold": "Déplier « {title} »",
+  "fold.all": "Tout replier",
+  "fold.unfoldAll": "Tout déplier",
+  "fold.nothingToFold": "Rien ne se replie dans cette note : seuls les titres avec du texte dessous, les éléments de liste avec des lignes imbriquées et les encadrés avec une marque de pli le font.",
+  "fold.nothingFolded": "Rien n’est replié dans cette note.",
+  "fold.allFolded": "Tout ce qui peut se replier dans cette note est replié."
+}

@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Lier",
+  "mentions.linkLabel": "Lier cette mention dans {title}, ligne {line}",
+  "mentions.linking": "Liaison…",
+  "mentions.notLinkable": "Impossible de lier dans un tableau : alias nécessaire",
+  "mentions.linkAll": "Lier la première dans chaque note",
+  "mentions.linkAllTitle": "Lier la première mention dans chaque note ?",
+  "mentions.linkAllText": "Crée des liens vers {title} dans chaque note de la liste, jusqu’à 500 notes. Les autres mentions restent du texte simple. Vous pouvez annuler.",
+  "mentions.linkAllFiltered": "Crée des liens vers {title} dans chaque note de la liste (filtre : {filter}), jusqu’à 500 notes. Les autres mentions restent du texte simple. Vous pouvez annuler.",
+  "mentions.cancel": "Annuler",
+  "mentions.confirm": "Lier",
+  "mentions.linked": "Lien créé dans {title}",
+  "mentions.linkedAll": "{count} notes liées",
+  "mentions.linkedOne": "1 note liée",
+  "mentions.skipped": "{count} notes n’ont pas été modifiées : changées entre-temps ou illisibles",
+  "mentions.skipped.one": "{count} note n’a pas été modifiée : changée entre-temps ou illisible",
+  "mentions.changed": "Cette note a changé ; la liste est à jour",
+  "mentions.noneLinked": "Aucun lien créé : les notes ont changé ou n’ont pas pu être lues ; la liste est à jour",
+  "mentions.next": "Lier les 500 suivantes",
+  "mentions.notReady": "L’index lit encore les notes ; réessayer dans un instant"
+}

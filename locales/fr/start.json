@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Épinglées",
+  "start.recent": "Récentes",
+  "start.noPins": "Épingler une note depuis son menu pour la garder ici.",
+  "start.noRecent": "Les notes ouvertes s’affichent ici.",
+  "start.yesterday": "Hier",
+  "pins.pin": "Épingler à l’accueil",
+  "pins.unpin": "Détacher",
+  "pins.pinned": "Épinglée à l’accueil",
+  "pins.unpinned": "Détachée"
+}

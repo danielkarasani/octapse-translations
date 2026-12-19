@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Toujours pas autorisé. Activer « Accès à tous les fichiers » pour Octapse dans les réglages d’autorisation, puis vérifier à nouveau.",
+  "welcome.problem": "Ce dossier n’a pas pu être ouvert",
+  "welcome.problemOpen": "« {name} » n’a pas pu être ouvert",
+  "welcome.problemHelp": "Choisir un autre dossier pour continuer. Les notes ne sont pas modifiées.",
+  "welcome.problemListed": "Si le dossier a été déplacé ou supprimé, choisir son nouvel emplacement, ou le retirer de la liste ci-dessous. Les notes ne sont pas modifiées.",
+  "welcome.forget": "Retirer de la liste",
+  "welcome.notFound": "Dossier introuvable",
+  "welcome.rowFailed": "Ouverture impossible"
+}

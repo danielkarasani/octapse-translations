@@ -34,5 +34,6 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | Japanese | `ja` | first draft (AI), needs review by native speakers |
 | Portuguese (Brazil) | `pt-BR` | first draft (AI), needs review by native speakers |
 | Spanish | `es` | first draft (AI), needs review by native speakers |
+| French | `fr` | first draft (AI), needs review by native speakers |
 
 Any other language is welcome: see "Add a language" in `CONTRIBUTING.md`.

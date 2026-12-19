@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Apprendre en faisant",
+  "tour.offer.body": "Quatre courtes étapes avec des notes d’exercice, environ trois minutes. Les notes personnelles ne sont pas touchées.",
+  "tour.offer.start": "Montrer",
+  "tour.offer.later": "Pas maintenant",
+  "tour.help.start": "Lancer le tutoriel",
+  "tour.help.continue": "Continuer le tutoriel (étape {n} sur {total})",
+  "tour.help.again": "Recommencer",
+  "tour.help.remove": "Supprimer les notes d’exercice",
+  "hint.gotIt": "Compris",
+  "hint.welcome.openFolder": "Des notes en Markdown existent déjà ? Choisir leur dossier : Octapse utilise les fichiers là où ils sont et ne change rien tant qu’ils ne sont pas modifiés.",
+  "hint.export.first": "L’export fait une copie. La note reste telle quelle ; « avec les notes liées » copie aussi les notes vers lesquelles elle pointe.",
+  "hint.sync.first": "La synchronisation copie ce coffre vers un serveur WebDAV choisi, comme Nextcloud. Rien ne quitte cet appareil avant d’appuyer sur Démarrer.",
+  "settings.tourHints": "Conseils du tutoriel",
+  "settings.tourHints.note": "Un court conseil la première fois que quelques fonctions sont ouvertes."
+}

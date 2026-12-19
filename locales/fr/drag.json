@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Déplacer vers l’autre volet",
+  "drag.command.splitRow": "Déplacer l’onglet dans un nouveau volet côte à côte",
+  "drag.command.splitColumn": "Déplacer l’onglet dans un nouveau volet empilé",
+  "drag.done.right": "{title} ouvert dans le volet de droite",
+  "drag.done.bottom": "{title} ouvert dans le volet du bas",
+  "drag.done.left": "{title} ouvert dans le volet de gauche",
+  "drag.done.top": "{title} ouvert dans le volet du haut",
+  "drag.done.moved": "{title} déplacé vers l’autre volet",
+  "drag.preview.row": "Diviser côte à côte",
+  "drag.preview.column": "Diviser en empilant",
+  "drag.preview.move": "Déplacer vers ce volet",
+  "drag.preview.hint": "Déposer sur un bord pour diviser",
+  "drag.onlyTab": "Ouvrir une autre note pour diviser avec celle-ci",
+  "drag.splitNeedsWide": "La division demande une fenêtre plus large",
+  "drag.link.hint": "Déposer dans une note pour créer un lien",
+  "drag.link.plain": "Un lien ici resterait du texte simple",
+  "drag.link.self": "Une note ne peut pas pointer vers elle-même",
+  "drag.link.moved": "La note a changé entre-temps. La déposer à nouveau.",
+  "drag.link.menu": "Insérer un lien dans la note ouverte",
+  "drag.sheet.place": "{title}, {n} sur {size}"
+}

@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Mode concentration",
+  "focus.on": "Mode concentration activé",
+  "focus.off": "Mode concentration désactivé",
+  "focus.leave": "Quitter la concentration",
+  "calmSettings.section": "Concentration et calme",
+  "calmSettings.help": "Ces options aident si vous vous laissez facilement distraire.",
+  "calmSettings.focusHint": "Masque les panneaux latéraux autour de la note. Le menu ⋯ de la note, la palette et F11 au clavier l’activent et le désactivent aussi.",
+  "calmSettings.hideToolbar": "Masquer aussi la barre d’outils",
+  "calmSettings.counters": "Masquer compteurs et pastilles",
+  "calmSettings.countersHint": "Masque le nombre de notes au-dessus de la liste, les nombres dans l’arbre des tags et dans les titres des rétroliens. Les résultats de recherche et le nombre de mots restent.",
+  "calmSettings.motion": "Animations réduites",
+  "calmSettings.motion.system": "Suivre le système",
+  "calmSettings.motion.reduce": "Activé",
+  "calmSettings.motion.full": "Désactivé",
+  "calmSettings.overdue": "Afficher les tâches en retard avec calme",
+  "calmSettings.overdueHint": "Une date dépassée garde la couleur du texte et indique « en retard » au lieu de passer au rouge."
+}
