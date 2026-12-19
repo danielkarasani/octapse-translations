@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Ancora non consentito. Attiva «Accesso a tutti i file» per Octapse nelle impostazioni dei permessi, poi controlla di nuovo.",
+  "welcome.problem": "Non è stato possibile aprire quella cartella",
+  "welcome.problemOpen": "Non è stato possibile aprire «{name}»",
+  "welcome.problemHelp": "Scegli un’altra cartella per continuare. Le tue note non sono state modificate.",
+  "welcome.problemListed": "Se la cartella è stata spostata o eliminata, scegli dove si trova ora, oppure rimuovila dall’elenco qui sotto. Le tue note non sono state modificate.",
+  "welcome.forget": "Rimuovi dall’elenco",
+  "welcome.notFound": "Cartella non trovata",
+  "welcome.rowFailed": "Non è stato possibile aprirla"
+}

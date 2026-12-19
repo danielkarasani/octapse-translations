@@ -4,7 +4,7 @@
 - Form of address: informal "tu" ("Scrivi la tua prima nota"). Never "Lei". Where possible use the infinitive or a noun instead of addressing the user ("Salva", "Apri cartella"). Buttons are verbs in the infinitive ("Salva", "Sposta nella cartella").
 - Quotation marks: «…» for quoted names and titles (as in "«{name}» non è stato aperto"). The app's typographic apostrophe ’ is kept (l’indice, un’altra).
 - Capitalisation: sentence case in buttons, titles and menus ("Nuova nota", not "Nuova Nota"). Only the first word and proper names are capitalised.
-- Plurals: Italian has `one`, `many` and `other`. Keep the plain key and `.one`; add `.many` (used for 1 000 000 and its multiples) where a counted noun follows the number, with "di" between them ("{count} di note").
+- Plurals: Italian has `one`, `many` and `other`. Only `one` is written (the base key is `other`). `many` applies only to 1 000 000 and its multiples and is left out: the base text is used for it.
 - Gender: use the masculine/neutral wording that avoids agreeing with the user ("Salvato", "Non salvato"); no gendered endings with `*` or `ə`.
 - Ellipsis `…` and “…” inside English markers stay as in the source. Keyboard keys (`Ctrl`, `Shift`, `Enter`) stay as they are.
 - "Octapse" and its claim stay English.

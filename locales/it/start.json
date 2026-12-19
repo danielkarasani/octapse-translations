@@ -1,0 +1,11 @@
+{
+  "start.pinned": "Fissate",
+  "start.recent": "Recenti",
+  "start.noPins": "Fissa una nota dal suo menu per tenerla qui.",
+  "start.noRecent": "Le note che apri compaiono qui.",
+  "start.yesterday": "Ieri",
+  "pins.pin": "Fissa nella pagina iniziale",
+  "pins.unpin": "Rimuovi dai fissati",
+  "pins.pinned": "Fissato nella pagina iniziale",
+  "pins.unpinned": "Rimosso dai fissati"
+}

@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Sposta nell’altro riquadro",
+  "drag.command.splitRow": "Sposta la scheda in un nuovo riquadro affiancato",
+  "drag.command.splitColumn": "Sposta la scheda in un nuovo riquadro sotto",
+  "drag.done.right": "Aperto nel riquadro a destra: {title}",
+  "drag.done.bottom": "Aperto nel riquadro in basso: {title}",
+  "drag.done.left": "Aperto nel riquadro a sinistra: {title}",
+  "drag.done.top": "Aperto nel riquadro in alto: {title}",
+  "drag.done.moved": "Spostato nell’altro riquadro: {title}",
+  "drag.preview.row": "Dividi affiancando",
+  "drag.preview.column": "Dividi uno sopra l’altro",
+  "drag.preview.move": "Sposta in questo riquadro",
+  "drag.preview.hint": "Rilascia su un bordo per dividere",
+  "drag.onlyTab": "Apri un’altra nota per dividere con questa",
+  "drag.splitNeedsWide": "Per dividere serve una finestra più larga",
+  "drag.link.hint": "Rilascia in una nota per collegare",
+  "drag.link.plain": "Qui il link resterebbe testo semplice",
+  "drag.link.self": "Una nota non può collegarsi a se stessa",
+  "drag.link.moved": "La nota è cambiata nel frattempo. Rilasciala di nuovo.",
+  "drag.link.menu": "Inserisci link nella nota aperta",
+  "drag.sheet.place": "{title}, {n} di {size}"
+}

@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Modalità focus",
+  "focus.on": "Modalità focus attiva",
+  "focus.off": "Modalità focus disattivata",
+  "focus.leave": "Esci dal focus",
+  "calmSettings.section": "Focus e calma",
+  "calmSettings.help": "Queste opzioni aiutano se ti distrai facilmente.",
+  "calmSettings.focusHint": "Nasconde i pannelli laterali intorno alla nota. Si attiva e si disattiva anche dal menu ⋯ della nota, dal riquadro comandi e con F11 su una tastiera.",
+  "calmSettings.hideToolbar": "Nascondi anche la barra degli strumenti",
+  "calmSettings.counters": "Nascondi contatori e badge",
+  "calmSettings.countersHint": "Nasconde il numero di note sopra l’elenco, i conteggi nell’albero dei tag e nei titoli dei backlink. Restano i risultati della ricerca e il conteggio delle parole.",
+  "calmSettings.motion": "Riduci animazioni",
+  "calmSettings.motion.system": "Segui il sistema",
+  "calmSettings.motion.reduce": "Attivo",
+  "calmSettings.motion.full": "Disattivo",
+  "calmSettings.overdue": "Mostra le attività scadute con calma",
+  "calmSettings.overdueHint": "Una scadenza superata mantiene il colore del testo e dice «scaduta» invece di diventare rossa."
+}

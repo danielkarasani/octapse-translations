@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} immagini sono state escluse: vengono incollate solo le immagini con un indirizzo web.",
+  "paste.picturesLeftOut.one": "1 immagine è stata esclusa: vengono incollate solo le immagini con un indirizzo web.",
+  "fold.fold": "Comprimi «{title}»",
+  "fold.unfold": "Espandi «{title}»",
+  "fold.all": "Comprimi tutto",
+  "fold.unfoldAll": "Espandi tutto",
+  "fold.nothingToFold": "Nulla in questa nota si può comprimere: lo fanno i titoli con testo sotto, gli elementi di elenco con righe annidate e i callout con un segno di piegatura.",
+  "fold.nothingFolded": "Nulla in questa nota è compresso.",
+  "fold.allFolded": "Tutto ciò che si può comprimere in questa nota è compresso."
+}

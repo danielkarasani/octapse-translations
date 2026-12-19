@@ -1,0 +1,11 @@
+{
+  "hover.label": "Anteprima di {title}",
+  "hover.changed": "modificata {date}",
+  "hover.open": "Apri",
+  "hover.create": "Crea nota",
+  "hover.loading": "Caricamento dell’anteprima",
+  "hover.more": "La nota continua",
+  "hover.missing": "Ancora nessuna nota con questo nome",
+  "hover.ambiguous": "Più note hanno questo nome",
+  "hover.attachment": "Un file, non una nota"
+}

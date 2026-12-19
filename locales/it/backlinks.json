@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Collega",
+  "mentions.linkLabel": "Collega questa menzione in {title}, riga {line}",
+  "mentions.linking": "Collegamento in corso…",
+  "mentions.notLinkable": "Impossibile collegare in una tabella: serve un alias",
+  "mentions.linkAll": "Collega la prima in ogni nota",
+  "mentions.linkAllTitle": "Collegare la prima menzione in ogni nota?",
+  "mentions.linkAllText": "Crea link a {title} in ogni nota mostrata dall’elenco, fino a 500 note. Le altre menzioni restano testo semplice. Puoi annullare.",
+  "mentions.linkAllFiltered": "Crea link a {title} in ogni nota mostrata dall’elenco (filtro: {filter}), fino a 500 note. Le altre menzioni restano testo semplice. Puoi annullare.",
+  "mentions.cancel": "Annulla",
+  "mentions.confirm": "Collega",
+  "mentions.linked": "Collegato in {title}",
+  "mentions.linkedAll": "{count} note collegate",
+  "mentions.linkedOne": "1 nota collegata",
+  "mentions.skipped": "{count} note sono rimaste invariate: modificate nel frattempo o illeggibili",
+  "mentions.skipped.one": "{count} nota è rimasta invariata: modificata nel frattempo o illeggibile",
+  "mentions.changed": "Questa nota è cambiata; l’elenco è aggiornato",
+  "mentions.noneLinked": "Nessun collegamento: le note sono cambiate o non è stato possibile leggerle; l’elenco è aggiornato",
+  "mentions.next": "Collega le prossime 500",
+  "mentions.notReady": "L’indice sta ancora leggendo le note; riprova tra un momento"
+}
