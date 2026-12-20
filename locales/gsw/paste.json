@@ -1,0 +1,11 @@
+{
+  "paste.picturesLeftOut": "{count} Bilder sind usglah worde: es werded nur Bilder mit ere Webadrässe iigfüegt.",
+  "paste.picturesLeftOut.one": "1 Bild isch usglah worde: es werded nur Bilder mit ere Webadrässe iigfüegt.",
+  "fold.fold": "«{title}» zueklappe",
+  "fold.unfold": "«{title}» ufklappe",
+  "fold.all": "Alli zueklappe",
+  "fold.unfoldAll": "Alli ufklappe",
+  "fold.nothingToFold": "I dere Notiz lat sich nüt zueklappe: Überschrifte mit Text drunder, Listepunkt mit iigrückte Zile und Callouts mit eme Klappzeiche gönd.",
+  "fold.nothingFolded": "I dere Notiz isch nüt zuegeklappt.",
+  "fold.allFolded": "Alles, wo i dere Notiz zuegeklappt wärde cha, isch zuegeklappt."
+}
