@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Način fokusa",
+  "focus.on": "Način fokusa uključen",
+  "focus.off": "Način fokusa isključen",
+  "focus.leave": "Izađi iz fokusa",
+  "calmSettings.section": "Fokus i mir",
+  "calmSettings.help": "Ove opcije pomažu ako te lako ometa.",
+  "calmSettings.focusHint": "Skriva bočne ploče oko bilješke. Izbornik ⋯ bilješke, paleta i F11 na tipkovnici također ga uključuju i isključuju.",
+  "calmSettings.hideToolbar": "Sakrij i alatnu traku",
+  "calmSettings.counters": "Sakrij brojače i značke",
+  "calmSettings.countersHint": "Skriva broj bilješki iznad popisa, brojeve u stablu oznaka i u naslovima povratnih poveznica. Rezultati pretraživanja i broj riječi ostaju.",
+  "calmSettings.motion": "Smanjeno kretanje",
+  "calmSettings.motion.system": "Prema sustavu",
+  "calmSettings.motion.reduce": "Uključeno",
+  "calmSettings.motion.full": "Isključeno",
+  "calmSettings.overdue": "Mirno prikaži zakašnjele zadatke",
+  "calmSettings.overdueHint": "Zakašnjeli datum zadržava boju teksta i piše „zakašnjelo“ umjesto da pocrveni."
+}

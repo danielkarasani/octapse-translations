@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Fokusmodus",
+  "focus.on": "Fokusmodus a",
+  "focus.off": "Fokusmodus us",
+  "focus.leave": "Fokus verlah",
+  "calmSettings.section": "Fokus und Rueh",
+  "calmSettings.help": "Die Optione helfed, wenn du dich liecht lah abläne.",
+  "calmSettings.focusHint": "Versteckt d Syteleiste um d Notiz ume. S ⋯-Menü vo de Notiz, d Palette und F11 uf ere Tastatur schalted en au a und ab.",
+  "calmSettings.hideToolbar": "Au d Wärchzügleiste verstecke",
+  "calmSettings.counters": "Zähler und Abzeiche verstecke",
+  "calmSettings.countersHint": "Versteckt d Notizzahl über de Liste, d Zahle im Tag-Baum und i de Rückverwiis-Titel. Suechergebnis und d Wortzahl bliibed.",
+  "calmSettings.motion": "Weniger Animatione",
+  "calmSettings.motion.system": "Wie s System",
+  "calmSettings.motion.reduce": "A",
+  "calmSettings.motion.full": "Us",
+  "calmSettings.overdue": "Überfälligi Ufgabe ruehig zeige",
+  "calmSettings.overdueHint": "Es überfällts Datum behaltet d Textfarb und seit «überfällig», statt rot z werde."
+}

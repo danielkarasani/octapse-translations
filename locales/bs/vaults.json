@@ -1,0 +1,14 @@
+{
+  "vaults.openNow": "otvoreno",
+  "vaults.another": "Otvori drugi folder…",
+  "vaults.private": "Privatno spremište",
+  "vaults.privateHint": "Unutar aplikacije, nije podijeljeno",
+  "vaults.opening": "Otvaranje {name}…",
+  "vaults.cannotOpen": "Nije moguće otvoriti: {error}",
+  "vaults.opened": "Otvoreno {name} · bilješki: {count}",
+  "vaults.opened.one": "Otvoreno {name} · 1 bilješka",
+  "vaults.opened.few": "Otvoreno {name} · bilješke: {count}",
+  "vaults.where": "{place} · bilješki: {count}",
+  "vaults.where.one": "{place} · 1 bilješka",
+  "vaults.where.few": "{place} · bilješke: {count}"
+}

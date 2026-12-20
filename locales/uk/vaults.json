@@ -1,0 +1,16 @@
+{
+  "vaults.openNow": "відкрито зараз",
+  "vaults.another": "Відкрити іншу папку…",
+  "vaults.private": "Закрите сховище",
+  "vaults.privateHint": "Усередині застосунку, не спільне",
+  "vaults.opening": "Відкриття {name}…",
+  "vaults.cannotOpen": "Не вдається відкрити: {error}",
+  "vaults.opened": "Відкрито {name} · {count} нотаток",
+  "vaults.opened.one": "Відкрито {name} · 1 нотатка",
+  "vaults.opened.few": "Відкрито {name} · {count} нотатки",
+  "vaults.opened.many": "Відкрито {name} · {count} нотаток",
+  "vaults.where": "{place} · {count} нотаток",
+  "vaults.where.one": "{place} · 1 нотатка",
+  "vaults.where.few": "{place} · {count} нотатки",
+  "vaults.where.many": "{place} · {count} нотаток"
+}

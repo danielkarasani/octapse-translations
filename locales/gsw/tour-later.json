@@ -1,0 +1,16 @@
+{
+  "tour.offer.title": "Lerne dur s Mache",
+  "tour.offer.body": "Vier churzi Schritt mit Üebignotize, öppe drü Minute. Dini eigene Notize wärded nöd aagrüehrt.",
+  "tour.offer.start": "Zeig mir s",
+  "tour.offer.later": "Etz nöd",
+  "tour.help.start": "D Aleitig starte",
+  "tour.help.continue": "D Aleitig fortsetze (Schritt {n} vo {total})",
+  "tour.help.again": "Vo vorne aafange",
+  "tour.help.remove": "Üebignotize entferne",
+  "hint.gotIt": "Verstande",
+  "hint.welcome.openFolder": "Hesch scho Notize als Markdown? Wähl iren Ordner: Octapse bruucht d Dateie dört, wo si sind, und ändert nüt, bis du bearbeitisch.",
+  "hint.export.first": "Exportiere macht e Kopie. Dini Notiz bliibt, wie si isch; «mit verlinkte Notize» kopiert au d Notize, uf wo si verlinkt.",
+  "hint.sync.first": "Sync kopiert dä Notizordner uf en WebDAV-Server, wo du wählsch, zum Bispiil Nextcloud. Es verlaht nüt s Gerät, bis du uf Start drücksch.",
+  "settings.tourHints": "Tipps vo de Aleitig",
+  "settings.tourHints.note": "En churze Tipp, wenn du es paar Funktione s erschte Mal öffnisch."
+}
