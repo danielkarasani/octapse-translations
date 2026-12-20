@@ -2,7 +2,7 @@
   "common.back": "Назад",
   "common.loading": "Учитавање…",
   "notes.count": "{count} белешака",
-  "notes.count.one": "1 белешка",
+  "notes.count.one": "{count} белешка",
   "notes.count.few": "{count} белешке",
   "index.progress": "Индексирање {done} од {total}…",
   "index.rebuilding": "Индекс се поново гради…",

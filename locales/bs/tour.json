@@ -34,7 +34,7 @@
   "tour.removed": "Bilješke za vježbu su uklonjene",
   "tour.undo": "Poništi",
   "tour.kept": "U „Octapse practice“ ostaje tvojih bilješki: {count}.",
-  "tour.kept.one": "U „Octapse practice“ ostaje tvoja 1 bilješka.",
+  "tour.kept.one": "U „Octapse practice“ ostaje tvoja {count} bilješka.",
   "tour.kept.few": "U „Octapse practice“ ostaju tvoje bilješke: {count}.",
   "tour.removedNone": "Nije bilo bilješki za vježbu za uklanjanje.",
   "tour.removeFailed": "Bilješke za vježbu nisu uklonjene.",

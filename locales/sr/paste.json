@@ -1,6 +1,6 @@
 {
   "paste.picturesLeftOut": "Изостављено је слика: {count}. Налепљују се само слике са веб-адресом.",
-  "paste.picturesLeftOut.one": "Изостављена је 1 слика. Налепљују се само слике са веб-адресом.",
+  "paste.picturesLeftOut.one": "Изостављена је {count} слика. Налепљују се само слике са веб-адресом.",
   "paste.picturesLeftOut.few": "Изостављене су {count} слике. Налепљују се само слике са веб-адресом.",
   "fold.fold": "Савиј „{title}“",
   "fold.unfold": "Рашири „{title}“",

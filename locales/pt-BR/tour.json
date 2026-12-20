@@ -34,7 +34,7 @@
   "tour.removed": "Notas de prática removidas",
   "tour.undo": "Desfazer",
   "tour.kept": "{count} notas que você escreveu ficam em “Octapse practice”.",
-  "tour.kept.one": "1 nota que você escreveu fica em “Octapse practice”.",
+  "tour.kept.one": "{count} nota que você escreveu fica em “Octapse practice”.",
   "tour.removedNone": "Não havia notas de prática para remover.",
   "tour.removeFailed": "As notas de prática não foram removidas.",
   "tour.undoFailed": "Algumas notas de prática não puderam ser trazidas de volta.",

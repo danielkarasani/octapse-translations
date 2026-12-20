@@ -1,6 +1,6 @@
 {
   "paste.picturesLeftOut": "Izostavljeno slika: {count}. Lijepe se samo slike s web-adresom.",
-  "paste.picturesLeftOut.one": "Izostavljena je 1 slika: lijepe se samo slike s web-adresom.",
+  "paste.picturesLeftOut.one": "Izostavljena je {count} slika: lijepe se samo slike s web-adresom.",
   "paste.picturesLeftOut.few": "Izostavljene su {count} slike: lijepe se samo slike s web-adresom.",
   "fold.fold": "Sažmi „{title}“",
   "fold.unfold": "Proširi „{title}“",

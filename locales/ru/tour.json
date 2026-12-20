@@ -34,7 +34,7 @@
   "tour.removed": "Учебные заметки удалены",
   "tour.undo": "Отменить",
   "tour.kept": "Написанных вами заметок, которые остаются в «Octapse practice»: {count}.",
-  "tour.kept.one": "1 написанная вами заметка остаётся в «Octapse practice».",
+  "tour.kept.one": "{count} написанная вами заметка остаётся в «Octapse practice».",
   "tour.kept.few": "Написанных вами заметок, которые остаются в «Octapse practice»: {count}.",
   "tour.kept.many": "Написанных вами заметок, которые остаются в «Octapse practice»: {count}.",
   "tour.removedNone": "Учебных заметок для удаления не было.",

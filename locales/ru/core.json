@@ -2,7 +2,7 @@
   "common.back": "Назад",
   "common.loading": "Загрузка…",
   "notes.count": "{count} заметок",
-  "notes.count.one": "1 заметка",
+  "notes.count.one": "{count} заметка",
   "notes.count.few": "{count} заметки",
   "notes.count.many": "{count} заметок",
   "index.progress": "Индексация: {done} из {total}…",

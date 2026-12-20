@@ -2,7 +2,7 @@
   "common.back": "Voltar",
   "common.loading": "Carregando…",
   "notes.count": "{count} notas",
-  "notes.count.one": "1 nota",
+  "notes.count.one": "{count} nota",
   "index.progress": "Indexando {done} de {total}…",
   "index.rebuilding": "Recriando o índice…",
   "index.noticeIndexing": "Ainda indexando: esta lista pode estar incompleta.",

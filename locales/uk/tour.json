@@ -34,7 +34,7 @@
   "tour.removed": "Навчальні нотатки видалено",
   "tour.undo": "Скасувати",
   "tour.kept": "Нотатки, які ви написали ({count}), залишаються в «Octapse practice».",
-  "tour.kept.one": "Нотатка, яку ви написали, залишається в «Octapse practice».",
+  "tour.kept.one": "{count} нотатка, яку ви написали, залишається в «Octapse practice».",
   "tour.kept.few": "Нотатки, які ви написали ({count}), залишаються в «Octapse practice».",
   "tour.kept.many": "Нотатки, які ви написали ({count}), залишаються в «Octapse practice».",
   "tour.removedNone": "Навчальних нотаток для видалення не було.",
