@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Premjesti u drugo okno",
+  "drag.command.splitRow": "Premjesti karticu u novo okno uz bok",
+  "drag.command.splitColumn": "Premjesti karticu u novo okno ispod",
+  "drag.done.right": "{title} otvoreno u desnom oknu",
+  "drag.done.bottom": "{title} otvoreno u donjem oknu",
+  "drag.done.left": "{title} otvoreno u lijevom oknu",
+  "drag.done.top": "{title} otvoreno u gornjem oknu",
+  "drag.done.moved": "{title} premješteno u drugo okno",
+  "drag.preview.row": "Podijeli uz bok",
+  "drag.preview.column": "Podijeli jedno ispod drugog",
+  "drag.preview.move": "Premjesti u ovo okno",
+  "drag.preview.hint": "Ispusti na rub za dijeljenje",
+  "drag.onlyTab": "Otvori drugu bilješku da ovu podijeliš s njom",
+  "drag.splitNeedsWide": "Za dijeljenje treba širi prozor",
+  "drag.link.hint": "Ispusti u bilješku za povezivanje",
+  "drag.link.plain": "Poveznica ovdje ostala bi običan tekst",
+  "drag.link.self": "Bilješka se ne može povezati sama sa sobom",
+  "drag.link.moved": "Bilješka se u međuvremenu promijenila. Ispusti je ponovno.",
+  "drag.link.menu": "Umetni poveznicu u otvorenu bilješku",
+  "drag.sheet.place": "{title}, {n} od {size}"
+}
