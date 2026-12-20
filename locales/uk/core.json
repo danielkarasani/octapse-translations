@@ -2,7 +2,7 @@
   "common.back": "Назад",
   "common.loading": "Завантаження…",
   "notes.count": "{count} нотаток",
-  "notes.count.one": "1 нотатка",
+  "notes.count.one": "{count} нотатка",
   "notes.count.few": "{count} нотатки",
   "notes.count.many": "{count} нотаток",
   "index.progress": "Індексування: {done} із {total}…",

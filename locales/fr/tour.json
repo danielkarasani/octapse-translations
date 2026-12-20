@@ -34,7 +34,7 @@
   "tour.removed": "Notes d’exercice supprimées",
   "tour.undo": "Annuler",
   "tour.kept": "{count} notes que vous avez écrites restent dans « Octapse practice ».",
-  "tour.kept.one": "1 note que vous avez écrite reste dans « Octapse practice ».",
+  "tour.kept.one": "{count} note que vous avez écrite reste dans « Octapse practice ».",
   "tour.removedNone": "Il n’y avait aucune note d’exercice à supprimer.",
   "tour.removeFailed": "Les notes d’exercice n’ont pas été supprimées.",
   "tour.undoFailed": "Certaines notes d’exercice n’ont pas pu être rétablies.",

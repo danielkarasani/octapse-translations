@@ -2,7 +2,7 @@
   "common.back": "Nazad",
   "common.loading": "Učitavanje…",
   "notes.count": "{count} bilješki",
-  "notes.count.one": "1 bilješka",
+  "notes.count.one": "{count} bilješka",
   "notes.count.few": "{count} bilješke",
   "index.progress": "Indeksiranje {done} od {total}…",
   "index.rebuilding": "Indeks se obnavlja…",

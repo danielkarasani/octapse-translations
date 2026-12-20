@@ -34,7 +34,7 @@
   "tour.removed": "Белешке за вежбу су уклоњене",
   "tour.undo": "Опозови",
   "tour.kept": "Твоје белешке остају у „Octapse practice“: {count}.",
-  "tour.kept.one": "1 твоја белешка остаје у „Octapse practice“.",
+  "tour.kept.one": "{count} твоја белешка остаје у „Octapse practice“.",
   "tour.kept.few": "Твоје белешке остају у „Octapse practice“: {count}.",
   "tour.removedNone": "Није било белешки за вежбу за уклањање.",
   "tour.removeFailed": "Белешке за вежбу нису уклоњене.",

@@ -1,6 +1,6 @@
 {
   "paste.picturesLeftOut": "{count} imagens ficaram de fora: só imagens com endereço web são coladas.",
-  "paste.picturesLeftOut.one": "1 imagem ficou de fora: só imagens com endereço web são coladas.",
+  "paste.picturesLeftOut.one": "{count} imagem ficou de fora: só imagens com endereço web são coladas.",
   "fold.fold": "Recolher “{title}”",
   "fold.unfold": "Expandir “{title}”",
   "fold.all": "Recolher tudo",

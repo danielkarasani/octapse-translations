@@ -2,7 +2,7 @@
   "common.back": "Retour",
   "common.loading": "Chargement…",
   "notes.count": "{count} notes",
-  "notes.count.one": "1 note",
+  "notes.count.one": "{count} note",
   "index.progress": "Indexation : {done} sur {total}…",
   "index.rebuilding": "Reconstruction de l’index…",
   "index.noticeIndexing": "Indexation en cours : cette liste peut être incomplète.",

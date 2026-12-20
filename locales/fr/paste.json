@@ -1,6 +1,6 @@
 {
   "paste.picturesLeftOut": "{count} images ont été ignorées : seules les images avec une adresse web sont collées.",
-  "paste.picturesLeftOut.one": "1 image a été ignorée : seules les images avec une adresse web sont collées.",
+  "paste.picturesLeftOut.one": "{count} image a été ignorée : seules les images avec une adresse web sont collées.",
   "fold.fold": "Replier « {title} »",
   "fold.unfold": "Déplier « {title} »",
   "fold.all": "Tout replier",
