@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "Премести у друго окно",
+  "drag.command.splitRow": "Премести картицу у ново окно поред",
+  "drag.command.splitColumn": "Премести картицу у ново окно испод",
+  "drag.done.right": "{title} је отворено у десном окну",
+  "drag.done.bottom": "{title} је отворено у доњем окну",
+  "drag.done.left": "{title} је отворено у левом окну",
+  "drag.done.top": "{title} је отворено у горњем окну",
+  "drag.done.moved": "{title} је премештено у друго окно",
+  "drag.preview.row": "Подели једно поред другог",
+  "drag.preview.column": "Подели једно испод другог",
+  "drag.preview.move": "Премести у ово окно",
+  "drag.preview.hint": "Спусти на ивицу да поделиш",
+  "drag.onlyTab": "Отвори још једну белешку да поделиш приказ са овом",
+  "drag.splitNeedsWide": "За дељење је потребан шири прозор",
+  "drag.link.hint": "Спусти у белешку да повежеш",
+  "drag.link.plain": "Веза овде би остала обичан текст",
+  "drag.link.self": "Белешка не може да води на саму себе",
+  "drag.link.moved": "Белешка је у међувремену измењена. Спусти поново.",
+  "drag.link.menu": "Уметни везу у отворену белешку",
+  "drag.sheet.place": "{title}, {n} од {size}"
+}
