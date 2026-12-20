@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "Još nije dozvoljeno. U postavkama dozvola uključi „Pristup svim datotekama“ za Octapse, pa provjeri ponovo.",
+  "welcome.problem": "Taj folder nije mogao biti otvoren",
+  "welcome.problemOpen": "„{name}“ nije mogao biti otvoren",
+  "welcome.problemHelp": "Odaberi drugi folder da nastaviš. Tvoje bilješke se ne mijenjaju.",
+  "welcome.problemListed": "Ako je folder premješten ili izbrisan, odaberi gdje se sada nalazi ili ga ukloni s popisa ispod. Tvoje bilješke se ne mijenjaju.",
+  "welcome.forget": "Ukloni s popisa",
+  "welcome.notFound": "Folder nije pronađen",
+  "welcome.rowFailed": "Nije moguće otvoriti"
+}
