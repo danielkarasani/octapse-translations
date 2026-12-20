@@ -1,0 +1,11 @@
+{
+  "hover.label": "Попередній перегляд {title}",
+  "hover.changed": "змінено {date}",
+  "hover.open": "Відкрити",
+  "hover.create": "Створити нотатку",
+  "hover.loading": "Завантаження перегляду",
+  "hover.more": "Нотатка триває далі",
+  "hover.missing": "Нотатки з такою назвою ще немає",
+  "hover.ambiguous": "Кілька нотаток мають таку назву",
+  "hover.attachment": "Файл, а не нотатка"
+}
