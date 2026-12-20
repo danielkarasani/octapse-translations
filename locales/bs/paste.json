@@ -1,0 +1,12 @@
+{
+  "paste.picturesLeftOut": "Izostavljenih slika: {count}. Zalijepe se samo slike s web adresom.",
+  "paste.picturesLeftOut.one": "1 slika je izostavljena: zalijepe se samo slike s web adresom.",
+  "paste.picturesLeftOut.few": "Izostavljene slike: {count}. Zalijepe se samo slike s web adresom.",
+  "fold.fold": "Sažmi „{title}“",
+  "fold.unfold": "Proširi „{title}“",
+  "fold.all": "Sažmi sve",
+  "fold.unfoldAll": "Proširi sve",
+  "fold.nothingToFold": "U ovoj bilješci se ništa ne sažima: sažimaju se naslovi s tekstom ispod, stavke liste s ugniježđenim redovima i istaknuti okviri s oznakom sažimanja.",
+  "fold.nothingFolded": "Ništa u ovoj bilješci nije sažeto.",
+  "fold.allFolded": "Sve što se u ovoj bilješci može sažeti je sažeto."
+}

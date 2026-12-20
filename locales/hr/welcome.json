@@ -1,0 +1,10 @@
+{
+  "welcome.stillDenied": "I dalje nije dopušteno. Uključi „Pristup svim datotekama“ za Octapse u postavkama dopuštenja, zatim provjeri ponovno.",
+  "welcome.problem": "Ta se mapa nije mogla otvoriti",
+  "welcome.problemOpen": "„{name}“ se nije moglo otvoriti",
+  "welcome.problemHelp": "Odaberi drugu mapu za nastavak. Tvoje bilješke se ne mijenjaju.",
+  "welcome.problemListed": "Ako je mapa premještena ili izbrisana, odaberi gdje je sada ili je ukloni s popisa ispod. Tvoje bilješke se ne mijenjaju.",
+  "welcome.forget": "Ukloni s popisa",
+  "welcome.notFound": "Mapa nije pronađena",
+  "welcome.rowFailed": "Nije se mogla otvoriti"
+}

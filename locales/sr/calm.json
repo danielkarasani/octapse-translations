@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Режим фокуса",
+  "focus.on": "Режим фокуса укључен",
+  "focus.off": "Режим фокуса искључен",
+  "focus.leave": "Напусти фокус",
+  "calmSettings.section": "Фокус и мир",
+  "calmSettings.help": "Ове опције помажу ако те лако омета.",
+  "calmSettings.focusHint": "Сакрива бочна окна око белешке. Мени ⋯ белешке, палета и F11 на тастатури га такође укључују и искључују.",
+  "calmSettings.hideToolbar": "Сакриј и траку са алаткама",
+  "calmSettings.counters": "Сакриј бројаче и значке",
+  "calmSettings.countersHint": "Сакрива број белешки изнад списка, бројеве у стаблу ознака и у насловима повратних веза. Резултати претраге и број речи остају.",
+  "calmSettings.motion": "Смањено кретање",
+  "calmSettings.motion.system": "Прати систем",
+  "calmSettings.motion.reduce": "Укључено",
+  "calmSettings.motion.full": "Искључено",
+  "calmSettings.overdue": "Мирно прикажи задатке са истеклим роком",
+  "calmSettings.overdueHint": "Истекли рок задржава боју текста и пише „истекло“ уместо да поцрвени."
+}
