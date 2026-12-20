@@ -1,0 +1,22 @@
+{
+  "drag.menu.otherPane": "In den anderen Bereich verschiebn",
+  "drag.command.splitRow": "Tab in an neuen Bereich nebnanond verschiebn",
+  "drag.command.splitColumn": "Tab in an neuen Bereich untnanond verschiebn",
+  "drag.done.right": "{title} im rechtn Bereich göffnet",
+  "drag.done.bottom": "{title} im untern Bereich göffnet",
+  "drag.done.left": "{title} im linkn Bereich göffnet",
+  "drag.done.top": "{title} im obern Bereich göffnet",
+  "drag.done.moved": "{title} in den anderen Bereich verschobn",
+  "drag.preview.row": "Nebnanond teiln",
+  "drag.preview.column": "Untnanond teiln",
+  "drag.preview.move": "In den Bereich verschiebn",
+  "drag.preview.hint": "Am Rand ablegn zum Teiln",
+  "drag.onlyTab": "Öffne a andere Notiz, um mit dieser zu teiln",
+  "drag.splitNeedsWide": "Zum Teiln brauchts a breiteres Fenster",
+  "drag.link.hint": "In a Notiz ablegn zum Verlinkn",
+  "drag.link.plain": "A Link würd do normaler Text bleibm",
+  "drag.link.self": "A Notiz konn sich nit selber verlinkn",
+  "drag.link.moved": "Die Notiz hot sich zwischenzeitlich gändert. Leg sie nou amol ab.",
+  "drag.link.menu": "Link in der offenen Notiz einfügn",
+  "drag.sheet.place": "{title}, {n} va {size}"
+}

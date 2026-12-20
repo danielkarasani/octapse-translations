@@ -38,6 +38,7 @@ Found a wrong, awkward or unclear translation? Open an issue (**Translation erro
 | Turkish | `tr` | first draft (AI), needs review by native speakers |
 | Czech | `cs` | first draft (AI), needs review by native speakers |
 | Polish | `pl` | first draft (AI), needs review by native speakers |
+| South Tyrolean | `bar-IT` | first draft (AI), needs review by native speakers |
 | Serbian (Cyrillic) | `sr` | first draft (AI), needs review by native speakers |
 | Ukrainian | `uk` | first draft (AI), needs review by native speakers |
 | Swiss German | `gsw` | first draft (AI), needs review by native speakers |

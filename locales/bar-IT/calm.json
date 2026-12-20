@@ -1,0 +1,18 @@
+{
+  "focus.menu": "Fokusmodus",
+  "focus.on": "Fokusmodus an",
+  "focus.off": "Fokusmodus aus",
+  "focus.leave": "Fokus beendn",
+  "calmSettings.section": "Fokus und Ruhe",
+  "calmSettings.help": "Diese Optionen helfn dir, wenn du di leicht ablenkn losch.",
+  "calmSettings.focusHint": "Versteckt die Seitnleistn um die Notiz. Des ⋯-Menü va der Notiz, die Palette und F11 aufn Keyboard schaltn ihn a an und aus.",
+  "calmSettings.hideToolbar": "Werkzeugleiste a verstecken",
+  "calmSettings.counters": "Zähler und Abzeichen verstecken",
+  "calmSettings.countersHint": "Versteckt die Anzahl Notizn iber der Liste, die Zähler im Tag-Boum und in den Backlink-Überschriftn. Suchergebnisse und Wortzähler bleibm.",
+  "calmSettings.motion": "Weniger Bewegung",
+  "calmSettings.motion.system": "Wia des System",
+  "calmSettings.motion.reduce": "An",
+  "calmSettings.motion.full": "Aus",
+  "calmSettings.overdue": "Überfällige Aufgobn ruhig zeign",
+  "calmSettings.overdueHint": "Bei an überfälligen Fälligkeitsdatum bleibt die Textfarb, und es steht „überfällig“, statt dass es rot werd."
+}

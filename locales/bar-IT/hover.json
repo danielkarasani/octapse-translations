@@ -1,0 +1,11 @@
+{
+  "hover.label": "Vorschau va {title}",
+  "hover.changed": "gändert {date}",
+  "hover.open": "Öffnen",
+  "hover.create": "Notiz onlegn",
+  "hover.loading": "Die Vorschau lodt",
+  "hover.more": "Die Notiz geht weiter",
+  "hover.missing": "No koa Notiz mit dem Nomen",
+  "hover.ambiguous": "Mehrere Notizn hobn den Nomen",
+  "hover.attachment": "A Datei, koa Notiz"
+}
