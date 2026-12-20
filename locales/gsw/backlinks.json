@@ -1,0 +1,21 @@
+{
+  "mentions.link": "Link",
+  "mentions.linkLabel": "Die Erwähnig i {title}, Zile {line}, verlinke",
+  "mentions.linking": "Verlinke…",
+  "mentions.notLinkable": "I ere Tabälle nöd möglich: Alias nötig",
+  "mentions.linkAll": "Erschti i jeder Notiz verlinke",
+  "mentions.linkAllTitle": "Erschti Erwähnig i jeder Notiz verlinke?",
+  "mentions.linkAllText": "Verlinkt {title} i jeder Notiz vo de Liste, bis zu 500 Notize. Anderi Erwähnige bliibed normaler Text. Du chasch s rückgängig mache.",
+  "mentions.linkAllFiltered": "Verlinkt {title} i jeder Notiz vo de Liste (Filter: {filter}), bis zu 500 Notize. Anderi Erwähnige bliibed normaler Text. Du chasch s rückgängig mache.",
+  "mentions.cancel": "Abbräche",
+  "mentions.confirm": "Verlinke",
+  "mentions.linked": "In {title} verlinkt",
+  "mentions.linkedAll": "{count} Notize verlinkt",
+  "mentions.linkedOne": "1 Notiz verlinkt",
+  "mentions.skipped": "{count} Notize sind unveränderet blibe: i de Zwüschezit gänderet oder nöd läsbar",
+  "mentions.skipped.one": "{count} Notiz isch unveränderet blibe: i de Zwüschezit gänderet oder nöd läsbar",
+  "mentions.changed": "Die Notiz het gänderet; d Liste isch aktualisiert",
+  "mentions.noneLinked": "Nüt verlinkt: d Notize hend gänderet oder sind nöd läsbar gsi; d Liste isch aktualisiert",
+  "mentions.next": "Die nächschte 500 verlinke",
+  "mentions.notReady": "De Index list na Notize; probier s i eme Momänt nomal"
+}
