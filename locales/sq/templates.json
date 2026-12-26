@@ -1,0 +1,21 @@
+{
+  "templates.command": "Krijo shënim nga shablloni",
+  "templates.from": "Nga shablloni…",
+  "templates.newFrom": "Shënim i ri nga “{name}”",
+  "templates.find": "Gjej një shabllon",
+  "templates.list": "Shabllonet",
+  "templates.folder": "Dosja e shablloneve: {folder}",
+  "templates.choose": "Zgjidh dosjen…",
+  "templates.chooseTitle": "Dosja me shabllonet e tua",
+  "templates.use": "Përdor {name}",
+  "templates.useTop": "Përdor vetë depon",
+  "templates.none": "Ende nuk është zgjedhur një dosje shabllonesh. Një shabllon është një shënim i zakonshëm: vendosi shabllonet në një dosje dhe zgjidhe atë këtu. Kjo pajisje e mban mend.",
+  "templates.empty": "Nuk ka shënime në “{folder}”. Një shabllon është një shënim i zakonshëm: vendos një atje ose zgjidh një dosje tjetër.",
+  "templates.noMatch": "Asnjë shabllon nuk përputhet me “{query}”.",
+  "templates.places": "Në shënimin e ri plotësohen {{title}}, {{date}} dhe {{time}}. {{cursor}} është vendi ku fillon të shkruash.",
+  "templates.more": "Shfaqen vetëm {count} shabllonet e para. Zgjidh një dosje më të vogël për të parë të tjerat.",
+  "templates.gone": "Shablloni “{name}” nuk është më aty. Nuk u krijua asgjë.",
+  "templates.folderGone": "Dosja “{folder}” nuk u gjet. Zgjidh një tjetër.",
+  "templates.unsaved": "Shablloni “{name}” është i hapur dhe ndryshimet e fundit nuk u ruajtën dot. Nuk u krijua asgjë.",
+  "templates.changed": "Shablloni u ndryshua ndërkohë. Ende nuk u krijua asgjë: shtyp sërish Krijo për ta përdorur ashtu siç është tani."
+}

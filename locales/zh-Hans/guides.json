@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "从其他应用迁移",
-  "help.coming-from.body": "要把笔记从其他笔记应用搬过来？每个应用都有一份简短指南，说明哪些内容会自动迁移、怎样带上笔记、怎样在这里打开，以及有哪些不同。\n• Obsidian：直接打开你的笔记库文件夹。\n• Logseq：直接打开你的图谱文件夹。\n• Joplin：导出为 Markdown + Front Matter，然后打开该文件夹。\n• UpNote：导出为 Markdown，然后打开该文件夹。\n• Bear：导出为 Markdown（含附件），然后打开该文件夹。\n• Notion：导出为 Markdown & CSV，开启“导入”模块后导入该 ZIP 文件。\n• Evernote：将每个笔记本导出为 .enex 并保留文件；直接导入功能稍后推出，也可以手动粘贴笔记。\n• Apple 备忘录：将笔记导出为 Markdown，或复制粘贴。\n• 也可以从命令面板（“从…迁移”）和欢迎页打开这些指南。",
+  "help.coming-from.body": "要把笔记从其他笔记应用搬过来？每个应用都有一份简短指南，说明哪些内容会自动迁移、怎样带上笔记、怎样在这里打开，以及有哪些不同。\n• Obsidian：直接打开你的笔记库文件夹。\n• Logseq：直接打开你的图谱文件夹。\n• Joplin：导出为 Markdown + Front Matter，然后打开该文件夹。\n• UpNote：导出为 Markdown，然后打开该文件夹。\n• Bear：导出为 Markdown（含附件），然后打开该文件夹。\n• Notion：导出为 Markdown & CSV，开启“导入”模块后导入该 ZIP 文件。\n• Evernote：将每个笔记本导出为 .enex 并保留文件；笔记请手动粘贴。\n• Apple 备忘录：将笔记导出为 Markdown，或复制粘贴。\n• 也可以从命令面板（“从…迁移”）和欢迎页打开这些指南。",
   "guides.title": "从其他应用迁移",
   "guides.command": "从…迁移",
   "guides.welcome": "从其他应用迁移？",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "导出为 Markdown & CSV，然后导入该 ZIP 文件。",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "导出为 .enex 并保留文件；导入功能推出前，可手动粘贴笔记。",
+  "guides.evernote.line": "导出为 .enex 并保留文件；笔记请手动粘贴。",
   "guides.apple-notes": "Apple 备忘录",
   "guides.apple-notes.line": "将笔记导出为 Markdown，或复制粘贴。"
 }

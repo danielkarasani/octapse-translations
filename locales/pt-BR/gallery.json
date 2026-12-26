@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Ver modelos prontos",
+  "gallery.preview": "Prévia de “{name}”",
+  "gallery.sample": "Uma nova nota criada com este modelo fica assim:",
+  "gallery.into": "Os modelos adicionados vão para a pasta “{folder}”. Lá eles são notas suas, para mudar como quiser.",
+  "gallery.makes": "Com o primeiro modelo que você adicionar, a pasta “{folder}” é criada. Lá eles são notas suas, para mudar como quiser.",
+  "gallery.add": "Adicionar aos meus modelos",
+  "gallery.addAs": "Adicionar como “{name}”",
+  "gallery.there": "Já existe ali uma nota chamada “{name}”. Ela fica como está.",
+  "gallery.added": "“{name}” agora é um dos seus modelos."
+}

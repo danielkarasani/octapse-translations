@@ -37,7 +37,6 @@
   "search.fewerMatches": "Mostrar menos ocorrências",
   "search.filters": "Filtros ativos",
   "search.removeFilter": "Remover filtro {name}",
-  "tags.empty": "Ainda não há tags nesta pasta de notas.",
   "tags.list": "Tags",
   "tags.expand": "Expandir {tag}",
   "tags.collapse": "Recolher {tag}",

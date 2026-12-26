@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Prikaži",
+  "noteFilter.title": "Bilješke na popisu",
+  "noteFilter.all": "Sve bilješke",
+  "noteFilter.untagged": "Bez oznaka",
+  "noteFilter.today": "Izmijenjeno danas",
+  "noteFilter.only.untagged": "Samo bilješke bez oznaka",
+  "noteFilter.only.today": "Samo bilješke izmijenjene danas",
+  "noteFilter.none.untagged": "Svaka bilješka ima oznaku.",
+  "noteFilter.none.today": "Danas nije izmijenjena nijedna bilješka.",
+  "noteFilter.showAll": "Prikaži sve bilješke",
+  "treeBadge.today": "{count} danas",
+  "treeBadge.changed": "Izmijenjeno danas: {count}",
+  "treeBadge.untagged": "{count} bez oznaka",
+  "treeBadge.setting": "Prikaži brojeve ispod mapa"
+}

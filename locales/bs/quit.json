@@ -1,0 +1,10 @@
+{
+  "quit.title": "Tajmer još radi",
+  "quit.since": "{task}, od {time}",
+  "quit.stopSays": "„Zaustavi i izađi“ upisuje vrijeme do sada u dnevnu bilješku.",
+  "quit.keepSays": "Ako nastavi raditi, računa se i vrijeme dok je Octapse zatvoren. Otvori Octapse danas ili sutra da ga zaustaviš.",
+  "quit.pomodoroSays": "Ako nastavi raditi, Pomodoro teče dok je Octapse zatvoren i završava sam.",
+  "quit.stop": "Zaustavi i izađi",
+  "quit.keep": "Neka radi",
+  "quit.failed": "Tajmer se nije mogao zaustaviti, pa Octapse ostaje otvoren."
+}

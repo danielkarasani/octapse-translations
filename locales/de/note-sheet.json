@@ -1,0 +1,16 @@
+{
+  "noteSheet.position": "{at} von {count}",
+  "noteSheet.previous": "Vorherige Notiz",
+  "noteSheet.next": "Nächste Notiz",
+  "noteSheet.full": "Ganz öffnen",
+  "noteSheet.edit": "Hier bearbeiten",
+  "noteSheet.editRow": "Hier bearbeiten: {name}",
+  "noteSheet.loading": "Notiz wird gelesen",
+  "noteSheet.readFailed": "Die Notiz konnte nicht gelesen werden.",
+  "noteSheet.elsewhere": "In einem Bereich geöffnet: Bearbeite sie dort.",
+  "noteSheet.unsaved": "Die Änderungen sind noch nicht gespeichert. Diese Notiz bleibt hier geöffnet.",
+  "noteSheet.copied": "{name} hat sich zwischenzeitlich geändert: Dein Text ist in {path} gespeichert.",
+  "noteSheet.keepMine": "Meine Version behalten",
+  "noteSheet.useDisk": "Version vom Datenträger verwenden",
+  "noteSheet.discard": "Meine Änderungen verwerfen"
+}

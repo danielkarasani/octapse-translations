@@ -40,7 +40,6 @@
   "search.fewerMatches": "Prikaži manje podudaranja",
   "search.filters": "Aktivni filteri",
   "search.removeFilter": "Ukloni filter {name}",
-  "tags.empty": "U ovom spremištu još nema oznaka.",
   "tags.list": "Oznake",
   "tags.expand": "Proširi {tag}",
   "tags.collapse": "Sažmi {tag}",

@@ -1,0 +1,13 @@
+{
+  "align.center": "Align centre",
+  "align.right": "Align right",
+  "align.left": "Align left",
+  "align.none": "There is nothing to align here",
+  "align.long": "That is too long to align: at most 200 lines at a time",
+  "align.open": "This cannot be aligned: a code block, formula or HTML in it is not closed",
+  "align.busy": "This long note is still being read. Try again in a moment.",
+  "align.reading": "This note is in the reading view. Switch to editing first.",
+  "columns.insert": "Columns",
+  "columns.first": "First column",
+  "columns.second": "Second column"
+}

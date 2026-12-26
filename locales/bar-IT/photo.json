@@ -1,0 +1,20 @@
+{
+  "photo.open": "Details",
+  "photo.openOf": "Details va {name}",
+  "photo.title": "Fotodetails",
+  "photo.size": "Greaß",
+  "photo.pixels": "{width} × {height} Pixel",
+  "photo.taken": "Aufgnummen",
+  "photo.camera": "Kamera",
+  "photo.lens": "Objektiv",
+  "photo.exposure": "Belichtung",
+  "photo.seconds": "{time} s",
+  "photo.place": "Ort",
+  "photo.noPlace": "In der Datei isch koa Ort gspeichert.",
+  "photo.unreadPlace": "De Datei nennt vielleicht an Ort, den Octapse net als Koordinatn lesn konn.",
+  "photo.copyPlace": "Koordinatn kopiern",
+  "photo.copied": "Koordinatn kopiert",
+  "photo.copyFailed": "Kopiern isch net gongen. Markier de Koordinatn und kopier sie.",
+  "photo.export": "Um es Foto ohne Ort und Kamera weiterzugebm, exportier de Notiz: De Kopien lossn boades weck, und der Export nennt jeds Foto, des er net säubern hot kennen. De Datei bleib, wia sie isch.",
+  "photo.none": "Aus der Datei hobm koane Details glesn wern kennen."
+}

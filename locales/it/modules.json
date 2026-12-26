@@ -32,7 +32,6 @@
   "module.planner.name": "Pianificatore",
   "module.planner.about": "Una coda del giorno nel tuo ordine, un timer di focus e un registro del tempo nelle note del giorno.",
   "module.reminders.name": "Promemoria",
-  "module.reminders.about": "Ti avvisa prima della scadenza di un’attività, per le attività con @remind. Per ora solo su Linux.",
   "module.today.name": "Oggi",
   "module.today.about": "Una sola vista per la giornata: la nota del giorno, un elenco di focus e l’agenda.",
   "module.typst.name": "Typst",

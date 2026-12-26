@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Mostrar",
+  "noteFilter.title": "Notas a mostrar na lista",
+  "noteFilter.all": "Todas as notas",
+  "noteFilter.untagged": "Sem tags",
+  "noteFilter.today": "Alteradas hoje",
+  "noteFilter.only.untagged": "Só notas sem tags",
+  "noteFilter.only.today": "Só notas alteradas hoje",
+  "noteFilter.none.untagged": "Todas as notas têm uma tag.",
+  "noteFilter.none.today": "Nenhuma nota foi alterada hoje.",
+  "noteFilter.showAll": "Mostrar todas as notas",
+  "treeBadge.today": "{count} hoje",
+  "treeBadge.changed": "Alteradas hoje: {count}",
+  "treeBadge.untagged": "{count} sem tags",
+  "treeBadge.setting": "Mostrar números sob as pastas"
+}

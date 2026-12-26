@@ -12,6 +12,10 @@
   "tasks.more": "Pokaż więcej",
   "tasks.repeated": "Gotowe. Następne: {date}",
   "tasks.repeatedNoDate": "Gotowe. Następne jest powyżej.",
+  "tasks.subtasksDone": "Odhaczono też {count} podzadania.",
+  "tasks.subtasksDone.one": "Odhaczono też {count} podzadanie.",
+  "tasks.subtasksDone.few": "Odhaczono też {count} podzadania.",
+  "tasks.subtasksDone.many": "Odhaczono też {count} podzadań.",
   "tasks.undo": "Cofnij",
   "tasks.undoChanged": "Notatka zmieniła się w międzyczasie; nic nie cofnięto.",
   "tasks.dateMenu": "Data: {text}",
@@ -21,5 +25,11 @@
   "tasks.unplanned": "Już nie zaplanowane.",
   "tasks.dateSame": "Zadanie ma już tę datę.",
   "tasks.dateBusy": "Ta notatka ma niezapisane zmiany, których nie widać na ekranie. Otwórz notatkę, potem spróbuj ponownie.",
-  "tasks.dateRefused": "Tej daty nie można zmienić z listy bez zmiany większej części wiersza. Zmień ją w notatce."
+  "tasks.dateRefused": "Tej daty nie można zmienić z listy bez zmiany większej części wiersza. Zmień ją w notatce.",
+  "settings.ticks": "Odhaczanie zadań",
+  "settings.ticks.date": "Zapisuj datę przy odhaczeniu zadania",
+  "settings.ticks.date.hint": "Dodaje ✅ i dzień na końcu wiersza, tak jak wtyczka Tasks do Obsidiana. Ponowne otwarcie zadania usuwa tę datę.",
+  "settings.ticks.subtasks": "Odhaczenie zadania odhacza jego podzadania",
+  "settings.ticks.subtasks.hint": "Odhaczane jest też każde otwarte zadanie wcięte pod nim; anulowane zostają. Ponowne otwarcie zadania zostawia jego podzadania bez zmian.",
+  "tasks.fields.changed": "Pola zmieniono gdzie indziej po otwarciu tej strony, więc nic nie zapisano. Zapisz ponownie, aby zastąpić je swoimi. Aby najpierw zobaczyć tamte, zamknij ustawienia i otwórz je ponownie."
 }

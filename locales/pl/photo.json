@@ -1,0 +1,20 @@
+{
+  "photo.open": "Szczegóły",
+  "photo.openOf": "Szczegóły: {name}",
+  "photo.title": "Szczegóły zdjęcia",
+  "photo.size": "Rozmiar",
+  "photo.pixels": "{width} × {height} pikseli",
+  "photo.taken": "Wykonano",
+  "photo.camera": "Aparat",
+  "photo.lens": "Obiektyw",
+  "photo.exposure": "Ekspozycja",
+  "photo.seconds": "{time} s",
+  "photo.place": "Miejsce",
+  "photo.noPlace": "W tym pliku nie zapisano miejsca.",
+  "photo.unreadPlace": "Ten plik może zawierać miejsce, którego Octapse nie potrafi odczytać jako współrzędnych.",
+  "photo.copyPlace": "Kopiuj współrzędne",
+  "photo.copied": "Skopiowano współrzędne",
+  "photo.copyFailed": "Nie udało się skopiować. Zaznacz współrzędne i skopiuj je.",
+  "photo.export": "Aby udostępnić zdjęcie bez miejsca i aparatu, wyeksportuj notatkę: kopie ich nie zawierają, a eksport wskaże każde zdjęcie, którego nie udało się oczyścić. Ten plik pozostaje bez zmian.",
+  "photo.none": "Nie udało się odczytać szczegółów z tego pliku."
+}

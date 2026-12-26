@@ -1,0 +1,10 @@
+{
+  "quit.title": "Un timer è ancora in corso",
+  "quit.since": "{task}, dalle {time}",
+  "quit.stopSays": "“Ferma ed esci” scrive il tempo fino a ora nella nota del giorno.",
+  "quit.keepSays": "Se continua, conta anche il tempo in cui Octapse è chiuso. Apri Octapse oggi o domani per fermarlo.",
+  "quit.pomodoroSays": "Se continua, il Pomodoro va avanti mentre Octapse è chiuso e finisce da solo.",
+  "quit.stop": "Ferma ed esci",
+  "quit.keep": "Lascia in corso",
+  "quit.failed": "Non è stato possibile fermare il timer, quindi Octapse resta aperto."
+}

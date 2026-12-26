@@ -1,0 +1,13 @@
+{
+  "align.center": "Zentrieren",
+  "align.right": "Rechtsbündig",
+  "align.left": "Linksbündig",
+  "align.none": "Hier gibt es nichts auszurichten",
+  "align.long": "Das ist zu lang zum Ausrichten: höchstens 200 Zeilen auf einmal",
+  "align.open": "Das lässt sich nicht ausrichten: Ein Codeblock, eine Formel oder HTML darin ist nicht geschlossen",
+  "align.busy": "Diese lange Notiz wird noch gelesen. Versuche es gleich noch einmal.",
+  "align.reading": "Diese Notiz ist in der Leseansicht. Wechsle zuerst zum Bearbeiten.",
+  "columns.insert": "Spalten",
+  "columns.first": "Erste Spalte",
+  "columns.second": "Zweite Spalte"
+}

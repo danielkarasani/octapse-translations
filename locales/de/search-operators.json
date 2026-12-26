@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Genauer suchen",
+  "searchOps.line": "Wörter in einer Zeile",
+  "searchOps.block": "Wörter in einem Absatz",
+  "searchOps.section": "Wörter unter einer Überschrift",
+  "searchOps.task": "Wörter in einer Aufgabe",
+  "searchOps.taskTodo": "Wörter in einer offenen Aufgabe",
+  "searchOps.taskDone": "Wörter in einer erledigten Aufgabe",
+  "searchOps.has": "Nur Notizen mit solchem Inhalt:",
+  "searchOps.minus": "Ein Minus davor lässt diese Notizen weg: {example}"
+}

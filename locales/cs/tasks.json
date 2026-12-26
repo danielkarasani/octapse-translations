@@ -12,6 +12,9 @@
   "tasks.more": "Zobrazit více",
   "tasks.repeated": "Hotovo. Další: {date}",
   "tasks.repeatedNoDate": "Hotovo. Další je nad ním.",
+  "tasks.subtasksDone": "Odškrtnuto také {count} podúkolů.",
+  "tasks.subtasksDone.one": "Odškrtnut také {count} podúkol.",
+  "tasks.subtasksDone.few": "Odškrtnuty také {count} podúkoly.",
   "tasks.undo": "Vrátit zpět",
   "tasks.undoChanged": "Poznámka se mezitím změnila; nic nebylo vráceno.",
   "tasks.dateMenu": "Datum: {text}",
@@ -21,5 +24,11 @@
   "tasks.unplanned": "Už není naplánováno.",
   "tasks.dateSame": "Úkol už toto datum má.",
   "tasks.dateBusy": "Tato poznámka má neuložené změny, které nejsou na obrazovce. Otevři poznámku a zkus to znovu.",
-  "tasks.dateRefused": "Toto datum nelze ze seznamu změnit, aniž by se změnilo víc na řádku. Změň ho v poznámce."
+  "tasks.dateRefused": "Toto datum nelze ze seznamu změnit, aniž by se změnilo víc na řádku. Změň ho v poznámce.",
+  "settings.ticks": "Odškrtávání úkolů",
+  "settings.ticks.date": "Zapsat datum při odškrtnutí úkolu",
+  "settings.ticks.date.hint": "Přidá na konec řádku ✅ a den, stejně jako plugin Tasks pro Obsidian. Když úkol znovu otevřete, toto datum se odstraní.",
+  "settings.ticks.subtasks": "Odškrtnutí úkolu odškrtne i jeho podúkoly",
+  "settings.ticks.subtasks.hint": "Odškrtne se i každý otevřený úkol odsazený pod ním; zrušené zůstanou. Když úkol znovu otevřete, jeho podúkoly zůstanou, jak jsou.",
+  "tasks.fields.changed": "Pole byla od otevření této stránky změněna jinde, proto se nic neuložilo. Dalším uložením je nahradíte svými. Chcete-li nejdřív vidět ta druhá, zavřete nastavení a znovu je otevřete."
 }

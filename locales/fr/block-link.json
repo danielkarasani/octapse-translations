@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "« {name} » : ce bloc a maintenant l’ID ^{id}. Annuler retire le lien ; l’ID reste, car d’autres liens peuvent l’utiliser.",
+  "blockLink.noLink": "« {name} » : le bloc a maintenant l’ID ^{id}, mais aucun lien n’a été écrit, car le curseur est ailleurs entre-temps.",
+  "blockLink.unsaved": "« {name} » est ouverte et n’a pas pu être enregistrée. Rien n’a été écrit.",
+  "blockLink.changed": "« {name} » a changé entre-temps. Rien n’a été écrit ; choisir de nouveau le bloc.",
+  "blockLink.noPlace": "Un ID ici changerait la lecture de la note, donc rien n’a été écrit. Faire un lien vers le bloc au-dessus ou au-dessous.",
+  "blockLink.busy": "Rien n’a été écrit : une importation ou une restauration est en cours. Réessayer quand elle sera terminée.",
+  "blockLink.none": "Placer d’abord le curseur dans le texte d’un bloc.",
+  "blockLink.reading": "Cette note est ouverte en lecture seule. Passer d’abord à la modification.",
+  "blockLink.lone": "Ce fichier est en dehors de tout dossier de notes : aucun lien n’y mène.",
+  "blockLink.copied": "Lien vers ce bloc copié",
+  "blockLink.copiedNew": "Lien vers ce bloc copié. Le bloc a maintenant l’ID ^{id}.",
+  "blockLink.copiedHeading": "Lien vers ce titre copié",
+  "blockLink.earlier": "Un titre précédent porte le même nom, et le lien y mènerait. Placer le curseur dans le texte sous ce titre.",
+  "blockLink.badHeading": "Un lien ne peut pas contenir le nom de ce titre ([ ] | ou ^ au début). Placer le curseur dans le texte au-dessous."
+}

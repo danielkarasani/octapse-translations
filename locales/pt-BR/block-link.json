@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "“{name}”: este bloco agora tem o ID ^{id}. Desfazer remove o link; o ID fica, pois outros links podem usá-lo.",
+  "blockLink.noLink": "“{name}”: o bloco agora tem o ID ^{id}, mas nenhum link foi escrito, porque o cursor já está em outro lugar.",
+  "blockLink.unsaved": "“{name}” está aberta e não foi possível salvá-la. Nada foi escrito.",
+  "blockLink.changed": "“{name}” mudou enquanto isso. Nada foi escrito; escolha o bloco de novo.",
+  "blockLink.noPlace": "Um ID aqui mudaria a forma como a nota é lida, então nada foi escrito. Crie o link para o bloco acima ou abaixo.",
+  "blockLink.busy": "Nada foi escrito: há uma importação ou restauração em andamento. Tente de novo quando terminar.",
+  "blockLink.none": "Coloque primeiro o cursor no texto de um bloco.",
+  "blockLink.reading": "Esta nota está aberta somente para leitura. Mude primeiro para a edição.",
+  "blockLink.lone": "Este arquivo está fora de qualquer pasta de notas, então nenhum link leva a ele.",
+  "blockLink.copied": "Link para este bloco copiado",
+  "blockLink.copiedNew": "Link para este bloco copiado. O bloco agora tem o ID ^{id}.",
+  "blockLink.copiedHeading": "Link para este título copiado",
+  "blockLink.earlier": "Um título anterior tem o mesmo nome, e o link levaria até ele. Coloque o cursor no texto abaixo deste título.",
+  "blockLink.badHeading": "Um link não pode conter o nome deste título ([ ] | ou ^ no início). Coloque o cursor no texto abaixo dele."
+}

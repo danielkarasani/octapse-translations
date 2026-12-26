@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "“{name}”：此块现在的 ID 为 ^{id}。撤销会移除链接；ID 会保留，因为其他链接可能会用到它。",
+  "blockLink.noLink": "“{name}”：该块现在的 ID 为 ^{id}，但由于光标已移到别处，未写入链接。",
+  "blockLink.unsaved": "“{name}”已打开但无法保存。未写入任何内容。",
+  "blockLink.changed": "“{name}”在此期间已更改。未写入任何内容；请重新选择块。",
+  "blockLink.noPlace": "在此处添加 ID 会改变笔记的解读方式，因此未写入任何内容。请链接到其上方或下方的块。",
+  "blockLink.busy": "未写入任何内容：正在导入或恢复。请在完成后重试。",
+  "blockLink.none": "请先将光标放在某个块的文本中。",
+  "blockLink.reading": "此笔记以只读方式打开。请先切换到编辑。",
+  "blockLink.lone": "此文件不在任何笔记文件夹中，因此没有链接指向它。",
+  "blockLink.copied": "已复制指向此块的链接",
+  "blockLink.copiedNew": "已复制指向此块的链接。该块现在的 ID 为 ^{id}。",
+  "blockLink.copiedHeading": "已复制指向此标题的链接",
+  "blockLink.earlier": "前面有一个同名标题，链接会指向那里。请将光标放在此标题下方的文本中。",
+  "blockLink.badHeading": "链接无法包含此标题的名称（[ ] | 或开头的 ^）。请将光标放在其下方的文本中。"
+}

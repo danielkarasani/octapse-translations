@@ -32,7 +32,6 @@
   "module.planner.name": "プランナー",
   "module.planner.about": "好きな順に並べる1日のキュー、フォーカスタイマー、デイリーノートの時間記録です。",
   "module.reminders.name": "リマインダー",
-  "module.reminders.about": "@remind のあるタスクについて、期限の前に通知します。現在は Linux のみです。",
   "module.today.name": "今日",
   "module.today.about": "1日のための表示です。今日のデイリーノート、フォーカスリスト、予定を表示します。",
   "module.typst.name": "Typst",

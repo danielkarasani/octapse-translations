@@ -1,0 +1,20 @@
+{
+  "photo.open": "Hollësi",
+  "photo.openOf": "Hollësi për {name}",
+  "photo.title": "Hollësi të fotos",
+  "photo.size": "Madhësia",
+  "photo.pixels": "{width} × {height} piksela",
+  "photo.taken": "Shkrepur më",
+  "photo.camera": "Kamera",
+  "photo.lens": "Objektivi",
+  "photo.exposure": "Ekspozimi",
+  "photo.seconds": "{time} s",
+  "photo.place": "Vendi",
+  "photo.noPlace": "Në këtë skedar nuk është ruajtur asnjë vend.",
+  "photo.unreadPlace": "Ky skedar mund të përmendë një vend që Octapse nuk mund ta lexojë si koordinata.",
+  "photo.copyPlace": "Kopjo koordinatat",
+  "photo.copied": "Koordinatat u kopjuan",
+  "photo.copyFailed": "Nuk u kopjua dot. Përzgjidhni koordinatat dhe kopjojini.",
+  "photo.export": "Për ta ndarë pa vendin dhe kamerën, eksportoni shënimin: kopjet nuk i përmbajnë dhe eksporti tregon çdo foto që nuk mundi ta pastrojë. Ky skedar mbetet siç është.",
+  "photo.none": "Nga ky skedar nuk u lexuan dot hollësi."
+}

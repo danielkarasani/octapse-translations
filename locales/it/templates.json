@@ -1,0 +1,21 @@
+{
+  "templates.command": "Crea nota da modello",
+  "templates.from": "Da modello…",
+  "templates.newFrom": "Nuova nota da “{name}”",
+  "templates.find": "Cerca un modello",
+  "templates.list": "Modelli",
+  "templates.folder": "Cartella dei modelli: {folder}",
+  "templates.choose": "Scegli cartella…",
+  "templates.chooseTitle": "Cartella con i tuoi modelli",
+  "templates.use": "Usa {name}",
+  "templates.useTop": "Usa la cartella principale",
+  "templates.none": "Non hai ancora scelto una cartella dei modelli. Un modello è una nota normale: metti i tuoi modelli in una cartella e sceglila qui. Questo dispositivo la ricorda.",
+  "templates.empty": "In “{folder}” non ci sono note. Un modello è una nota normale: mettine una lì o scegli un’altra cartella.",
+  "templates.noMatch": "Nessun modello corrisponde a “{query}”.",
+  "templates.places": "Nella nuova nota {{title}}, {{date}} e {{time}} vengono compilati. {{cursor}} è il punto in cui inizi a scrivere.",
+  "templates.more": "Sono elencati solo i primi {count} modelli. Scegli una cartella più piccola per vedere gli altri.",
+  "templates.gone": "Il modello “{name}” non c’è più. Non è stato creato nulla.",
+  "templates.folderGone": "La cartella “{folder}” non è stata trovata. Scegline un’altra.",
+  "templates.unsaved": "Il modello “{name}” è aperto e le sue ultime modifiche non sono state salvate. Non è stato creato nulla.",
+  "templates.changed": "Nel frattempo il modello è stato modificato. Non è ancora stato creato nulla: premi di nuovo Crea per usarlo com’è adesso."
+}

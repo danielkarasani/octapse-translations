@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Search more exactly",
+  "searchOps.line": "words on one line",
+  "searchOps.block": "words in one paragraph",
+  "searchOps.section": "words under one heading",
+  "searchOps.task": "words in one task",
+  "searchOps.taskTodo": "words in one open task",
+  "searchOps.taskDone": "words in one done task",
+  "searchOps.has": "Only notes with such content:",
+  "searchOps.minus": "A minus before it leaves those notes out: {example}"
+}

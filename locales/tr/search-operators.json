@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Daha kesin ara",
+  "searchOps.line": "aynı satırdaki sözcükler",
+  "searchOps.block": "aynı paragraftaki sözcükler",
+  "searchOps.section": "aynı başlık altındaki sözcükler",
+  "searchOps.task": "aynı görevdeki sözcükler",
+  "searchOps.taskTodo": "açık bir görevdeki sözcükler",
+  "searchOps.taskDone": "bitmiş bir görevdeki sözcükler",
+  "searchOps.has": "Yalnızca şu içeriği olan notlar:",
+  "searchOps.minus": "Önüne konan eksi o notları dışarıda bırakır: {example}"
+}

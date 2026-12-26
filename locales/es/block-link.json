@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "«{name}»: este bloque ahora tiene el ID ^{id}. Deshacer quita el enlace; el ID se queda, porque otros enlaces pueden usarlo.",
+  "blockLink.noLink": "«{name}»: el bloque ahora tiene el ID ^{id}, pero no se escribió ningún enlace, porque el cursor ya está en otro sitio.",
+  "blockLink.unsaved": "«{name}» está abierta y no se pudo guardar. No se escribió nada.",
+  "blockLink.changed": "«{name}» cambió mientras tanto. No se escribió nada; elige el bloque de nuevo.",
+  "blockLink.noPlace": "Un ID aquí cambiaría cómo se lee la nota, así que no se escribió nada. Enlaza el bloque de arriba o el de abajo.",
+  "blockLink.busy": "No se escribió nada: hay una importación o una restauración en curso. Inténtalo de nuevo cuando termine.",
+  "blockLink.none": "Pon primero el cursor en el texto de un bloque.",
+  "blockLink.reading": "Esta nota está abierta solo para lectura. Cambia primero a edición.",
+  "blockLink.lone": "Este archivo está fuera de cualquier carpeta de notas, así que ningún enlace lleva a él.",
+  "blockLink.copied": "Enlace a este bloque copiado",
+  "blockLink.copiedNew": "Enlace a este bloque copiado. El bloque ahora tiene el ID ^{id}.",
+  "blockLink.copiedHeading": "Enlace a este encabezado copiado",
+  "blockLink.earlier": "Un encabezado anterior tiene el mismo nombre y el enlace llevaría allí. Pon el cursor en el texto debajo de este encabezado.",
+  "blockLink.badHeading": "Un enlace no puede contener el nombre de este encabezado ([ ] | o ^ al principio). Pon el cursor en el texto de debajo."
+}

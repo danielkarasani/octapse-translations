@@ -6,5 +6,10 @@
   "welcome.problemListed": "Wurde der Ordner verschoben oder gelöscht, wähle seinen neuen Ort oder entferne ihn aus der Liste unten. Deine Notizen bleiben unverändert.",
   "welcome.forget": "Aus Liste entfernen",
   "welcome.notFound": "Ordner nicht gefunden",
-  "welcome.rowFailed": "Ließ sich nicht öffnen"
+  "welcome.rowFailed": "Ließ sich nicht öffnen",
+  "welcome.start": "Losschreiben",
+  "welcome.startHint": "Deine Notizen kommen in den Ordner „{name}“ unter „Dokumente“, als einfache Dateien, die jede App lesen kann.",
+  "welcome.chooseShared": "Ordner wählen…",
+  "welcome.noteName": "Willkommen",
+  "welcome.noteText": "# Willkommen bei Octapse\n\nDiese Notiz ist eine einfache Markdown-Datei in deinem Notizordner. Ändere oder lösche sie, wann du willst.\n\n## Schreiben\n\nTippe irgendwo. Octapse speichert, während du schreibst.\n\n## Verlinken\n\nSetze den Namen einer Notiz in doppelte eckige Klammern, um auf sie zu verlinken, zum Beispiel [[Ideen]].\n\n## Taggen\n\nFüge mit # einen Tag hinzu, zum Beispiel #erste-schritte. „Tags“ zeigt alle Tags des Notizordners.\n\n## Aufgaben\n\n- [ ] Hake dieses Kästchen ab, um eine Aufgabe zu erledigen\n- [ ] Gib einer Aufgabe ein Datum @due({due})\n"
 }

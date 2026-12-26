@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Shfleto shabllone të gatshme",
+  "gallery.preview": "Pamje paraprake e “{name}”",
+  "gallery.sample": "Një shënim i ri nga ky shabllon duket kështu:",
+  "gallery.into": "Shabllonet e shtuara shkojnë në dosjen “{folder}”. Atje janë shënimet e tua, që t’i ndryshosh si të duash.",
+  "gallery.makes": "Me shabllonin e parë që shton krijohet dosja “{folder}”. Atje janë shënimet e tua, që t’i ndryshosh si të duash.",
+  "gallery.add": "Shto te shabllonet e mia",
+  "gallery.addAs": "Shto si “{name}”",
+  "gallery.there": "Një shënim me emrin “{name}” është tashmë atje. Mbetet siç është.",
+  "gallery.added": "“{name}” tani është një nga shabllonet e tua."
+}

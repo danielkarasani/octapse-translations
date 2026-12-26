@@ -1,0 +1,20 @@
+{
+  "ai.title": "Drži dalje od AI-ja",
+  "ai.intro": "Nijedna AI funkcija u Octapseu ne smije čitati ove foldere ni bilo šta u njima. Danas ništa ne čita tvoje bilješke pomoću AI-ja; ovo važi za sve što dođe.",
+  "ai.none": "Nijedan folder nije izuzet.",
+  "ai.missing": "Ovaj folder se ne može pronaći. Dok se ne vrati ili ga ovdje ne ukloniš, AI ne smije čitati ništa.",
+  "ai.remove": "Ukloni „{name}“",
+  "ai.add": "Dodaj folder…",
+  "ai.pick": "Drži folder dalje od AI-ja",
+  "ai.use": "Drži „{name}“ dalje",
+  "ai.useAll": "Drži cijelo spremište dalje",
+  "ai.moves": "Folder koji premjestiš ili preimenuješ u Octapseu ostaje izuzet. Ono što iz njega izneseš ne ostaje.",
+  "ai.oneNote": "Za jednu bilješku otvori njen meni ⋯ i izaberi „{menu}“.",
+  "ai.added": "„{name}“ je sada dalje od AI-ja.",
+  "ai.removed": "„{name}“ više nije na ovoj listi.",
+  "ai.noteHint": "Kad je ovo uključeno, nijedna AI funkcija u Octapseu ne smije čitati ovu bilješku. Za cijele foldere: „{settings}“ → „{page}“.",
+  "ai.held": "Uklonjeno na drugom uređaju. Ovaj uređaj ga drži dalje dok ga ovdje ne dozvoliš.",
+  "ai.allow": "Dozvoli ovdje",
+  "ai.lost": "Ovaj uređaj više ne može pročitati koje je foldere držao dalje. Dok ne počneš iznova, AI ne smije čitati ništa.",
+  "ai.again": "Počni iznova"
+}

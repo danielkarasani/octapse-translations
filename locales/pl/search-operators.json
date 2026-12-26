@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Szukaj dokładniej",
+  "searchOps.line": "słowa w jednym wierszu",
+  "searchOps.block": "słowa w jednym akapicie",
+  "searchOps.section": "słowa pod jednym nagłówkiem",
+  "searchOps.task": "słowa w jednym zadaniu",
+  "searchOps.taskTodo": "słowa w otwartym zadaniu",
+  "searchOps.taskDone": "słowa w ukończonym zadaniu",
+  "searchOps.has": "Tylko notatki z taką treścią:",
+  "searchOps.minus": "Minus z przodu pomija te notatki: {example}"
+}

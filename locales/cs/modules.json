@@ -32,7 +32,6 @@
   "module.planner.name": "Plánovač",
   "module.planner.about": "Denní fronta ve tvém pořadí, časovač soustředění a záznam času v denních poznámkách.",
   "module.reminders.name": "Připomínky",
-  "module.reminders.about": "Upozorní tě před termínem úkolu, u úkolů s @remind. Zatím jen Linux.",
   "module.today.name": "Dnes",
   "module.today.about": "Jedno zobrazení dne: dnešní denní poznámka, seznam soustředění a agenda.",
   "module.typst.name": "Typst",

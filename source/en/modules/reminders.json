@@ -1,0 +1,12 @@
+{
+  "title": "Reminders",
+  "open": "Reminders settings",
+  "allDay": "Time for all-day reminders",
+  "allDayHint": "A task with a due date but no time is reminded at this time on its due day, less the lead.",
+  "saved": "Saved",
+  "failed": "Could not save the setting",
+  "changed": "The setting changed on disk; reloaded",
+  "unset": "Some reminders could not be set. Octapse tries again when you come back to the app or change a note with a reminder.",
+  "unshownOne": "Your system did not show this reminder: {names}. Octapse tries again.",
+  "unshown": "Your system did not show {count} reminders: {names}. Octapse tries again."
+}

@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Zeigen",
+  "noteFilter.title": "Notizen in der Liste",
+  "noteFilter.all": "Alle Notizen",
+  "noteFilter.untagged": "Ohne Tag",
+  "noteFilter.today": "Heute geändert",
+  "noteFilter.only.untagged": "Nur Notizen ohne Tag",
+  "noteFilter.only.today": "Nur heute geänderte Notizen",
+  "noteFilter.none.untagged": "Jede Notiz hat einen Tag.",
+  "noteFilter.none.today": "Heute wurde keine Notiz geändert.",
+  "noteFilter.showAll": "Alle Notizen zeigen",
+  "treeBadge.today": "{count} heute",
+  "treeBadge.changed": "{count} heute geändert",
+  "treeBadge.untagged": "{count} ohne Tag",
+  "treeBadge.setting": "Zahlen unter Ordnern zeigen"
+}

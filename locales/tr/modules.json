@@ -32,7 +32,6 @@
   "module.planner.name": "Planlayıcı",
   "module.planner.about": "Kendi sıranda bir gün kuyruğu, odak zamanlayıcısı ve günlük notlarında zaman kaydı.",
   "module.reminders.name": "Hatırlatıcılar",
-  "module.reminders.about": "@remind olan görevler için bitişten önce bildirim gönderir. Şimdilik Linux.",
   "module.today.name": "Bugün",
   "module.today.about": "Gün için tek görünüm: bugünün günlük notu, bir odak listesi ve ajanda.",
   "module.typst.name": "Typst",

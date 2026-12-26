@@ -1,0 +1,12 @@
+{
+  "caption.command": "Edit picture caption",
+  "caption.label": "Caption",
+  "caption.save": "Save",
+  "caption.close": "Close",
+  "caption.none": "Put the cursor on a picture first",
+  "caption.reading": "This note is in the reading view. Switch to editing, then edit the caption.",
+  "caption.gone": "The picture changed: open its caption again.",
+  "caption.marks": "A caption here cannot hold |, [ or ]",
+  "caption.slash": "A caption before a width cannot end with \\",
+  "caption.number": "A number alone would be read as the picture’s width. Add a word."
+}

@@ -1,0 +1,10 @@
+{
+  "quit.title": "Um cronômetro ainda está rodando",
+  "quit.since": "{task}, desde {time}",
+  "quit.stopSays": "“Parar e sair” grava o tempo até agora na nota do dia.",
+  "quit.keepSays": "Se continuar, o tempo em que o Octapse está fechado também conta. Abra o Octapse hoje ou amanhã para pará-lo.",
+  "quit.pomodoroSays": "Se continuar, o Pomodoro segue enquanto o Octapse está fechado e termina sozinho.",
+  "quit.stop": "Parar e sair",
+  "quit.keep": "Deixar rodando",
+  "quit.failed": "Não foi possível parar o cronômetro, então o Octapse continua aberto."
+}

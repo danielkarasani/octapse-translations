@@ -1,0 +1,21 @@
+{
+  "templates.command": "Crear nota desde plantilla",
+  "templates.from": "Desde plantilla…",
+  "templates.newFrom": "Nueva nota desde «{name}»",
+  "templates.find": "Buscar una plantilla",
+  "templates.list": "Plantillas",
+  "templates.folder": "Carpeta de plantillas: {folder}",
+  "templates.choose": "Elegir carpeta…",
+  "templates.chooseTitle": "Carpeta con tus plantillas",
+  "templates.use": "Usar {name}",
+  "templates.useTop": "Usar la propia carpeta de notas",
+  "templates.none": "Todavía no hay una carpeta de plantillas elegida. Una plantilla es una nota normal: pon tus plantillas en una carpeta y elígela aquí. Este dispositivo la recuerda.",
+  "templates.empty": "No hay notas en «{folder}». Una plantilla es una nota normal: pon una ahí o elige otra carpeta.",
+  "templates.noMatch": "Ninguna plantilla coincide con «{query}».",
+  "templates.places": "En la nota nueva se rellenan {{title}}, {{date}} y {{time}}. {{cursor}} es donde empiezas a escribir.",
+  "templates.more": "Solo se muestran las primeras {count} plantillas. Elige una carpeta más pequeña para ver las demás.",
+  "templates.gone": "La plantilla «{name}» ya no está. No se ha creado nada.",
+  "templates.folderGone": "No se encuentra la carpeta «{folder}». Elige otra.",
+  "templates.unsaved": "La plantilla «{name}» está abierta y sus últimos cambios no se pudieron guardar. No se ha creado nada.",
+  "templates.changed": "La plantilla ha cambiado mientras tanto. Aún no se ha creado nada: pulsa Crear otra vez para usarla como está ahora."
+}

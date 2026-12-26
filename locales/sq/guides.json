@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Nga një aplikacion tjetër",
-  "help.coming-from.body": "Po i sillni shënimet nga një aplikacion tjetër shënimesh? Një udhëzues i shkurtër për çdo aplikacion tregon çfarë kalon vetë, si t’i sillni shënimet, si t’i hapni këtu dhe çfarë duket ndryshe.\n• Obsidian: hapni dosjen e depos ashtu siç është.\n• Logseq: hapni dosjen e grafit ashtu siç është.\n• Joplin: eksportoni si Markdown + Front Matter, pastaj hapni atë dosje.\n• UpNote: eksportoni si Markdown, pastaj hapni atë dosje.\n• Bear: eksportoni si Markdown me bashkëngjitje, pastaj hapni atë dosje.\n• Notion: eksportoni si Markdown & CSV, pastaj importoni skedarin zip kur të jetë aktiv moduli i importimit.\n• Evernote: eksportoni çdo bllok shënimesh si .enex dhe ruani skedarët; importimi i drejtpërdrejtë vjen më vonë, ose ngjitini shënimet me dorë.\n• Apple Notes: eksportoni shënimet si Markdown ose kopjojini dhe ngjitini.\n• Udhëzuesit hapen edhe nga paleta e komandave („Nga…“) dhe nga ekrani i mirëseardhjes.",
+  "help.coming-from.body": "Po i sillni shënimet nga një aplikacion tjetër shënimesh? Një udhëzues i shkurtër për çdo aplikacion tregon çfarë kalon vetë, si t’i sillni shënimet, si t’i hapni këtu dhe çfarë duket ndryshe.\n• Obsidian: hapni dosjen e depos ashtu siç është.\n• Logseq: hapni dosjen e grafit ashtu siç është.\n• Joplin: eksportoni si Markdown + Front Matter, pastaj hapni atë dosje.\n• UpNote: eksportoni si Markdown, pastaj hapni atë dosje.\n• Bear: eksportoni si Markdown me bashkëngjitje, pastaj hapni atë dosje.\n• Notion: eksportoni si Markdown & CSV, pastaj importoni skedarin zip kur të jetë aktiv moduli i importimit.\n• Evernote: eksportoni çdo bllok shënimesh si .enex dhe ruani skedarët; ngjitini shënimet me dorë.\n• Apple Notes: eksportoni shënimet si Markdown ose kopjojini dhe ngjitini.\n• Udhëzuesit hapen edhe nga paleta e komandave („Nga…“) dhe nga ekrani i mirëseardhjes.",
   "guides.title": "Nga një aplikacion tjetër",
   "guides.command": "Nga…",
   "guides.welcome": "Vini nga një aplikacion tjetër?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Eksportoni si Markdown & CSV, pastaj importoni skedarin zip.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Eksportoni si .enex dhe ruani skedarët; ngjitini shënimet me dorë derisa të vijë importimi.",
+  "guides.evernote.line": "Eksportoni si .enex dhe ruani skedarët; ngjitini shënimet me dorë.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Eksportoni shënimet si Markdown ose kopjojini dhe ngjitini."
 }

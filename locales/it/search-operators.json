@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Cerca con più precisione",
+  "searchOps.line": "parole sulla stessa riga",
+  "searchOps.block": "parole nello stesso paragrafo",
+  "searchOps.section": "parole sotto lo stesso titolo",
+  "searchOps.task": "parole nella stessa attività",
+  "searchOps.taskTodo": "parole in un’attività aperta",
+  "searchOps.taskDone": "parole in un’attività completata",
+  "searchOps.has": "Solo note con questo contenuto:",
+  "searchOps.minus": "Un meno davanti esclude quelle note: {example}"
+}

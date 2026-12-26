@@ -1,0 +1,20 @@
+{
+  "photo.open": "Detalji",
+  "photo.openOf": "Detalji: {name}",
+  "photo.title": "Detalji fotografije",
+  "photo.size": "Veličina",
+  "photo.pixels": "{width} × {height} piksela",
+  "photo.taken": "Snimljeno",
+  "photo.camera": "Fotoaparat",
+  "photo.lens": "Objektiv",
+  "photo.exposure": "Ekspozicija",
+  "photo.seconds": "{time} s",
+  "photo.place": "Mjesto",
+  "photo.noPlace": "U ovoj datoteci nije sačuvano mjesto.",
+  "photo.unreadPlace": "Ova datoteka možda navodi mjesto koje Octapse ne može pročitati kao koordinate.",
+  "photo.copyPlace": "Kopiraj koordinate",
+  "photo.copied": "Koordinate su kopirane",
+  "photo.copyFailed": "Kopiranje nije uspjelo. Označite koordinate i kopirajte ih.",
+  "photo.export": "Za dijeljenje bez mjesta i fotoaparata izvezite bilješku: kopije ih ne sadrže, a izvoz navodi svaku fotografiju koju nije mogao očistiti. Ova datoteka ostaje kakva jeste.",
+  "photo.none": "Iz ove datoteke nije bilo moguće pročitati detalje."
+}

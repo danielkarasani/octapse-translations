@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "„{name}“: ovaj blok sada ima ID ^{id}. Poništavanje uklanja vezu; ID ostaje jer ga mogu koristiti druge veze.",
+  "blockLink.noLink": "„{name}“: blok sada ima ID ^{id}, ali veza nije upisana jer je kursor u međuvremenu na drugom mjestu.",
+  "blockLink.unsaved": "Bilješka „{name}“ je otvorena i nije se mogla sačuvati. Ništa nije upisano.",
+  "blockLink.changed": "Bilješka „{name}“ se u međuvremenu promijenila. Ništa nije upisano; ponovo izaberi blok.",
+  "blockLink.noPlace": "ID bi ovdje promijenio kako se bilješka čita, pa ništa nije upisano. Poveži blok iznad ili ispod.",
+  "blockLink.busy": "Ništa nije upisano: u toku je uvoz ili vraćanje. Pokušaj ponovo kad završi.",
+  "blockLink.none": "Prvo postavi kursor u tekst nekog bloka.",
+  "blockLink.reading": "Ova bilješka je otvorena samo za čitanje. Prvo pređi na uređivanje.",
+  "blockLink.lone": "Ova datoteka je van svih foldera s bilješkama, pa nijedna veza ne vodi do nje.",
+  "blockLink.copied": "Veza do ovog bloka je kopirana",
+  "blockLink.copiedNew": "Veza do ovog bloka je kopirana. Blok sada ima ID ^{id}.",
+  "blockLink.copiedHeading": "Veza do ovog naslova je kopirana",
+  "blockLink.earlier": "Raniji naslov ima isto ime i veza bi vodila tamo. Postavi kursor u tekst ispod ovog naslova.",
+  "blockLink.badHeading": "Veza ne može sadržavati ime ovog naslova ([ ] | ili ^ na početku). Postavi kursor u tekst ispod njega."
+}

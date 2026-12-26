@@ -1,0 +1,21 @@
+{
+  "templates.command": "Şablondan not oluştur",
+  "templates.from": "Şablondan…",
+  "templates.newFrom": "“{name}” şablonundan yeni not",
+  "templates.find": "Şablon bul",
+  "templates.list": "Şablonlar",
+  "templates.folder": "Şablon klasörü: {folder}",
+  "templates.choose": "Klasör seç…",
+  "templates.chooseTitle": "Şablonlarının bulunduğu klasör",
+  "templates.use": "{name} klasörünü kullan",
+  "templates.useTop": "Not klasörünün kendisini kullan",
+  "templates.none": "Henüz bir şablon klasörü seçilmedi. Şablon sıradan bir nottur: şablonlarını bir klasöre koy ve o klasörü burada seç. Bu cihaz onu hatırlar.",
+  "templates.empty": "“{folder}” içinde not yok. Şablon sıradan bir nottur: oraya bir tane koy ya da başka bir klasör seç.",
+  "templates.noMatch": "“{query}” ile eşleşen şablon yok.",
+  "templates.places": "Yeni notta {{title}}, {{date}} ve {{time}} doldurulur. {{cursor}} yazmaya başladığın yerdir.",
+  "templates.more": "Yalnızca ilk {count} şablon listeleniyor. Diğerlerini görmek için daha küçük bir klasör seç.",
+  "templates.gone": "“{name}” şablonu artık yok. Hiçbir şey oluşturulmadı.",
+  "templates.folderGone": "“{folder}” klasörü bulunamadı. Başka bir klasör seç.",
+  "templates.unsaved": "“{name}” şablonu açık ve son değişiklikleri kaydedilemedi. Hiçbir şey oluşturulmadı.",
+  "templates.changed": "Şablon bu arada değiştirildi. Henüz hiçbir şey oluşturulmadı: şimdiki hâliyle kullanmak için yeniden Oluştur’a bas."
+}

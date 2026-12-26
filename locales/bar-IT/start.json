@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Neue Notiz",
+  "notes.newName": "Nomen va der Notiz",
+  "notes.switchVaultFrom": "Notizordner wechseln (jetz offen: {name})",
+  "help.open": "Hilfe",
+  "settings.open": "Einstellungen",
   "start.pinned": "Angeheftet",
   "start.recent": "Zletzt",
   "start.noPins": "Heft a Notiz iber ihr Menü an, damit sie do bleibt.",

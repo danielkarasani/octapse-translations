@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "ほかのアプリからの移行",
-  "help.coming-from.body": "ほかのノートアプリからノートを移しますか？アプリごとに短いガイドがあり、自動で移るもの、ノートの持ち込み方、ここでの開き方、見え方の違いを説明しています。\n• Obsidian：ノートフォルダをそのまま開きます。\n• Logseq：グラフのフォルダをそのまま開きます。\n• Joplin：Markdown + Front Matter で書き出し、そのフォルダを開きます。\n• UpNote：Markdown で書き出し、そのフォルダを開きます。\n• Bear：添付ファイル付きの Markdown で書き出し、そのフォルダを開きます。\n• Notion：Markdown & CSV で書き出し、インポートモジュールをオンにしてから zip を取り込みます。\n• Evernote：ノートブックごとに .enex で書き出してファイルを保管してください。直接のインポートは今後対応予定です。それまでは、ノートを手作業で貼り付けてください。\n• Apple Notes：ノートを Markdown で書き出すか、コピーして貼り付けます。\n• ガイドは、コマンドパレット（「移行：…」）とウェルカム画面からも開けます。",
+  "help.coming-from.body": "ほかのノートアプリからノートを移しますか？アプリごとに短いガイドがあり、自動で移るもの、ノートの持ち込み方、ここでの開き方、見え方の違いを説明しています。\n• Obsidian：ノートフォルダをそのまま開きます。\n• Logseq：グラフのフォルダをそのまま開きます。\n• Joplin：Markdown + Front Matter で書き出し、そのフォルダを開きます。\n• UpNote：Markdown で書き出し、そのフォルダを開きます。\n• Bear：添付ファイル付きの Markdown で書き出し、そのフォルダを開きます。\n• Notion：Markdown & CSV で書き出し、インポートモジュールをオンにしてから zip を取り込みます。\n• Evernote：ノートブックごとに .enex で書き出してファイルを保管してください。ノートは手作業で貼り付けてください。\n• Apple Notes：ノートを Markdown で書き出すか、コピーして貼り付けます。\n• ガイドは、コマンドパレット（「移行：…」）とウェルカム画面からも開けます。",
   "guides.title": "ほかのアプリからの移行",
   "guides.command": "移行：…",
   "guides.welcome": "ほかのアプリから移行しますか？",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Markdown & CSV で書き出し、zip を取り込みます。",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": ".enex で書き出してファイルを保管します。インポートに対応するまでは、ノートを手作業で貼り付けてください。",
+  "guides.evernote.line": ".enex で書き出してファイルを保管します。ノートは手作業で貼り付けてください。",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "ノートを Markdown で書き出すか、コピーして貼り付けます。"
 }

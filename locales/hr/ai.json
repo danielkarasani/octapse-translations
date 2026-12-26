@@ -1,0 +1,20 @@
+{
+  "ai.title": "Drži podalje od AI-ja",
+  "ai.intro": "Nijedna AI funkcija u Octapseu ne smije čitati ove mape ni išta u njima. Danas ništa ne čita tvoje bilješke pomoću AI-ja; ovo vrijedi za sve što dođe.",
+  "ai.none": "Nijedna mapa nije izuzeta.",
+  "ai.missing": "Ova se mapa ne može pronaći. Dok se ne vrati ili je ovdje ne ukloniš, AI ne smije čitati ništa.",
+  "ai.remove": "Ukloni „{name}”",
+  "ai.add": "Dodaj mapu…",
+  "ai.pick": "Drži mapu podalje od AI-ja",
+  "ai.use": "Drži „{name}” podalje",
+  "ai.useAll": "Drži cijelo spremište podalje",
+  "ai.moves": "Mapa koju premjestiš ili preimenuješ u Octapseu ostaje izuzeta. Ono što iz nje izneseš ne ostaje.",
+  "ai.oneNote": "Za jednu bilješku otvori njezin izbornik ⋯ i odaberi „{menu}”.",
+  "ai.added": "„{name}” je sada podalje od AI-ja.",
+  "ai.removed": "„{name}” više nije na ovom popisu.",
+  "ai.noteHint": "Kad je ovo uključeno, nijedna AI funkcija u Octapseu ne smije čitati ovu bilješku. Za cijele mape: „{settings}” → „{page}”.",
+  "ai.held": "Uklonjeno na drugom uređaju. Ovaj uređaj drži je podalje dok je ovdje ne dopustiš.",
+  "ai.allow": "Dopusti ovdje",
+  "ai.lost": "Ovaj uređaj više ne može pročitati koje je mape držao podalje. Dok ne počneš iznova, AI ne smije čitati ništa.",
+  "ai.again": "Počni iznova"
+}

@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Přecházíš z jiné aplikace",
-  "help.coming-from.body": "Přenášíš poznámky z jiné aplikace? Krátký návod pro každou aplikaci říká, co se přenese samo, jak poznámky dostat ven, jak je tady otevřít a co vypadá jinak.\n• Obsidian: otevři složku úložiště tak, jak je.\n• Logseq: otevři složku grafu tak, jak je.\n• Joplin: exportuj jako Markdown + Front Matter a otevři tu složku.\n• UpNote: exportuj jako Markdown a otevři tu složku.\n• Bear: exportuj jako Markdown s přílohami a otevři tu složku.\n• Notion: exportuj jako Markdown & CSV a po zapnutí modulu Import importuj zip.\n• Evernote: exportuj každý zápisník jako .enex a soubory si ponech; přímý import přijde později, nebo vlož poznámky ručně.\n• Apple Notes: exportuj poznámky jako Markdown, nebo je zkopíruj a vlož.\n• Návody se otevřou také z palety příkazů („Přecházím z…“) a z úvodní obrazovky.",
+  "help.coming-from.body": "Přenášíš poznámky z jiné aplikace? Krátký návod pro každou aplikaci říká, co se přenese samo, jak poznámky dostat ven, jak je tady otevřít a co vypadá jinak.\n• Obsidian: otevři složku úložiště tak, jak je.\n• Logseq: otevři složku grafu tak, jak je.\n• Joplin: exportuj jako Markdown + Front Matter a otevři tu složku.\n• UpNote: exportuj jako Markdown a otevři tu složku.\n• Bear: exportuj jako Markdown s přílohami a otevři tu složku.\n• Notion: exportuj jako Markdown & CSV a po zapnutí modulu Import importuj zip.\n• Evernote: exportuj každý zápisník jako .enex a soubory si ponech; poznámky vlož ručně.\n• Apple Notes: exportuj poznámky jako Markdown, nebo je zkopíruj a vlož.\n• Návody se otevřou také z palety příkazů („Přecházím z…“) a z úvodní obrazovky.",
   "guides.title": "Přecházíš z jiné aplikace",
   "guides.command": "Přecházím z…",
   "guides.welcome": "Přecházíš z jiné aplikace?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Exportuj jako Markdown & CSV a importuj zip.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Exportuj jako .enex a soubory si ponech; do příchodu importu vkládej poznámky ručně.",
+  "guides.evernote.line": "Exportuj jako .enex a soubory si ponech; poznámky vlož ručně.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Exportuj poznámky jako Markdown, nebo je zkopíruj a vlož."
 }

@@ -18,5 +18,20 @@
   "drag.link.self": "A note cannot link to itself",
   "drag.link.moved": "The note changed meanwhile. Drop it again.",
   "drag.link.menu": "Insert link in open note",
-  "drag.sheet.place": "{title}, {n} of {size}"
+  "drag.folders.hint": "Drop on a folder to move",
+  "drag.folders.many": "Move {count} notes into “{folder}”?",
+  "drag.folders.many.one": "Move {count} note into “{folder}”?",
+  "drag.sheet.place": "{title}, {n} of {size}",
+  "drag.resize.list": "Note list width",
+  "drag.resize.side": "Side panel width",
+  "drag.resize.split": "Split between the notes",
+  "tabs.all": "All tabs",
+  "tabs.search": "Search tabs",
+  "tabs.openCount": "Open tabs ({count})",
+  "tabs.closed": "Recently closed",
+  "tabs.offScreen": "not in view",
+  "tabs.noMatch": "No tab matches “{query}”.",
+  "tabs.nothingClosed": "No closed tab to reopen.",
+  "command.searchTabs": "Search tabs",
+  "command.reopenTab": "Reopen closed tab"
 }

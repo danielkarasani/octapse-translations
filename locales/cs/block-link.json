@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "„{name}“: tento blok má teď ID ^{id}. Vrácení zpět odstraní odkaz; ID zůstane, protože ho mohou používat jiné odkazy.",
+  "blockLink.noLink": "„{name}“: blok má teď ID ^{id}, ale odkaz se nezapsal, protože kurzor je mezitím jinde.",
+  "blockLink.unsaved": "Poznámka „{name}“ je otevřená a nešlo ji uložit. Nic se nezapsalo.",
+  "blockLink.changed": "Poznámka „{name}“ se mezitím změnila. Nic se nezapsalo; vyber blok znovu.",
+  "blockLink.noPlace": "ID by tu změnilo, jak se poznámka čte, proto se nic nezapsalo. Odkaž na blok nad ním nebo pod ním.",
+  "blockLink.busy": "Nic se nezapsalo: probíhá import nebo obnovení. Zkus to znovu, až skončí.",
+  "blockLink.none": "Nejdřív umísti kurzor do textu bloku.",
+  "blockLink.reading": "Tato poznámka je otevřená jen pro čtení. Nejdřív přepni na úpravy.",
+  "blockLink.lone": "Tento soubor je mimo složky poznámek, takže na něj nevede žádný odkaz.",
+  "blockLink.copied": "Odkaz na tento blok zkopírován",
+  "blockLink.copiedNew": "Odkaz na tento blok zkopírován. Blok má teď ID ^{id}.",
+  "blockLink.copiedHeading": "Odkaz na tento nadpis zkopírován",
+  "blockLink.earlier": "Dřívější nadpis má stejný název a odkaz by vedl tam. Umísti kurzor do textu pod tímto nadpisem.",
+  "blockLink.badHeading": "Odkaz nemůže obsahovat název tohoto nadpisu ([ ] | nebo ^ na začátku). Umísti kurzor do textu pod ním."
+}

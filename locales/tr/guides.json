@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Başka bir uygulamadan geliyorsan",
-  "help.coming-from.body": "Notlarını başka bir not uygulamasından mı taşıyorsun? Her uygulama için kısa bir kılavuz, nelerin kendiliğinden taşındığını, notlarını nasıl getireceğini, burada nasıl açacağını ve neyin farklı göründüğünü anlatır.\n• Obsidian: not klasörünü olduğu gibi aç.\n• Logseq: graf klasörünü olduğu gibi aç.\n• Joplin: Markdown + Front Matter olarak dışa aktar, sonra o klasörü aç.\n• UpNote: Markdown olarak dışa aktar, sonra o klasörü aç.\n• Bear: ekleriyle birlikte Markdown olarak dışa aktar, sonra o klasörü aç.\n• Notion: Markdown ve CSV olarak dışa aktar, İçe aktarma modülü açılınca zip dosyasını içe aktar.\n• Evernote: her defteri .enex olarak dışa aktar ve dosyaları sakla; doğrudan içe aktarma sonra gelecek, ya da notları elle yapıştır.\n• Apple Notes: notları Markdown olarak dışa aktar ya da kopyalayıp yapıştır.\n• Kılavuzlar komut paletinden (“Şuradan geliyorum…”) ve Hoş geldin ekranından da açılır.",
+  "help.coming-from.body": "Notlarını başka bir not uygulamasından mı taşıyorsun? Her uygulama için kısa bir kılavuz, nelerin kendiliğinden taşındığını, notlarını nasıl getireceğini, burada nasıl açacağını ve neyin farklı göründüğünü anlatır.\n• Obsidian: not klasörünü olduğu gibi aç.\n• Logseq: graf klasörünü olduğu gibi aç.\n• Joplin: Markdown + Front Matter olarak dışa aktar, sonra o klasörü aç.\n• UpNote: Markdown olarak dışa aktar, sonra o klasörü aç.\n• Bear: ekleriyle birlikte Markdown olarak dışa aktar, sonra o klasörü aç.\n• Notion: Markdown ve CSV olarak dışa aktar, İçe aktarma modülü açılınca zip dosyasını içe aktar.\n• Evernote: her defteri .enex olarak dışa aktar ve dosyaları sakla; notları elle yapıştır.\n• Apple Notes: notları Markdown olarak dışa aktar ya da kopyalayıp yapıştır.\n• Kılavuzlar komut paletinden (“Şuradan geliyorum…”) ve Hoş geldin ekranından da açılır.",
   "guides.title": "Başka bir uygulamadan geliyorsan",
   "guides.command": "Şuradan geliyorum…",
   "guides.welcome": "Başka bir uygulamadan mı geliyorsun?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Markdown ve CSV olarak dışa aktar, sonra zip dosyasını içe aktar.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": ".enex olarak dışa aktar ve dosyaları sakla; içe aktarma gelene kadar notları elle yapıştır.",
+  "guides.evernote.line": ".enex olarak dışa aktar ve dosyaları sakla; notları elle yapıştır.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Notları Markdown olarak dışa aktar ya da kopyalayıp yapıştır."
 }

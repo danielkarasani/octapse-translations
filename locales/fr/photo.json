@@ -1,0 +1,20 @@
+{
+  "photo.open": "Détails",
+  "photo.openOf": "Détails de {name}",
+  "photo.title": "Détails de la photo",
+  "photo.size": "Taille",
+  "photo.pixels": "{width} × {height} pixels",
+  "photo.taken": "Prise le",
+  "photo.camera": "Appareil photo",
+  "photo.lens": "Objectif",
+  "photo.exposure": "Exposition",
+  "photo.seconds": "{time} s",
+  "photo.place": "Lieu",
+  "photo.noPlace": "Aucun lieu n’est enregistré dans ce fichier.",
+  "photo.unreadPlace": "Ce fichier indique peut-être un lieu qu’Octapse ne peut pas lire comme coordonnées.",
+  "photo.copyPlace": "Copier les coordonnées",
+  "photo.copied": "Coordonnées copiées",
+  "photo.copyFailed": "Copie impossible. Sélectionnez les coordonnées et copiez-les.",
+  "photo.export": "Pour la partager sans lieu ni appareil, exportez la note : les copies ne les contiennent pas, et l’export signale chaque photo qu’il n’a pas pu nettoyer. Ce fichier reste tel quel.",
+  "photo.none": "Aucun détail n’a pu être lu dans ce fichier."
+}

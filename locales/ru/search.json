@@ -43,7 +43,6 @@
   "search.fewerMatches": "Показать меньше совпадений",
   "search.filters": "Действующие фильтры",
   "search.removeFilter": "Убрать фильтр {name}",
-  "tags.empty": "В этом хранилище пока нет тегов.",
   "tags.list": "Теги",
   "tags.expand": "Развернуть {tag}",
   "tags.collapse": "Свернуть {tag}",

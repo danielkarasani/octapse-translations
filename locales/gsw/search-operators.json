@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Gnauer sueche",
+  "searchOps.line": "Wörter uf ere Zile",
+  "searchOps.block": "Wörter i eim Absatz",
+  "searchOps.section": "Wörter under ere Überschrift",
+  "searchOps.task": "Wörter i ere Uufgab",
+  "searchOps.taskTodo": "Wörter i ere offene Uufgab",
+  "searchOps.taskDone": "Wörter i ere erledigte Uufgab",
+  "searchOps.has": "Nume Notize mit sonigem Inhalt:",
+  "searchOps.minus": "Es Minus devor laat die Notize wäg: {example}"
+}

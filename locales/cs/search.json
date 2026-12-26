@@ -40,7 +40,6 @@
   "search.fewerMatches": "Zobrazit méně shod",
   "search.filters": "Aktivní filtry",
   "search.removeFilter": "Odebrat filtr {name}",
-  "tags.empty": "V tomto úložišti zatím nejsou žádné štítky.",
   "tags.list": "Štítky",
   "tags.expand": "Rozbalit {tag}",
   "tags.collapse": "Sbalit {tag}",

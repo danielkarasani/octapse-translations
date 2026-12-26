@@ -1,0 +1,20 @@
+{
+  "photo.open": "Podrobnosti",
+  "photo.openOf": "Podrobnosti: {name}",
+  "photo.title": "Podrobnosti fotografie",
+  "photo.size": "Velikost",
+  "photo.pixels": "{width} × {height} pixelů",
+  "photo.taken": "Pořízeno",
+  "photo.camera": "Fotoaparát",
+  "photo.lens": "Objektiv",
+  "photo.exposure": "Expozice",
+  "photo.seconds": "{time} s",
+  "photo.place": "Místo",
+  "photo.noPlace": "V tomto souboru není uloženo žádné místo.",
+  "photo.unreadPlace": "Tento soubor možná uvádí místo, které Octapse neumí přečíst jako souřadnice.",
+  "photo.copyPlace": "Kopírovat souřadnice",
+  "photo.copied": "Souřadnice zkopírovány",
+  "photo.copyFailed": "Kopírování se nezdařilo. Vyberte souřadnice a zkopírujte je.",
+  "photo.export": "Chcete-li ji sdílet bez místa a fotoaparátu, exportujte poznámku: kopie je neobsahují a export uvede každou fotku, kterou nedokázal vyčistit. Tento soubor zůstane, jak je.",
+  "photo.none": "Z tohoto souboru se nepodařilo přečíst žádné podrobnosti."
+}

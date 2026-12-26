@@ -1,0 +1,9 @@
+{
+  "empty.tags": "Write #idea in a note, and the tag appears here.",
+  "empty.addTag": "Add a tag",
+  "empty.newNote": "New note",
+  "empty.linkNote": "Link this note",
+  "empty.folder": "No notes yet.",
+  "empty.newHere": "New note here",
+  "empty.linkCopied": "Copied {link}. Paste it into another note."
+}

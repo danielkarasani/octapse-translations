@@ -12,6 +12,8 @@
   "tasks.more": "显示更多",
   "tasks.repeated": "已完成。下一次：{date}",
   "tasks.repeatedNoDate": "已完成。下一次在它上方。",
+  "tasks.subtasksDone": "同时勾选了 {count} 个子任务。",
+  "tasks.subtasksDone.one": "同时勾选了 {count} 个子任务。",
   "tasks.undo": "撤销",
   "tasks.undoChanged": "笔记已被更改，未撤销任何内容。",
   "tasks.dateMenu": "日期：{text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "已取消安排。",
   "tasks.dateSame": "该任务已经是这个日期。",
   "tasks.dateBusy": "这条笔记有未显示在屏幕上的未保存更改。打开笔记后再试一次。",
-  "tasks.dateRefused": "在列表中改这个日期会连带改动这一行的其他内容，请在笔记中修改。"
+  "tasks.dateRefused": "在列表中改这个日期会连带改动这一行的其他内容，请在笔记中修改。",
+  "settings.ticks": "勾选任务",
+  "settings.ticks.date": "勾选任务时写入日期",
+  "settings.ticks.date.hint": "在行尾添加 ✅ 和日期，与 Obsidian 的 Tasks 插件相同。重新打开任务时会移除该日期。",
+  "settings.ticks.subtasks": "勾选任务时同时勾选其子任务",
+  "settings.ticks.subtasks.hint": "其下缩进的每个未完成任务也会被勾选；已取消的保持不变。重新打开任务时，其子任务保持原样。",
+  "tasks.fields.changed": "打开此页面后，字段已在别处更改，因此没有保存任何内容。再次保存会用你的字段替换它们。若要先查看那些字段，请关闭设置后重新打开。"
 }

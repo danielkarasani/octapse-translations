@@ -12,6 +12,8 @@
   "tasks.more": "Meh zeige",
   "tasks.repeated": "Erledigt. Nächscht: {date}",
   "tasks.repeatedNoDate": "Erledigt. Di nächschti stoht drüber.",
+  "tasks.subtasksDone": "{count} Underufgabe au abghäklet.",
+  "tasks.subtasksDone.one": "{count} Underufgab au abghäklet.",
   "tasks.undo": "Rückgängig",
   "tasks.undoChanged": "D Notiz het i de Zwüschezit gänderet; es isch nüt rückgängig gmacht worde.",
   "tasks.dateMenu": "Datum: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Nümme plant.",
   "tasks.dateSame": "D Ufgab het scho das Datum.",
   "tasks.dateBusy": "Die Notiz het nöd gspeicheret Änderige, wo nöd uf em Bildschirm sind. Öffne d Notiz und probier s nomal.",
-  "tasks.dateRefused": "S Datum cha nöd vo de Liste us gänderet werde, ohni meh vo de Zile z ändere. Ändere s i de Notiz."
+  "tasks.dateRefused": "S Datum cha nöd vo de Liste us gänderet werde, ohni meh vo de Zile z ändere. Ändere s i de Notiz.",
+  "settings.ticks": "Ufgabe abhäkle",
+  "settings.ticks.date": "Datum schriibe, wenn en Ufgab abghäklet wird",
+  "settings.ticks.date.hint": "Setzt am Ändi vo de Zile ✅ und de Tag dezue, wie s Tasks-Plugin für Obsidian. Wird d Ufgab wider ufgmacht, chunnt das Datum wäg.",
+  "settings.ticks.subtasks": "En Ufgab häklet au iri Underufgabe ab",
+  "settings.ticks.subtasks.hint": "Jedi offeni Ufgab, wo drunder iigruckt isch, wird au abghäklet; abbrocheni bliibe. Wird d Ufgab wider ufgmacht, bliibe iri Underufgabe, wie si sind.",
+  "tasks.fields.changed": "D Fälder sind anderswo gänderet worde, sit du die Siite ufgmacht häsch, drum isch nüt gspeicheret worde. Speichere nomal, zum si dur dini z ersetze. Zum zerscht di andere z gseh, mach d Iistellige zue und wieder uf."
 }

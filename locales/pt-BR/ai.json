@@ -1,0 +1,20 @@
+{
+  "ai.title": "Manter longe da IA",
+  "ai.intro": "Nenhum recurso de IA do Octapse pode ler estas pastas nem o que há dentro delas. Hoje nada lê suas notas com IA; isto vale para tudo o que vier.",
+  "ai.none": "Nenhuma pasta é mantida longe.",
+  "ai.missing": "Esta pasta não foi encontrada. Até ela voltar ou você removê-la aqui, a IA não pode ler nada.",
+  "ai.remove": "Remover “{name}”",
+  "ai.add": "Adicionar pasta…",
+  "ai.pick": "Manter uma pasta longe da IA",
+  "ai.use": "Manter “{name}” longe",
+  "ai.useAll": "Manter toda a pasta de notas longe",
+  "ai.moves": "Uma pasta que você move ou renomeia no Octapse continua longe da IA. O que você tira dela, não.",
+  "ai.oneNote": "Para uma única nota, abra o menu ⋯ dela e escolha “{menu}”.",
+  "ai.added": "“{name}” agora é mantida longe da IA.",
+  "ai.removed": "“{name}” não está mais nesta lista.",
+  "ai.noteHint": "Quando está ativado, nenhum recurso de IA do Octapse pode ler esta nota. Para pastas inteiras: “{settings}” → “{page}”.",
+  "ai.held": "Removida em outro dispositivo. Este dispositivo a mantém longe até você permitir aqui.",
+  "ai.allow": "Permitir aqui",
+  "ai.lost": "Este dispositivo não consegue mais ler quais pastas manteve longe. Até você recomeçar, a IA não pode ler nada.",
+  "ai.again": "Recomeçar"
+}

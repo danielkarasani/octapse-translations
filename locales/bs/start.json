@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nova bilješka",
+  "notes.newName": "Naziv bilješke",
+  "notes.switchVaultFrom": "Promijeni spremište (otvoreno: {name})",
+  "help.open": "Pomoć",
+  "settings.open": "Postavke",
   "start.pinned": "Prikvačeno",
   "start.recent": "Nedavno",
   "start.noPins": "Prikvači bilješku iz njenog menija da ostane ovdje.",

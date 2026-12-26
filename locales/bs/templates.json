@@ -1,0 +1,21 @@
+{
+  "templates.command": "Napravi bilješku iz šablona",
+  "templates.from": "Iz šablona…",
+  "templates.newFrom": "Nova bilješka iz „{name}“",
+  "templates.find": "Pronađi šablon",
+  "templates.list": "Šabloni",
+  "templates.folder": "Folder sa šablonima: {folder}",
+  "templates.choose": "Izaberi folder…",
+  "templates.chooseTitle": "Folder s tvojim šablonima",
+  "templates.use": "Koristi {name}",
+  "templates.useTop": "Koristi samo spremište",
+  "templates.none": "Folder sa šablonima još nije izabran. Šablon je obična bilješka: stavi šablone u jedan folder i izaberi ga ovdje. Ovaj uređaj ga pamti.",
+  "templates.empty": "U „{folder}“ nema bilješki. Šablon je obična bilješka: stavi neku tamo ili izaberi drugi folder.",
+  "templates.noMatch": "Nijedan šablon ne odgovara upitu „{query}“.",
+  "templates.places": "U novoj bilješci se popunjavaju {{title}}, {{date}} i {{time}}. {{cursor}} je mjesto gdje počinješ pisati.",
+  "templates.more": "Prikazano je samo prvih {count} šablona. Izaberi manji folder da vidiš ostale.",
+  "templates.gone": "Šablona „{name}“ više nema. Ništa nije napravljeno.",
+  "templates.folderGone": "Folder „{folder}“ nije pronađen. Izaberi drugi.",
+  "templates.unsaved": "Šablon „{name}” je otvoren, a njegove posljednje promjene nisu se mogle sačuvati. Ništa nije napravljeno.",
+  "templates.changed": "Šablon je u međuvremenu promijenjen. Još ništa nije napravljeno: pritisni ponovo Napravi da ga koristiš kakav je sada."
+}

@@ -43,7 +43,6 @@
   "search.fewerMatches": "Pokaż mniej trafień",
   "search.filters": "Aktywne filtry",
   "search.removeFilter": "Usuń filtr {name}",
-  "tags.empty": "W tym folderze notatek nie ma jeszcze tagów.",
   "tags.list": "Tagi",
   "tags.expand": "Rozwiń {tag}",
   "tags.collapse": "Zwiń {tag}",

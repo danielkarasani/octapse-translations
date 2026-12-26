@@ -1,0 +1,20 @@
+{
+  "ai.title": "Va der KI fernholtn",
+  "ai.intro": "Koane KI-Funktion va Octapse derf de Ordner lesn, a nix, wos drin isch. Heit liest nix deine Notizn mit KI; des gilt für olls, wos no kimmt.",
+  "ai.none": "Koan Ordner werd ferngholtn.",
+  "ai.missing": "Der Ordner isch net zu findn. Bis er wieder do isch oder du ihn do entfernsch, derf de KI gor nix lesn.",
+  "ai.remove": "„{name}“ entfernen",
+  "ai.add": "Ordner hinzufügn…",
+  "ai.pick": "An Ordner va der KI fernholtn",
+  "ai.use": "„{name}“ fernholtn",
+  "ai.useAll": "In gonzn Notizordner fernholtn",
+  "ai.moves": "A Ordner, den du in Octapse verschiebsch oder umbenennsch, bleibt ferngholtn. Wos du aussernimmsch, net.",
+  "ai.oneNote": "Für a oanzelne Notiz moch ihr ⋯-Menü au und wähl „{menu}“.",
+  "ai.added": "„{name}“ werd iatz va der KI ferngholtn.",
+  "ai.removed": "„{name}“ steaht nimmer in der Liste.",
+  "ai.noteHint": "Isch des an, derf koane KI-Funktion va Octapse de Notiz lesn. Für gonze Ordner: „{settings}“ → „{page}“.",
+  "ai.held": "Auf an ondern Gerät aussergnummen. Des Gerät holtn fern, bis dun do erlabsch.",
+  "ai.allow": "Do erlabn",
+  "ai.lost": "Des Gerät konn nimmer lesn, welche Ordner es ferngholtn hot. Bis du nui unfongsch, derf de KI gor nix lesn.",
+  "ai.again": "Nui unfongen"
+}

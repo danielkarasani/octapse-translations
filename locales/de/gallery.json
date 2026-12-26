@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Fertige Vorlagen ansehen",
+  "gallery.preview": "Vorschau von „{name}“",
+  "gallery.sample": "So sieht eine neue Notiz aus dieser Vorlage aus:",
+  "gallery.into": "Hinzugefügte Vorlagen kommen in den Ordner „{folder}“. Dort sind sie deine eigenen Notizen und du änderst sie, wie du magst.",
+  "gallery.makes": "Mit der ersten Vorlage, die du hinzufügst, wird der Ordner „{folder}“ erstellt. Dort sind sie deine eigenen Notizen und du änderst sie, wie du magst.",
+  "gallery.add": "Zu meinen Vorlagen hinzufügen",
+  "gallery.addAs": "Als „{name}“ hinzufügen",
+  "gallery.there": "Eine Notiz namens „{name}“ gibt es dort schon. Sie bleibt, wie sie ist.",
+  "gallery.added": "„{name}“ ist jetzt eine deiner Vorlagen."
+}

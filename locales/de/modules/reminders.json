@@ -1,0 +1,12 @@
+{
+  "title": "Erinnerungen",
+  "open": "Einstellungen für Erinnerungen",
+  "allDay": "Uhrzeit für ganztägige Erinnerungen",
+  "allDayHint": "An eine Aufgabe mit Fälligkeitsdatum, aber ohne Uhrzeit, wirst du zu dieser Uhrzeit am Fälligkeitstag erinnert, oder um die gewählte Vorlaufzeit früher.",
+  "saved": "Gespeichert",
+  "failed": "Die Einstellung ließ sich nicht speichern",
+  "changed": "Die Einstellung wurde auf dem Speicher geändert und neu geladen",
+  "unset": "Einige Erinnerungen ließen sich nicht einrichten. Octapse versucht es erneut, wenn du in die App zurückkehrst oder eine Notiz mit einer Erinnerung änderst.",
+  "unshownOne": "Dein System hat diese Erinnerung nicht angezeigt: {names}. Octapse versucht es erneut.",
+  "unshown": "Dein System hat {count} Erinnerungen nicht angezeigt: {names}. Octapse versucht es erneut."
+}

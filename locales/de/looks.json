@@ -1,0 +1,19 @@
+{
+  "looks.density": "Dichte",
+  "looks.density.compact": "Kompakt",
+  "looks.density.normal": "Standard",
+  "looks.density.roomy": "Geräumig",
+  "looks.density.hint": "Wie eng Listen, Schaltflächen und Panels stehen. Auf einem Touchscreen bleibt jede Schaltfläche groß genug für einen Finger.",
+  "looks.bionic": "Bionisches Lesen",
+  "looks.bionic.hint": "Der Anfang jedes Wortes ist fett. Nur eine Ansicht: Deine Notizen ändern sich nicht. Code, Formeln, Links und Schriften ohne einzelne Buchstaben bleiben, wie sie sind.",
+  "looks.invertSvg": "Dunkle SVG-Bilder im dunklen Design umkehren",
+  "looks.invertSvg.hint": "Zeichnungen mit dunklen Linien auf Weiß oder ohne Hintergrund werden hell auf dunkel. Die Dateien ändern sich nicht.",
+  "looks.eink.hint": "Schwarz auf Weiß für E-Ink-Displays: kein grauer Text, keine Farben, keine Bewegung. Die Akzentfarbe wird nicht gezeigt.",
+  "looks.contents": "Inhalt",
+  "looks.contents.empty": "Diese Notiz hat noch keine Überschriften.",
+  "looks.contents.insert": "Inhaltsverzeichnis einfügen",
+  "looks.spoiler.show": "Verdeckter Text. Drücken, um ihn zu zeigen.",
+  "looks.spoiler.insert": "Spoiler, erscheint beim Drücken",
+  "looks.saveCloseAll": "Alle Tabs speichern und schließen",
+  "looks.saveCloseAll.kept": "Ließ sich nicht speichern und ist deshalb noch offen: {names}"
+}

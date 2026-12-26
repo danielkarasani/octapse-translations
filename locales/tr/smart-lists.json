@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Göster",
+  "noteFilter.title": "Listede gösterilecek notlar",
+  "noteFilter.all": "Tüm notlar",
+  "noteFilter.untagged": "Etiketsiz",
+  "noteFilter.today": "Bugün değiştirilen",
+  "noteFilter.only.untagged": "Yalnızca etiketsiz notlar",
+  "noteFilter.only.today": "Yalnızca bugün değiştirilen notlar",
+  "noteFilter.none.untagged": "Her notun bir etiketi var.",
+  "noteFilter.none.today": "Bugün hiçbir not değiştirilmedi.",
+  "noteFilter.showAll": "Tüm notları göster",
+  "treeBadge.today": "{count} bugün",
+  "treeBadge.changed": "Bugün değiştirilen: {count}",
+  "treeBadge.untagged": "{count} etiketsiz",
+  "treeBadge.setting": "Klasörlerin altında sayıları göster"
+}

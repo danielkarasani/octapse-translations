@@ -1,0 +1,20 @@
+{
+  "ai.title": "Vo KI fernhalte",
+  "ai.intro": "Kei KI-Funktion vo Octapse dörf die Ordner läse, au nüt, wo drin isch. Hüt list nüt dini Notize mit KI; das gilt für alles, wo no chunnt.",
+  "ai.none": "Kei Ordner wird ferngha.",
+  "ai.missing": "De Ordner isch nöd z finde. Bis er wider da isch oder du en da entfernsch, dörf KI gar nüt läse.",
+  "ai.remove": "«{name}» entferne",
+  "ai.add": "Ordner zuefüege…",
+  "ai.pick": "En Ordner vo KI fernhalte",
+  "ai.use": "«{name}» fernhalte",
+  "ai.useAll": "De ganz Notizordner fernhalte",
+  "ai.moves": "En Ordner, wo du in Octapse verschiebsch oder umbenennsch, bliibt ferngha. Was du usenimmsch, nöd.",
+  "ai.oneNote": "Für en einzelni Notiz mach ihres ⋯-Menü uf und wähl «{menu}».",
+  "ai.added": "«{name}» wird jetzt vo KI ferngha.",
+  "ai.removed": "«{name}» staht nüme i dere Liste.",
+  "ai.noteHint": "Isch das aa, dörf kei KI-Funktion vo Octapse die Notiz läse. Für ganzi Ordner: «{settings}» → «{page}».",
+  "ai.held": "Uf emene andere Grät usegnoh. Das Grät haltet en fern, bis du en da erlaubsch.",
+  "ai.allow": "Da erlaube",
+  "ai.lost": "Das Grät cha nüme läse, weli Ordner es ferngha het. Bis du neu aafangsch, dörf KI gar nüt läse.",
+  "ai.again": "Neu aafange"
+}

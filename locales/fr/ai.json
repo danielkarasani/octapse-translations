@@ -1,0 +1,20 @@
+{
+  "ai.title": "Tenir à l’écart de l’IA",
+  "ai.intro": "Aucune fonction d’IA d’Octapse ne peut lire ces dossiers ni ce qu’ils contiennent. Aujourd’hui, rien ne lit tes notes avec l’IA ; cela vaut pour tout ce qui viendra.",
+  "ai.none": "Aucun dossier n’est tenu à l’écart.",
+  "ai.missing": "Ce dossier est introuvable. Tant qu’il n’est pas revenu ou que tu ne le retires pas ici, l’IA ne peut rien lire du tout.",
+  "ai.remove": "Retirer « {name} »",
+  "ai.add": "Ajouter un dossier…",
+  "ai.pick": "Tenir un dossier à l’écart de l’IA",
+  "ai.use": "Tenir « {name} » à l’écart",
+  "ai.useAll": "Tenir tout le coffre à l’écart",
+  "ai.moves": "Un dossier que tu déplaces ou renommes dans Octapse reste à l’écart. Ce que tu en sors ne l’est plus.",
+  "ai.oneNote": "Pour une seule note, ouvre son menu ⋯ et choisis « {menu} ».",
+  "ai.added": "« {name} » est maintenant tenu à l’écart de l’IA.",
+  "ai.removed": "« {name} » n’est plus dans cette liste.",
+  "ai.noteHint": "Quand c’est activé, aucune fonction d’IA d’Octapse ne peut lire cette note. Pour des dossiers entiers : « {settings} » → « {page} ».",
+  "ai.held": "Retiré sur un autre appareil. Cet appareil le tient à l’écart tant que tu ne l’autorises pas ici.",
+  "ai.allow": "Autoriser ici",
+  "ai.lost": "Cet appareil ne peut plus lire quels dossiers il a tenus à l’écart. Tant que tu ne recommences pas, l’IA ne peut rien lire.",
+  "ai.again": "Recommencer"
+}

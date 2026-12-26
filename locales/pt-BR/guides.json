@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Vindo de outro app",
-  "help.coming-from.body": "Está trazendo suas notas de outro app? Um guia curto para cada app diz o que passa sozinho, como trazer suas notas, como abri-las aqui e o que fica diferente.\n• Obsidian: abra a pasta do seu cofre como está.\n• Logseq: abra a pasta do seu grafo como está.\n• Joplin: exporte como Markdown + Front Matter e abra essa pasta.\n• UpNote: exporte como Markdown e abra essa pasta.\n• Bear: exporte como Markdown com anexos e abra essa pasta.\n• Notion: exporte como Markdown e CSV e importe o ZIP depois de ativar o módulo Importar.\n• Evernote: exporte cada caderno como .enex e guarde os arquivos; a importação direta vem depois, ou cole as notas à mão.\n• Apple Notes: exporte as notas como Markdown, ou copie e cole.\n• Os guias também abrem pela paleta de comandos (“Vindo de…”) e pela tela de boas-vindas.",
+  "help.coming-from.body": "Está trazendo suas notas de outro app? Um guia curto para cada app diz o que passa sozinho, como trazer suas notas, como abri-las aqui e o que fica diferente.\n• Obsidian: abra a pasta do seu cofre como está.\n• Logseq: abra a pasta do seu grafo como está.\n• Joplin: exporte como Markdown + Front Matter e abra essa pasta.\n• UpNote: exporte como Markdown e abra essa pasta.\n• Bear: exporte como Markdown com anexos e abra essa pasta.\n• Notion: exporte como Markdown e CSV e importe o ZIP depois de ativar o módulo Importar.\n• Evernote: exporte cada caderno como .enex e guarde os arquivos; cole as notas à mão.\n• Apple Notes: exporte as notas como Markdown, ou copie e cole.\n• Os guias também abrem pela paleta de comandos (“Vindo de…”) e pela tela de boas-vindas.",
   "guides.title": "Vindo de outro app",
   "guides.command": "Vindo de…",
   "guides.welcome": "Vindo de outro app?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Exporte como Markdown e CSV e importe o ZIP.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Exporte como .enex e guarde os arquivos; cole as notas à mão até a importação chegar.",
+  "guides.evernote.line": "Exporte como .enex e guarde os arquivos; cole as notas à mão.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Exporte as notas como Markdown, ou copie e cole."
 }

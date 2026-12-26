@@ -1,0 +1,19 @@
+{
+  "symbols": "Symbole",
+  "from": "Aus {title}",
+  "also": "Auch in {title}",
+  "inNote": "In dieser Notiz",
+  "others": "Andere Symbole",
+  "noneHere": "Diese Notiz verwendet keines der Symbole unten.",
+  "filter": "Symbol oder Bedeutung suchen",
+  "found": "{count} gefunden",
+  "notFound": "Kein Symbol und keine Bedeutung enthält „{filter}“.",
+  "more": "Mehr anzeigen",
+  "noNote": "Es ist keine Notiz geöffnet.",
+  "reading": "Wird gelesen…",
+  "failed": "Die Symbole ließen sich nicht lesen.",
+  "empty": "Für diese Notiz gilt noch kein Glossar.",
+  "how": "So legst du eins an: Schreibe #glossary in eine Notiz und füge eine Tabelle hinzu, in der ersten Spalte das Symbol, in der zweiten seine Bedeutung. Es gilt für die Notizen im selben Ordner und in den Ordnern darunter.",
+  "example": "#glossary\n\n| Symbol | Bedeutung |\n|---|---|\n| T | Temperatur |\n| $\\eta$ | Wirkungsgrad |",
+  "exampleLabel": "Beispiel für eine Glossar-Notiz"
+}

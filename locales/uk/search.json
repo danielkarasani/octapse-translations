@@ -43,7 +43,6 @@
   "search.fewerMatches": "Показати менше збігів",
   "search.filters": "Активні фільтри",
   "search.removeFilter": "Прибрати фільтр {name}",
-  "tags.empty": "У цьому сховищі ще немає тегів.",
   "tags.list": "Теги",
   "tags.expand": "Розгорнути {tag}",
   "tags.collapse": "Згорнути {tag}",

@@ -1,0 +1,10 @@
+{
+  "quit.title": "タイマーがまだ動いています",
+  "quit.since": "{task}（{time} から）",
+  "quit.stopSays": "「止めて終了」を選ぶと、今までの時間をデイリーノートに書き込みます。",
+  "quit.keepSays": "動かしたままにすると、Octapse を閉じている間の時間も数えます。止めるには、今日か明日に Octapse を開いてください。",
+  "quit.pomodoroSays": "動かしたままにすると、ポモドーロは Octapse を閉じている間も進み、自動で終わります。",
+  "quit.stop": "止めて終了",
+  "quit.keep": "動かしたままにする",
+  "quit.failed": "タイマーを止められなかったため、Octapse は開いたままです。"
+}

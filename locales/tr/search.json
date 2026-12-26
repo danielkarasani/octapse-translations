@@ -37,7 +37,6 @@
   "search.fewerMatches": "Daha az eşleşme göster",
   "search.filters": "Etkin süzgeçler",
   "search.removeFilter": "Süzgeci kaldır: {name}",
-  "tags.empty": "Bu not klasöründe henüz etiket yok.",
   "tags.list": "Etiketler",
   "tags.expand": "Genişlet: {tag}",
   "tags.collapse": "Daralt: {tag}",

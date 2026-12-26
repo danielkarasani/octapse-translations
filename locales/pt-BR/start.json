@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nova nota",
+  "notes.newName": "Nome da nota",
+  "notes.switchVaultFrom": "Trocar de pasta de notas (aberta agora: {name})",
+  "help.open": "Ajuda",
+  "settings.open": "Configurações",
   "start.pinned": "Fixadas",
   "start.recent": "Recentes",
   "start.noPins": "Fixe uma nota pelo menu dela para mantê-la aqui.",

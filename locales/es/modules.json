@@ -32,7 +32,6 @@
   "module.planner.name": "Planificador",
   "module.planner.about": "Una cola del día en tu propio orden, un temporizador de enfoque y un registro de tiempo en tus notas diarias.",
   "module.reminders.name": "Recordatorios",
-  "module.reminders.about": "Te avisa antes de que venza una tarea, para tareas con @remind. Solo en Linux por ahora.",
   "module.today.name": "Hoy",
   "module.today.about": "Una vista para el día: la nota diaria de hoy, una lista de enfoque y la agenda.",
   "module.typst.name": "Typst",

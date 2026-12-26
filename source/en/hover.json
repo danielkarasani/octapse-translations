@@ -7,5 +7,20 @@
   "hover.more": "The note goes on",
   "hover.missing": "No note with this name yet",
   "hover.ambiguous": "Several notes have this name",
-  "hover.attachment": "A file, not a note"
+  "hover.attachment": "A file, not a note",
+  "hover.web": "Web link",
+  "hover.webLabel": "Web address on {host}",
+  "hover.web.ask": "Allow {host}?",
+  "hover.web.once": "Allow once",
+  "hover.web.always": "Always",
+  "hover.web.never": "Never",
+  "hover.web.unsaved": "The answer could not be saved.",
+  "hover.web.off": "Previews are off — Network settings",
+  "hover.web.refused": "No preview: this site is not allowed (Settings → Network).",
+  "hover.web.failed": "No preview: the page could not be read.",
+  "hover.web.bookmarkCommand": "Show link as bookmark",
+  "hover.web.bookmarked": "Shown as a bookmark",
+  "hover.web.unbookmarked": "Shown as a link",
+  "hover.web.noBookmark": "Put the cursor in a web link without a title first",
+  "hover.web.reading": "This note is in the reading view. Switch to editing, then show the link as a bookmark."
 }

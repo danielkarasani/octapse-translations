@@ -1,0 +1,20 @@
+{
+  "ai.title": "Držet mimo dosah AI",
+  "ai.intro": "Žádná funkce AI v Octapse nesmí číst tyto složky ani nic v nich. Dnes tvoje poznámky pomocí AI nic nečte; platí to pro vše, co přijde.",
+  "ai.none": "Žádná složka není vyloučena.",
+  "ai.missing": "Tuto složku nelze najít. Dokud se nevrátí nebo ji zde neodebereš, nesmí AI číst vůbec nic.",
+  "ai.remove": "Odebrat „{name}“",
+  "ai.add": "Přidat složku…",
+  "ai.pick": "Držet složku mimo dosah AI",
+  "ai.use": "Držet „{name}“ mimo dosah",
+  "ai.useAll": "Držet mimo dosah celé úložiště",
+  "ai.moves": "Složka, kterou v Octapse přesuneš nebo přejmenuješ, zůstává mimo dosah. To, co z ní vyjmeš, ne.",
+  "ai.oneNote": "Pro jednu poznámku otevři její nabídku ⋯ a vyber „{menu}“.",
+  "ai.added": "„{name}“ je teď mimo dosah AI.",
+  "ai.removed": "„{name}“ už není v tomto seznamu.",
+  "ai.noteHint": "Když je to zapnuté, žádná funkce AI v Octapse nesmí tuto poznámku číst. Pro celé složky: „{settings}“ → „{page}“.",
+  "ai.held": "Odebráno na jiném zařízení. Toto zařízení ji drží stranou, dokud ji tady nepovolíš.",
+  "ai.allow": "Povolit tady",
+  "ai.lost": "Toto zařízení už nedokáže přečíst, které složky drželo stranou. Dokud nezačneš znovu, AI nesmí číst vůbec nic.",
+  "ai.again": "Začít znovu"
+}

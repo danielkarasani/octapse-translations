@@ -1,0 +1,20 @@
+{
+  "ai.title": "Mbaj larg IA-së",
+  "ai.intro": "Asnjë funksion IA i Octapse nuk mund t’i lexojë këto dosje, as atë që është brenda tyre. Sot asgjë nuk i lexon shënimet e tua me IA; kjo vlen për gjithçka që mund të vijë.",
+  "ai.none": "Asnjë dosje nuk mbahet larg.",
+  "ai.missing": "Kjo dosje nuk gjendet. Derisa të kthehet ose ta heqësh këtu, IA nuk mund të lexojë asgjë.",
+  "ai.remove": "Hiq “{name}”",
+  "ai.add": "Shto dosje…",
+  "ai.pick": "Mbaj një dosje larg IA-së",
+  "ai.use": "Mbaj larg “{name}”",
+  "ai.useAll": "Mbaj larg gjithë depon",
+  "ai.moves": "Një dosje që e zhvendos ose e riemërton në Octapse mbetet larg IA-së. Ajo që nxjerr prej saj, jo.",
+  "ai.oneNote": "Për një shënim të vetëm, hap menynë e tij ⋯ dhe zgjidh “{menu}”.",
+  "ai.added": "“{name}” tani mbahet larg IA-së.",
+  "ai.removed": "“{name}” nuk është më në këtë listë.",
+  "ai.noteHint": "Kur kjo është aktive, asnjë funksion IA i Octapse nuk mund ta lexojë këtë shënim. Për dosje të tëra: “{settings}” → “{page}”.",
+  "ai.held": "Hequr në një pajisje tjetër. Kjo pajisje e mban larg derisa ta lejosh këtu.",
+  "ai.allow": "Lejo këtu",
+  "ai.lost": "Kjo pajisje nuk mund të lexojë më cilat dosje ka mbajtur larg. Derisa të fillosh nga e para, IA nuk mund të lexojë asgjë.",
+  "ai.again": "Fillo nga e para"
+}

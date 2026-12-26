@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Нова нотатка",
+  "notes.newName": "Назва нотатки",
+  "notes.switchVaultFrom": "Змінити сховище (зараз відкрито: {name})",
+  "help.open": "Довідка",
+  "settings.open": "Налаштування",
   "start.pinned": "Закріплені",
   "start.recent": "Нещодавні",
   "start.noPins": "Закріпіть нотатку з її меню, щоб вона була тут.",

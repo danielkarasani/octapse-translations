@@ -6,5 +6,10 @@
   "welcome.problemListed": "If the folder was moved or deleted, choose where it is now, or remove it from the list below. Your notes are not changed.",
   "welcome.forget": "Remove from list",
   "welcome.notFound": "Folder not found",
-  "welcome.rowFailed": "Could not be opened"
+  "welcome.rowFailed": "Could not be opened",
+  "welcome.start": "Start writing",
+  "welcome.startHint": "Your notes go to the folder “{name}” in Documents, as plain files any app can read.",
+  "welcome.chooseShared": "Choose a folder…",
+  "welcome.noteName": "Welcome",
+  "welcome.noteText": "# Welcome to Octapse\n\nThis note is a plain Markdown file in your notes folder. Change it or delete it whenever you like.\n\n## Write\n\nType anywhere. Octapse saves as you write.\n\n## Link\n\nPut a note’s name in double brackets to link to it, for example [[Ideas]].\n\n## Tag\n\nAdd a tag with #, for example #getting-started. Tags lists every tag in the notes folder.\n\n## Tasks\n\n- [ ] Tick this box to finish a task\n- [ ] Give a task a date @due({due})\n"
 }

@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Umsteigen von einer anderen App",
-  "help.coming-from.body": "Du wechselst von einer anderen Notiz-App? Eine kurze Anleitung pro App zeigt, was von selbst übernommen wird, wie du deine Notizen herüberholst, wie du sie hier öffnest und was anders aussieht.\n• Obsidian: Öffne deinen Notizordner unverändert.\n• Logseq: Öffne deinen Graph-Ordner unverändert.\n• Joplin: Als Markdown + Front Matter exportieren, dann den Ordner öffnen.\n• UpNote: Als Markdown exportieren, dann den Ordner öffnen.\n• Bear: Als Markdown mit Anhängen exportieren, dann den Ordner öffnen.\n• Notion: Als Markdown & CSV exportieren, dann die ZIP-Datei importieren, sobald das Import-Modul an ist.\n• Evernote: Jedes Notizbuch als .enex exportieren und die Dateien behalten; ein direkter Import folgt später, oder Notizen von Hand einfügen.\n• Apple Notes: Notizen als Markdown exportieren oder kopieren und einfügen.\n• Die Anleitungen öffnest du auch über die Befehlspalette („Umsteigen von…“) und den Willkommensbildschirm.",
+  "help.coming-from.body": "Du wechselst von einer anderen Notiz-App? Eine kurze Anleitung pro App zeigt, was von selbst übernommen wird, wie du deine Notizen herüberholst, wie du sie hier öffnest und was anders aussieht.\n• Obsidian: Öffne deinen Notizordner unverändert.\n• Logseq: Öffne deinen Graph-Ordner unverändert.\n• Joplin: Als Markdown + Front Matter exportieren, dann den Ordner öffnen.\n• UpNote: Als Markdown exportieren, dann den Ordner öffnen.\n• Bear: Als Markdown mit Anhängen exportieren, dann den Ordner öffnen.\n• Notion: Als Markdown & CSV exportieren, dann die ZIP-Datei importieren, sobald das Import-Modul an ist.\n• Evernote: Jedes Notizbuch als .enex exportieren und die Dateien behalten; Notizen von Hand einfügen.\n• Apple Notes: Notizen als Markdown exportieren oder kopieren und einfügen.\n• Die Anleitungen öffnest du auch über die Befehlspalette („Umsteigen von…“) und den Willkommensbildschirm.",
   "guides.title": "Umsteigen von einer anderen App",
   "guides.command": "Umsteigen von…",
   "guides.welcome": "Du kommst von einer anderen App?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Als Markdown & CSV exportieren, dann die ZIP-Datei importieren.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Als .enex exportieren und die Dateien behalten; bis der Import kommt, Notizen von Hand einfügen.",
+  "guides.evernote.line": "Als .enex exportieren und die Dateien behalten; Notizen von Hand einfügen.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Notizen als Markdown exportieren oder kopieren und einfügen."
 }

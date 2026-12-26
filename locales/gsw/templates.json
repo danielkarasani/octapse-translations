@@ -1,0 +1,21 @@
+{
+  "templates.command": "Notiz us Vorlag aalegge",
+  "templates.from": "Us Vorlag…",
+  "templates.newFrom": "Neui Notiz us «{name}»",
+  "templates.find": "Vorlag sueche",
+  "templates.list": "Vorlage",
+  "templates.folder": "Vorlageordner: {folder}",
+  "templates.choose": "Ordner wähle…",
+  "templates.chooseTitle": "Ordner mit dine Vorlage",
+  "templates.use": "{name} bruuche",
+  "templates.useTop": "De Notizordner sälber bruuche",
+  "templates.none": "Es isch no kei Vorlageordner gwählt. E Vorlag isch e ganz normali Notiz: Leg dini Vorlage in en Ordner und wähl en da. Das Grät merkt sich en.",
+  "templates.empty": "I «{folder}» hets kei Notize. E Vorlag isch e ganz normali Notiz: Leg eini det ab oder wähl en andere Ordner.",
+  "templates.noMatch": "Kei Vorlag passt zu «{query}».",
+  "templates.places": "I de neue Notiz werded {{title}}, {{date}} und {{time}} usgfüllt. Bi {{cursor}} fangsch aa schriibe.",
+  "templates.more": "Nur di erschte {count} Vorlage werded aazeigt. Wähl en chliinere Ordner, zum di andere gseh.",
+  "templates.gone": "D Vorlag «{name}» gits nüme. Es isch nüt aagleit worde.",
+  "templates.folderGone": "De Ordner «{folder}» isch nöd gfunde worde. Wähl en andere.",
+  "templates.unsaved": "D Vorlag «{name}» isch offe, und die letschte Änderige hend nöd chöne gspeicheret werde. Es isch nüt aagleit worde.",
+  "templates.changed": "D Vorlag isch i de Zwüschezit gänderet worde. Es isch no nüt aagleit: Druck nomal «Aalegge», zum si so bruuche, wie si jetzt isch."
+}
