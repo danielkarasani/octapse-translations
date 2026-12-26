@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Neui Notiz",
+  "notes.newName": "Name vo de Notiz",
+  "notes.switchVaultFrom": "Notizordner wächsle (jetzt offe: {name})",
+  "help.open": "Hilf",
+  "settings.open": "Iistellige",
   "start.pinned": "Aagheftet",
   "start.recent": "Zletscht",
   "start.noPins": "Heft e Notiz im Menü vo de Notiz aa, zum si da z bhalte.",

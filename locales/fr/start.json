@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nouvelle note",
+  "notes.newName": "Nom de la note",
+  "notes.switchVaultFrom": "Changer de coffre (ouvert : {name})",
+  "help.open": "Aide",
+  "settings.open": "Réglages",
   "start.pinned": "Épinglées",
   "start.recent": "Récentes",
   "start.noPins": "Épingler une note depuis son menu pour la garder ici.",

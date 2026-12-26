@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "さらに詳しく検索",
+  "searchOps.line": "同じ行にある単語",
+  "searchOps.block": "同じ段落にある単語",
+  "searchOps.section": "同じ見出しの下にある単語",
+  "searchOps.task": "同じタスクにある単語",
+  "searchOps.taskTodo": "未完了のタスクにある単語",
+  "searchOps.taskDone": "完了したタスクにある単語",
+  "searchOps.has": "次の内容を含むノートだけ:",
+  "searchOps.minus": "前にマイナスを付けると、そのノートを除きます: {example}"
+}

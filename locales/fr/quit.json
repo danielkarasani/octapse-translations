@@ -1,0 +1,10 @@
+{
+  "quit.title": "Un minuteur tourne encore",
+  "quit.since": "{task}, depuis {time}",
+  "quit.stopSays": "« Arrêter et quitter » écrit le temps écoulé jusqu’à maintenant dans la note du jour.",
+  "quit.keepSays": "S’il continue, le temps pendant lequel Octapse est fermé compte aussi. Ouvrez Octapse aujourd’hui ou demain pour l’arrêter.",
+  "quit.pomodoroSays": "S’il continue, le Pomodoro se poursuit pendant qu’Octapse est fermé et se termine tout seul.",
+  "quit.stop": "Arrêter et quitter",
+  "quit.keep": "Laisser tourner",
+  "quit.failed": "Le minuteur n’a pas pu être arrêté, Octapse reste donc ouvert."
+}

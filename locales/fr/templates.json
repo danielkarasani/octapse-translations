@@ -1,0 +1,21 @@
+{
+  "templates.command": "Créer une note à partir d’un modèle",
+  "templates.from": "À partir d’un modèle…",
+  "templates.newFrom": "Nouvelle note à partir de « {name} »",
+  "templates.find": "Chercher un modèle",
+  "templates.list": "Modèles",
+  "templates.folder": "Dossier des modèles : {folder}",
+  "templates.choose": "Choisir un dossier…",
+  "templates.chooseTitle": "Dossier de vos modèles",
+  "templates.use": "Utiliser {name}",
+  "templates.useTop": "Utiliser le coffre lui-même",
+  "templates.none": "Aucun dossier de modèles n’est encore choisi. Un modèle est une note ordinaire : placez vos modèles dans un dossier et choisissez-le ici. Cet appareil s’en souvient.",
+  "templates.empty": "Il n’y a aucune note dans « {folder} ». Un modèle est une note ordinaire : placez-en une ici ou choisissez un autre dossier.",
+  "templates.noMatch": "Aucun modèle ne correspond à « {query} ».",
+  "templates.places": "Dans la nouvelle note, {{title}}, {{date}} et {{time}} sont remplacés. {{cursor}} est l’endroit où vous commencez à écrire.",
+  "templates.more": "Seuls les {count} premiers modèles sont affichés. Choisissez un dossier plus petit pour voir les autres.",
+  "templates.gone": "Le modèle « {name} » n’existe plus. Rien n’a été créé.",
+  "templates.folderGone": "Le dossier « {folder} » est introuvable. Choisissez-en un autre.",
+  "templates.unsaved": "Le modèle « {name} » est ouvert et ses dernières modifications n’ont pas pu être enregistrées. Rien n’a été créé.",
+  "templates.changed": "Le modèle a été modifié entre-temps. Rien n’a encore été créé : appuyez de nouveau sur Créer pour l’utiliser tel qu’il est maintenant."
+}

@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Новая заметка",
+  "notes.newName": "Название заметки",
+  "notes.switchVaultFrom": "Сменить хранилище (сейчас открыто: {name})",
+  "help.open": "Справка",
+  "settings.open": "Настройки",
   "start.pinned": "Закреплённые",
   "start.recent": "Недавние",
   "start.noPins": "Закрепите заметку в её меню, чтобы она была здесь.",

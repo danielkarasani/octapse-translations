@@ -12,6 +12,8 @@
   "tasks.more": "Mostra altro",
   "tasks.repeated": "Fatto. Prossima: {date}",
   "tasks.repeatedNoDate": "Fatto. La prossima è sopra.",
+  "tasks.subtasksDone": "Spuntate anche {count} sottoattività.",
+  "tasks.subtasksDone.one": "Spuntata anche {count} sottoattività.",
   "tasks.undo": "Annulla",
   "tasks.undoChanged": "La nota è cambiata nel frattempo; non è stato annullato nulla.",
   "tasks.dateMenu": "Data: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Non più pianificata.",
   "tasks.dateSame": "L’attività ha già questa data.",
   "tasks.dateBusy": "Questa nota ha modifiche non salvate che non sono sullo schermo. Apri la nota e riprova.",
-  "tasks.dateRefused": "Questa data non si può cambiare dall’elenco senza modificare altro nella riga. Cambiala nella nota."
+  "tasks.dateRefused": "Questa data non si può cambiare dall’elenco senza modificare altro nella riga. Cambiala nella nota.",
+  "settings.ticks": "Spuntare le attività",
+  "settings.ticks.date": "Scrivi la data quando un’attività viene spuntata",
+  "settings.ticks.date.hint": "Aggiunge ✅ e il giorno alla fine della riga, come il plugin Tasks per Obsidian. Se l’attività viene riaperta, quella data viene tolta.",
+  "settings.ticks.subtasks": "Spuntare un’attività spunta le sue sottoattività",
+  "settings.ticks.subtasks.hint": "Viene spuntata anche ogni attività aperta rientrata sotto di essa; quelle annullate restano. Se l’attività viene riaperta, le sue sottoattività restano come sono.",
+  "tasks.fields.changed": "I campi sono stati modificati altrove da quando hai aperto questa pagina, quindi non è stato salvato nulla. Salva di nuovo per sostituirli con i tuoi. Per vedere prima gli altri, chiudi le impostazioni e riaprile."
 }

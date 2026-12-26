@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Przejście z innej aplikacji",
-  "help.coming-from.body": "Przenosisz notatki z innej aplikacji? Krótki przewodnik dla każdej z nich mówi, co przenosi się samo, jak zabrać notatki, jak je tu otworzyć i co wygląda inaczej.\n• Obsidian: otwórz folder swojego skarbca bez zmian.\n• Logseq: otwórz folder swojego grafu bez zmian.\n• Joplin: wyeksportuj jako Markdown + Front Matter, potem otwórz ten folder.\n• UpNote: wyeksportuj jako Markdown, potem otwórz ten folder.\n• Bear: wyeksportuj jako Markdown z załącznikami, potem otwórz ten folder.\n• Notion: wyeksportuj jako Markdown & CSV, potem zaimportuj plik ZIP, gdy moduł Import jest włączony.\n• Evernote: wyeksportuj każdy notatnik jako .enex i zachowaj pliki; bezpośredni import pojawi się później, albo wklej notatki ręcznie.\n• Apple Notes: wyeksportuj notatki jako Markdown albo skopiuj i wklej.\n• Przewodniki otwierają się też z palety poleceń („Przejście z…”) i z ekranu powitalnego.",
+  "help.coming-from.body": "Przenosisz notatki z innej aplikacji? Krótki przewodnik dla każdej z nich mówi, co przenosi się samo, jak zabrać notatki, jak je tu otworzyć i co wygląda inaczej.\n• Obsidian: otwórz folder swojego skarbca bez zmian.\n• Logseq: otwórz folder swojego grafu bez zmian.\n• Joplin: wyeksportuj jako Markdown + Front Matter, potem otwórz ten folder.\n• UpNote: wyeksportuj jako Markdown, potem otwórz ten folder.\n• Bear: wyeksportuj jako Markdown z załącznikami, potem otwórz ten folder.\n• Notion: wyeksportuj jako Markdown & CSV, potem zaimportuj plik ZIP, gdy moduł Import jest włączony.\n• Evernote: wyeksportuj każdy notatnik jako .enex i zachowaj pliki; notatki wklej ręcznie.\n• Apple Notes: wyeksportuj notatki jako Markdown albo skopiuj i wklej.\n• Przewodniki otwierają się też z palety poleceń („Przejście z…”) i z ekranu powitalnego.",
   "guides.title": "Przejście z innej aplikacji",
   "guides.command": "Przejście z…",
   "guides.welcome": "Przechodzisz z innej aplikacji?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Wyeksportuj jako Markdown & CSV, potem zaimportuj plik ZIP.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Wyeksportuj jako .enex i zachowaj pliki; do czasu importu wklejaj notatki ręcznie.",
+  "guides.evernote.line": "Wyeksportuj jako .enex i zachowaj pliki; notatki wklej ręcznie.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Wyeksportuj notatki jako Markdown albo skopiuj i wklej."
 }

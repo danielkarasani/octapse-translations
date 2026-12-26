@@ -1,0 +1,21 @@
+{
+  "templates.command": "Criar nota a partir de modelo",
+  "templates.from": "A partir de modelo…",
+  "templates.newFrom": "Nova nota a partir de “{name}”",
+  "templates.find": "Buscar um modelo",
+  "templates.list": "Modelos",
+  "templates.folder": "Pasta de modelos: {folder}",
+  "templates.choose": "Escolher pasta…",
+  "templates.chooseTitle": "Pasta com seus modelos",
+  "templates.use": "Usar {name}",
+  "templates.useTop": "Usar a própria pasta de notas",
+  "templates.none": "Nenhuma pasta de modelos foi escolhida ainda. Um modelo é uma nota comum: coloque seus modelos em uma pasta e escolha-a aqui. Este dispositivo se lembra dela.",
+  "templates.empty": "Não há notas em “{folder}”. Um modelo é uma nota comum: coloque uma ali ou escolha outra pasta.",
+  "templates.noMatch": "Nenhum modelo corresponde a “{query}”.",
+  "templates.places": "Na nova nota, {{title}}, {{date}} e {{time}} são preenchidos. {{cursor}} é onde você começa a escrever.",
+  "templates.more": "Só os primeiros {count} modelos são listados. Escolha uma pasta menor para ver os outros.",
+  "templates.gone": "O modelo “{name}” não está mais lá. Nada foi criado.",
+  "templates.folderGone": "A pasta “{folder}” não foi encontrada. Escolha outra.",
+  "templates.unsaved": "O modelo “{name}” está aberto e não foi possível salvar as últimas alterações. Nada foi criado.",
+  "templates.changed": "O modelo foi alterado nesse meio-tempo. Nada foi criado ainda: pressione Criar de novo para usá-lo como está agora."
+}

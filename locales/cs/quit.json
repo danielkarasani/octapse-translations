@@ -1,0 +1,10 @@
+{
+  "quit.title": "Časovač stále běží",
+  "quit.since": "{task}, od {time}",
+  "quit.stopSays": "„Zastavit a ukončit“ zapíše čas do této chvíle do denní poznámky.",
+  "quit.keepSays": "Když poběží dál, počítá se i doba, kdy je Octapse zavřený. Chceš-li ho zastavit, otevři Octapse dnes nebo zítra.",
+  "quit.pomodoroSays": "Když poběží dál, Pomodoro pokračuje, i když je Octapse zavřený, a skončí samo.",
+  "quit.stop": "Zastavit a ukončit",
+  "quit.keep": "Nechat běžet",
+  "quit.failed": "Časovač se nepodařilo zastavit, proto Octapse zůstává otevřený."
+}

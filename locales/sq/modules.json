@@ -32,7 +32,6 @@
   "module.planner.name": "Planifikuesi",
   "module.planner.about": "Një radhë e ditës sipas renditjes suaj, një kohëmatës përqendrimi dhe një regjistër kohe në shënimet e ditës.",
   "module.reminders.name": "Kujtesat",
-  "module.reminders.about": "Ju njofton para afatit të një detyre, për detyrat me @remind. Për tani vetëm në Linux.",
   "module.today.name": "Sot",
   "module.today.about": "Një pamje për ditën: shënimi i sotëm i ditës, një listë përqendrimi dhe axhenda.",
   "module.typst.name": "Typst",

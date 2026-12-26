@@ -1,0 +1,21 @@
+{
+  "templates.command": "从模板创建笔记",
+  "templates.from": "从模板…",
+  "templates.newFrom": "基于“{name}”的新笔记",
+  "templates.find": "查找模板",
+  "templates.list": "模板",
+  "templates.folder": "模板文件夹：{folder}",
+  "templates.choose": "选择文件夹…",
+  "templates.chooseTitle": "存放模板的文件夹",
+  "templates.use": "使用 {name}",
+  "templates.useTop": "使用笔记库本身",
+  "templates.none": "尚未选择模板文件夹。模板就是普通笔记：把模板放进一个文件夹，然后在这里选择它。此设备会记住该文件夹。",
+  "templates.empty": "“{folder}”中没有笔记。模板就是普通笔记：放一条进去，或选择其他文件夹。",
+  "templates.noMatch": "没有与“{query}”匹配的模板。",
+  "templates.places": "新笔记中会填入 {{title}}、{{date}} 和 {{time}}。{{cursor}} 是开始输入的位置。",
+  "templates.more": "只列出前 {count} 个模板。请选择较小的文件夹以查看其余模板。",
+  "templates.gone": "模板“{name}”已不存在。未创建任何内容。",
+  "templates.folderGone": "找不到文件夹“{folder}”。请选择其他文件夹。",
+  "templates.unsaved": "模板“{name}”已打开，但最近的更改无法保存。未创建任何内容。",
+  "templates.changed": "模板在此期间已被更改。尚未创建任何内容：再次按“创建”即可使用当前版本。"
+}

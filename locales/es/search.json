@@ -37,7 +37,6 @@
   "search.fewerMatches": "Mostrar menos coincidencias",
   "search.filters": "Filtros activos",
   "search.removeFilter": "Quitar el filtro {name}",
-  "tags.empty": "Aún no hay etiquetas en esta carpeta de notas.",
   "tags.list": "Etiquetas",
   "tags.expand": "Expandir {tag}",
   "tags.collapse": "Contraer {tag}",

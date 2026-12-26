@@ -1,0 +1,14 @@
+{
+  "linkMode.showAs": "Anzeigen als",
+  "linkMode.text": "Text",
+  "linkMode.chip": "Chip",
+  "linkMode.card": "Karte",
+  "linkMode.embed": "Einbettung",
+  "linkMode.now.text": "Wird als Text angezeigt",
+  "linkMode.now.chip": "Wird als Chip angezeigt",
+  "linkMode.now.card": "Wird als Karte angezeigt",
+  "linkMode.now.embed": "Wird als Einbettung angezeigt",
+  "linkMode.gone": "Der Link hat sich zwischenzeitlich geändert. Öffne das hier erneut.",
+  "linkMode.noteChips": "Links auf Notizen als Chips anzeigen",
+  "linkMode.noteChips.hint": "Ein Symbol und der Name in einem kleinen Rahmen. Deine Notizen bleiben, wie sie geschrieben sind."
+}

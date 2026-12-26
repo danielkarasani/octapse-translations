@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Procházet hotové šablony",
+  "gallery.preview": "Náhled „{name}“",
+  "gallery.sample": "Nová poznámka z této šablony vypadá takto:",
+  "gallery.into": "Přidané šablony přijdou do složky „{folder}“. Tam jsou to vaše vlastní poznámky, které můžete libovolně měnit.",
+  "gallery.makes": "S první přidanou šablonou vznikne složka „{folder}“. Tam jsou to vaše vlastní poznámky, které můžete libovolně měnit.",
+  "gallery.add": "Přidat k mým šablonám",
+  "gallery.addAs": "Přidat jako „{name}“",
+  "gallery.there": "Poznámka s názvem „{name}“ tam už je. Zůstane, jak je.",
+  "gallery.added": "„{name}“ je teď jednou z vašich šablon."
+}

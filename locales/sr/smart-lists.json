@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Прикажи",
+  "noteFilter.title": "Белешке на листи",
+  "noteFilter.all": "Све белешке",
+  "noteFilter.untagged": "Без ознака",
+  "noteFilter.today": "Измењено данас",
+  "noteFilter.only.untagged": "Само белешке без ознака",
+  "noteFilter.only.today": "Само белешке измењене данас",
+  "noteFilter.none.untagged": "Свака белешка има ознаку.",
+  "noteFilter.none.today": "Данас није измењена ниједна белешка.",
+  "noteFilter.showAll": "Прикажи све белешке",
+  "treeBadge.today": "{count} данас",
+  "treeBadge.changed": "Измењено данас: {count}",
+  "treeBadge.untagged": "{count} без ознака",
+  "treeBadge.setting": "Прикажи бројеве испод фасцикли"
+}

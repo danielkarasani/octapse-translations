@@ -32,7 +32,6 @@
   "module.planner.name": "Планировщик",
   "module.planner.about": "Очередь на день в вашем порядке, таймер фокуса и журнал времени в ежедневных заметках.",
   "module.reminders.name": "Напоминания",
-  "module.reminders.about": "Напоминает о задаче до срока, для задач с @remind. Пока только в Linux.",
   "module.today.name": "Сегодня",
   "module.today.about": "Один вид на день: ежедневная заметка за сегодня, список для фокуса и повестка.",
   "module.typst.name": "Typst",

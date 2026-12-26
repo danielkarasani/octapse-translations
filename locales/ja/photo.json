@@ -1,0 +1,20 @@
+{
+  "photo.open": "詳細",
+  "photo.openOf": "{name} の詳細",
+  "photo.title": "写真の詳細",
+  "photo.size": "サイズ",
+  "photo.pixels": "{width} × {height} ピクセル",
+  "photo.taken": "撮影日時",
+  "photo.camera": "カメラ",
+  "photo.lens": "レンズ",
+  "photo.exposure": "露出",
+  "photo.seconds": "{time} 秒",
+  "photo.place": "場所",
+  "photo.noPlace": "このファイルに場所は保存されていません。",
+  "photo.unreadPlace": "このファイルには、Octapse が座標として読み取れない場所が含まれている可能性があります。",
+  "photo.copyPlace": "座標をコピー",
+  "photo.copied": "座標をコピーしました",
+  "photo.copyFailed": "コピーできませんでした。座標を選択してコピーしてください。",
+  "photo.export": "場所とカメラの情報なしで共有するには、ノートを書き出してください。コピーには含まれず、取り除けなかった写真は書き出しの結果に表示されます。このファイルは変わりません。",
+  "photo.none": "このファイルから詳細を読み取れませんでした。"
+}

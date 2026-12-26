@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Shënim i ri",
+  "notes.newName": "Emri i shënimit",
+  "notes.switchVaultFrom": "Ndërro depon (e hapur tani: {name})",
+  "help.open": "Ndihmë",
+  "settings.open": "Cilësimet",
   "start.pinned": "Të fiksuara",
   "start.recent": "Së fundi",
   "start.noPins": "Fiksoni një shënim nga menyja e tij që ta mbani këtu.",

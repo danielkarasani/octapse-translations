@@ -7,5 +7,20 @@
   "hover.more": "Die Notiz geht weiter",
   "hover.missing": "Noch keine Notiz mit diesem Namen",
   "hover.ambiguous": "Mehrere Notizen haben diesen Namen",
-  "hover.attachment": "Eine Datei, keine Notiz"
+  "hover.attachment": "Eine Datei, keine Notiz",
+  "hover.web": "Weblink",
+  "hover.webLabel": "Webadresse auf {host}",
+  "hover.web.ask": "{host} erlauben?",
+  "hover.web.once": "Einmal erlauben",
+  "hover.web.always": "Immer",
+  "hover.web.never": "Nie",
+  "hover.web.unsaved": "Die Antwort ließ sich nicht speichern.",
+  "hover.web.off": "Vorschauen sind aus – Netzwerkeinstellungen",
+  "hover.web.refused": "Keine Vorschau: Diese Website ist nicht erlaubt (Einstellungen → Netzwerk).",
+  "hover.web.failed": "Keine Vorschau: Die Seite ließ sich nicht lesen.",
+  "hover.web.bookmarkCommand": "Link als Lesezeichen anzeigen",
+  "hover.web.bookmarked": "Wird als Lesezeichen angezeigt",
+  "hover.web.unbookmarked": "Wird als Link angezeigt",
+  "hover.web.noBookmark": "Setze den Cursor zuerst in einen Weblink ohne Titel",
+  "hover.web.reading": "Diese Notiz ist in der Leseansicht. Wechsle zum Bearbeiten und zeige den Link dann als Lesezeichen an."
 }

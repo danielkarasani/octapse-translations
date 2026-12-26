@@ -1,0 +1,10 @@
+{
+  "quit.title": "计时器仍在运行",
+  "quit.since": "{task}，从 {time} 开始",
+  "quit.stopSays": "“停止并退出”会把到现在为止的时间写入每日笔记。",
+  "quit.keepSays": "如果继续运行，Octapse 关闭期间的时间也会计入。请在今天或明天打开 Octapse 来停止它。",
+  "quit.pomodoroSays": "如果继续运行，番茄钟会在 Octapse 关闭期间继续，并自行结束。",
+  "quit.stop": "停止并退出",
+  "quit.keep": "继续运行",
+  "quit.failed": "无法停止计时器，因此 Octapse 保持打开。"
+}

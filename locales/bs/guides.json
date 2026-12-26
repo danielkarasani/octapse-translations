@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Dolaziš iz druge aplikacije",
-  "help.coming-from.body": "Prenosiš bilješke iz druge aplikacije za bilješke? Kratki vodič za svaku aplikaciju kaže šta se prenosi samo od sebe, kako donijeti bilješke, kako ih ovdje otvoriti i šta izgleda drugačije.\n• Obsidian: otvori folder svog spremišta takav kakav jest.\n• Logseq: otvori folder svog grafa takav kakav jest.\n• Joplin: izvezi kao Markdown + Front Matter, pa otvori taj folder.\n• UpNote: izvezi kao Markdown, pa otvori taj folder.\n• Bear: izvezi kao Markdown s prilozima, pa otvori taj folder.\n• Notion: izvezi kao Markdown & CSV, pa uvezi zip kad je modul Uvoz uključen.\n• Evernote: izvezi svaku bilježnicu kao .enex i sačuvaj datoteke; direktan uvoz stiže kasnije, a do tada bilješke zalijepi ručno.\n• Apple Notes: izvezi bilješke kao Markdown ili kopiraj i zalijepi.\n• Vodiči se otvaraju i iz palete naredbi („Dolazim iz…“) i s ekrana dobrodošlice.",
+  "help.coming-from.body": "Prenosiš bilješke iz druge aplikacije za bilješke? Kratki vodič za svaku aplikaciju kaže šta se prenosi samo od sebe, kako donijeti bilješke, kako ih ovdje otvoriti i šta izgleda drugačije.\n• Obsidian: otvori folder svog spremišta takav kakav jest.\n• Logseq: otvori folder svog grafa takav kakav jest.\n• Joplin: izvezi kao Markdown + Front Matter, pa otvori taj folder.\n• UpNote: izvezi kao Markdown, pa otvori taj folder.\n• Bear: izvezi kao Markdown s prilozima, pa otvori taj folder.\n• Notion: izvezi kao Markdown & CSV, pa uvezi zip kad je modul Uvoz uključen.\n• Evernote: izvezi svaku bilježnicu kao .enex i sačuvaj datoteke; bilješke zalijepi ručno.\n• Apple Notes: izvezi bilješke kao Markdown ili kopiraj i zalijepi.\n• Vodiči se otvaraju i iz palete naredbi („Dolazim iz…“) i s ekrana dobrodošlice.",
   "guides.title": "Dolaziš iz druge aplikacije",
   "guides.command": "Dolazim iz…",
   "guides.welcome": "Dolaziš iz druge aplikacije?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Izvezi kao Markdown & CSV, pa uvezi zip.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Izvezi kao .enex i sačuvaj datoteke; bilješke zalijepi ručno dok ne stigne uvoz.",
+  "guides.evernote.line": "Izvezi kao .enex i sačuvaj datoteke; bilješke zalijepi ručno.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Izvezi bilješke kao Markdown ili kopiraj i zalijepi."
 }

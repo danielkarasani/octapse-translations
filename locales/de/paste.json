@@ -7,5 +7,17 @@
   "fold.unfoldAll": "Alles ausklappen",
   "fold.nothingToFold": "In dieser Notiz lässt sich nichts einklappen: nur Überschriften mit Text darunter, Listenpunkte mit eingerückten Zeilen und Callouts mit Einklappmarkierung.",
   "fold.nothingFolded": "In dieser Notiz ist nichts eingeklappt.",
-  "fold.allFolded": "Alles Einklappbare in dieser Notiz ist eingeklappt."
+  "fold.allFolded": "Alles Einklappbare in dieser Notiz ist eingeklappt.",
+  "file.page": "{name} › S. {page}",
+  "file.writing": "wird noch geschrieben",
+  "sound.from": "{name} ab {time}",
+  "csv.show": "Als Tabelle anzeigen",
+  "csv.hide": "Tabelle ausblenden",
+  "csv.loading": "Tabelle wird gelesen…",
+  "csv.label": "Tabelle {name}",
+  "csv.empty": "Diese Datei ist leer.",
+  "csv.failed": "Die Tabelle konnte nicht gelesen werden.",
+  "csv.cutRows": "Es wird nur der Anfang dieser Datei gezeigt: {count} Zeilen.",
+  "csv.cutRows.one": "Es wird nur der Anfang dieser Datei gezeigt: 1 Zeile.",
+  "csv.cutColumns": "Es werden nur die ersten {count} Spalten gezeigt."
 }

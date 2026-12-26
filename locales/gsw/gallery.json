@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Fertigi Vorlage aaluege",
+  "gallery.preview": "Vorschau vo «{name}»",
+  "gallery.sample": "Eso gseht e neui Notiz us dere Vorlag us:",
+  "gallery.into": "Vorlage, wo du dezuetuesch, chömed i de Ordner «{folder}». Det sind si dini eigene Notize und du änderisch si, wie du magsch.",
+  "gallery.makes": "Mit de erschte Vorlag, wo du dezuetuesch, wird de Ordner «{folder}» aagleit. Det sind si dini eigene Notize und du änderisch si, wie du magsch.",
+  "gallery.add": "Zu mine Vorlage dezuetue",
+  "gallery.addAs": "Als «{name}» dezuetue",
+  "gallery.there": "E Notiz mit em Name «{name}» gits det scho. Si blibt, wie si isch.",
+  "gallery.added": "«{name}» isch jetzt eini vo dine Vorlage."
+}

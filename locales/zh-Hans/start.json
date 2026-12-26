@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "新建笔记",
+  "notes.newName": "笔记名称",
+  "notes.switchVaultFrom": "切换笔记库（当前：{name}）",
+  "help.open": "帮助",
+  "settings.open": "设置",
   "start.pinned": "已固定",
   "start.recent": "最近",
   "start.noPins": "在笔记的菜单中固定笔记，它就会显示在这里。",

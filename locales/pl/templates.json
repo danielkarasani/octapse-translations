@@ -1,0 +1,21 @@
+{
+  "templates.command": "Utwórz notatkę z szablonu",
+  "templates.from": "Z szablonu…",
+  "templates.newFrom": "Nowa notatka z „{name}”",
+  "templates.find": "Znajdź szablon",
+  "templates.list": "Szablony",
+  "templates.folder": "Folder szablonów: {folder}",
+  "templates.choose": "Wybierz folder…",
+  "templates.chooseTitle": "Folder z twoimi szablonami",
+  "templates.use": "Użyj {name}",
+  "templates.useTop": "Użyj samego folderu notatek",
+  "templates.none": "Nie wybrano jeszcze folderu szablonów. Szablon to zwykła notatka: umieść szablony w jednym folderze i wybierz go tutaj. To urządzenie go zapamięta.",
+  "templates.empty": "W „{folder}” nie ma notatek. Szablon to zwykła notatka: umieść tam jedną albo wybierz inny folder.",
+  "templates.noMatch": "Żaden szablon nie pasuje do „{query}”.",
+  "templates.places": "W nowej notatce {{title}}, {{date}} i {{time}} są uzupełniane. {{cursor}} to miejsce, w którym zaczynasz pisać.",
+  "templates.more": "Na liście jest tylko pierwszych {count} szablonów. Wybierz mniejszy folder, aby zobaczyć pozostałe.",
+  "templates.gone": "Szablonu „{name}” już nie ma. Niczego nie utworzono.",
+  "templates.folderGone": "Nie znaleziono folderu „{folder}”. Wybierz inny.",
+  "templates.unsaved": "Szablon „{name}” jest otwarty, a jego ostatnich zmian nie udało się zapisać. Niczego nie utworzono.",
+  "templates.changed": "Szablon został w międzyczasie zmieniony. Niczego jeszcze nie utworzono: naciśnij ponownie Utwórz, aby użyć go w obecnej postaci."
+}

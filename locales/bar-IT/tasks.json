@@ -12,6 +12,8 @@
   "tasks.more": "Mehr zeign",
   "tasks.repeated": "Erledigt. Nächste: {date}",
   "tasks.repeatedNoDate": "Erledigt. Die nächste steht drüber.",
+  "tasks.subtasksDone": "{count} Unteraufgobm aa ohghakt.",
+  "tasks.subtasksDone.one": "{count} Unteraufgob aa ohghakt.",
   "tasks.undo": "Rückgängig",
   "tasks.undoChanged": "Die Notiz hot sich zwischenzeitlich gändert; nix isch rückgängig gmocht worn.",
   "tasks.dateMenu": "Datum: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Nimmer gplant.",
   "tasks.dateSame": "Die Aufgobe hot des Datum schun.",
   "tasks.dateBusy": "Die Notiz hot ungspeicherte Änderungen, die nit am Bildschirm sein. Öffne die Notiz und probier es nou amol.",
-  "tasks.dateRefused": "Des Datum konn va der Liste aus nit gändert werdn, ohne mehr va der Zeile zu ändern. Änder es in der Notiz."
+  "tasks.dateRefused": "Des Datum konn va der Liste aus nit gändert werdn, ohne mehr va der Zeile zu ändern. Änder es in der Notiz.",
+  "settings.ticks": "Aufgobn ohhakn",
+  "settings.ticks.date": "Datum schreibm, wenn a Aufgob ohghakt werd",
+  "settings.ticks.date.hint": "Schreib am End fa der Zeil ✅ und in Tog dazua, wia es Tasks-Plugin fir Obsidian. Werd de Aufgob wieder aufgmocht, kimp des Datum weck.",
+  "settings.ticks.subtasks": "A Aufgob hakt aa ihre Unteraufgobm oh",
+  "settings.ticks.subtasks.hint": "Olle offenen Aufgobm, de drunter eingruckt sein, werdn aa ohghakt; ohgsogte bleibm. Werd de Aufgob wieder aufgmocht, bleibm de Unteraufgobm, wia sie sein.",
+  "tasks.fields.changed": "De Felder sein onderswo gändert worn, seit du de Seit aufgmocht hosch, drum isch nix gspeichert worn. Speicher no amol, um sie durch deine zu ersetzn. Um zerscht de ondern zu segn, moch de Einstellungen zua und wieder au."
 }

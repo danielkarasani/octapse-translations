@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Pokaż",
+  "noteFilter.title": "Notatki na liście",
+  "noteFilter.all": "Wszystkie notatki",
+  "noteFilter.untagged": "Bez tagów",
+  "noteFilter.today": "Zmienione dzisiaj",
+  "noteFilter.only.untagged": "Tylko notatki bez tagów",
+  "noteFilter.only.today": "Tylko notatki zmienione dzisiaj",
+  "noteFilter.none.untagged": "Każda notatka ma tag.",
+  "noteFilter.none.today": "Dzisiaj nie zmieniono żadnej notatki.",
+  "noteFilter.showAll": "Pokaż wszystkie notatki",
+  "treeBadge.today": "{count} dzisiaj",
+  "treeBadge.changed": "Zmienione dzisiaj: {count}",
+  "treeBadge.untagged": "{count} bez tagów",
+  "treeBadge.setting": "Pokazuj liczby pod folderami"
+}

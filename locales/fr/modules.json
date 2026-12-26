@@ -32,7 +32,6 @@
   "module.planner.name": "Planificateur",
   "module.planner.about": "Une file du jour dans l’ordre voulu, un minuteur de concentration et un journal du temps dans les notes du jour.",
   "module.reminders.name": "Rappels",
-  "module.reminders.about": "Notifie avant l’échéance d’une tâche, pour les tâches avec @remind. Linux pour l’instant.",
   "module.today.name": "Aujourd’hui",
   "module.today.about": "Une vue pour la journée : la note du jour, une liste de concentration et l’agenda.",
   "module.typst.name": "Typst",

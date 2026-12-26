@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Fertige Vorlogn onschaugn",
+  "gallery.preview": "Vorschau von „{name}“",
+  "gallery.sample": "Aso schaug a nuie Notiz aus der Vorlog aus:",
+  "gallery.into": "Vorlogn, de du dazuatuasch, kemmen in Ordner „{folder}“. Dort sein sie deine eigenen Notizn und du änderst sie, wia du magsch.",
+  "gallery.makes": "Mit der erstn Vorlog, de du dazuatuasch, werd der Ordner „{folder}“ onglegt. Dort sein sie deine eigenen Notizn und du änderst sie, wia du magsch.",
+  "gallery.add": "Zu meine Vorlogn dazuatian",
+  "gallery.addAs": "Ols „{name}“ dazuatian",
+  "gallery.there": "A Notiz mitn Nomen „{name}“ gib’s dort schun. Sie bleibt, wia sie isch.",
+  "gallery.added": "„{name}“ isch iatz oane von deine Vorlogn."
+}

@@ -32,7 +32,6 @@
   "module.planner.name": "Planer",
   "module.planner.about": "Ane Tageswarteschlange in deiner eigenen Reihenfolge, a Fokus-Timer und a Zeitprotokoll in deinen Togesnotizn.",
   "module.reminders.name": "Erinnerungen",
-  "module.reminders.about": "Erinnert dich vor der Fälligkeit va ana Aufgobe, bei Aufgobn mit @remind. Vorerst Linux.",
   "module.today.name": "Heit",
   "module.today.about": "Ane Ansicht fir den Tog: die Togesnotiz va heit, a Fokusliste und der Terminkalender.",
   "module.typst.name": "Typst",

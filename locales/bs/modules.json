@@ -32,7 +32,6 @@
   "module.planner.name": "Planer",
   "module.planner.about": "Dnevni red u tvom redoslijedu, tajmer za fokus i evidencija vremena u dnevnim bilješkama.",
   "module.reminders.name": "Podsjetnici",
-  "module.reminders.about": "Obavještava te prije roka zadatka, za zadatke s @remind. Za sada Linux.",
   "module.today.name": "Danas",
   "module.today.about": "Jedan prikaz za dan: današnja dnevna bilješka, lista fokusa i agenda.",
   "module.typst.name": "Typst",

@@ -1,0 +1,10 @@
+{
+  "quit.title": "Minutnik nadal działa",
+  "quit.since": "{task}, od {time}",
+  "quit.stopSays": "„Zatrzymaj i zakończ” zapisuje czas do tej chwili w notatce dnia.",
+  "quit.keepSays": "Jeśli będzie działać dalej, liczy się też czas, gdy Octapse jest zamknięty. Otwórz Octapse dziś lub jutro, aby go zatrzymać.",
+  "quit.pomodoroSays": "Jeśli będzie działać dalej, Pomodoro trwa, gdy Octapse jest zamknięty, i kończy się samo.",
+  "quit.stop": "Zatrzymaj i zakończ",
+  "quit.keep": "Niech działa dalej",
+  "quit.failed": "Nie udało się zatrzymać minutnika, więc Octapse pozostaje otwarty."
+}

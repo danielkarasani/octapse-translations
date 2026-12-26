@@ -32,7 +32,6 @@
   "module.planner.name": "Planejador",
   "module.planner.about": "Uma fila do dia na sua ordem, um cronômetro de foco e um registro de tempo nas suas notas diárias.",
   "module.reminders.name": "Lembretes",
-  "module.reminders.about": "Avisa antes do vencimento de uma tarefa, para tarefas com @remind. Por enquanto só no Linux.",
   "module.today.name": "Hoje",
   "module.today.about": "Uma visão do dia: a nota diária de hoje, uma lista de foco e a agenda.",
   "module.typst.name": "Typst",

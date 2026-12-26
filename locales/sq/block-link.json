@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "“{name}”: ky bllok tani ka ID-në ^{id}. Zhbërja e heq lidhjen; ID-ja mbetet, sepse mund ta përdorin lidhje të tjera.",
+  "blockLink.noLink": "“{name}”: blloku tani ka ID-në ^{id}, por nuk u shkrua asnjë lidhje, sepse kursori ndërkohë është diku tjetër.",
+  "blockLink.unsaved": "“{name}” është i hapur dhe nuk u ruajt dot. Nuk u shkrua asgjë.",
+  "blockLink.changed": "“{name}” ndryshoi ndërkohë. Nuk u shkrua asgjë; zgjidheni bllokun përsëri.",
+  "blockLink.noPlace": "Një ID këtu do të ndryshonte mënyrën si lexohet shënimi, ndaj nuk u shkrua asgjë. Lidhni bllokun sipër ose poshtë tij.",
+  "blockLink.busy": "Nuk u shkrua asgjë: po kryhet një importim ose rikthim. Provoni përsëri kur të mbarojë.",
+  "blockLink.none": "Vendosni më parë kursorin në tekstin e një blloku.",
+  "blockLink.reading": "Ky shënim është hapur vetëm për lexim. Kaloni më parë te redaktimi.",
+  "blockLink.lone": "Ky skedar është jashtë çdo dosjeje shënimesh, ndaj asnjë lidhje nuk çon tek ai.",
+  "blockLink.copied": "Lidhja te ky bllok u kopjua",
+  "blockLink.copiedNew": "Lidhja te ky bllok u kopjua. Blloku tani ka ID-në ^{id}.",
+  "blockLink.copiedHeading": "Lidhja te ky titull u kopjua",
+  "blockLink.earlier": "Një titull më parë ka të njëjtin emër dhe lidhja do të çonte atje. Vendoseni kursorin në tekstin nën këtë titull.",
+  "blockLink.badHeading": "Një lidhje nuk mund ta mbajë emrin e këtij titulli ([ ] | ose ^ në fillim). Vendoseni kursorin në tekstin nën të."
+}

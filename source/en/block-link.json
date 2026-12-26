@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "“{name}”: this block now has the ID ^{id}. Undo takes back the link; the ID stays, as other links may use it.",
+  "blockLink.noLink": "“{name}”: the block now has the ID ^{id}, but no link was written, as the cursor is elsewhere by now.",
+  "blockLink.unsaved": "“{name}” is open and could not be saved. Nothing was written.",
+  "blockLink.changed": "“{name}” changed in the meantime. Nothing was written; choose the block again.",
+  "blockLink.noPlace": "An ID here would change how the note reads, so nothing was written. Link to the block above or below it.",
+  "blockLink.busy": "Nothing was written: an import or a restore is running. Try again when it is done.",
+  "blockLink.none": "Put the cursor in the text of a block first.",
+  "blockLink.reading": "This note is open for reading only. Switch to editing first.",
+  "blockLink.lone": "This file is outside any notes folder, so no link leads to it.",
+  "blockLink.copied": "Link to this block copied",
+  "blockLink.copiedNew": "Link to this block copied. The block now has the ID ^{id}.",
+  "blockLink.copiedHeading": "Link to this heading copied",
+  "blockLink.earlier": "An earlier heading has the same name, and the link would lead there. Put the cursor in the text below this heading.",
+  "blockLink.badHeading": "A link cannot hold this heading’s name ([ ] | or ^ at the start). Put the cursor in the text below it."
+}

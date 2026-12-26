@@ -1,0 +1,19 @@
+{
+  "looks.density": "Density",
+  "looks.density.compact": "Compact",
+  "looks.density.normal": "Standard",
+  "looks.density.roomy": "Roomy",
+  "looks.density.hint": "How close lists, buttons and panels stand. On a touch screen every button stays large enough for a finger.",
+  "looks.bionic": "Bionic reading",
+  "looks.bionic.hint": "The first part of each word is bold. Only a view: your notes do not change. Code, formulas, links and scripts without separate letters stay as they are.",
+  "looks.invertSvg": "Turn dark SVG pictures round in the dark theme",
+  "looks.invertSvg.hint": "Drawings with dark lines on white or on nothing become light on dark. The files do not change.",
+  "looks.eink.hint": "Black on white for e-ink screens: no grey text, no colours, no moving parts. The accent colour is not shown.",
+  "looks.contents": "Contents",
+  "looks.contents.empty": "This note has no headings yet.",
+  "looks.contents.insert": "Insert contents block",
+  "looks.spoiler.show": "Hidden text. Press to show it.",
+  "looks.spoiler.insert": "Spoiler, shown when pressed",
+  "looks.saveCloseAll": "Save and close all tabs",
+  "looks.saveCloseAll.kept": "Could not be saved, so still open: {names}"
+}

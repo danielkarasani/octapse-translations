@@ -1,0 +1,16 @@
+{
+  "noteSheet.position": "{at} of {count}",
+  "noteSheet.previous": "Previous note",
+  "noteSheet.next": "Next note",
+  "noteSheet.full": "Open in full",
+  "noteSheet.edit": "Edit here",
+  "noteSheet.editRow": "Edit here: {name}",
+  "noteSheet.loading": "Reading the note",
+  "noteSheet.readFailed": "The note could not be read.",
+  "noteSheet.elsewhere": "Open in a pane: edit it there.",
+  "noteSheet.unsaved": "The changes are not saved yet. The sheet stays on this note.",
+  "noteSheet.copied": "{name} changed meanwhile: your text is saved in {path}.",
+  "noteSheet.keepMine": "Keep my version",
+  "noteSheet.useDisk": "Use the version on disk",
+  "noteSheet.discard": "Discard my changes"
+}

@@ -1,0 +1,10 @@
+{
+  "quit.title": "Ein Timer läuft noch",
+  "quit.since": "{task}, seit {time}",
+  "quit.stopSays": "„Stoppen und beenden“ schreibt die Zeit bis jetzt in deine Tagesnotiz.",
+  "quit.keepSays": "Läuft er weiter, zählt auch die Zeit, in der Octapse geschlossen ist. Öffne Octapse heute oder morgen, um ihn zu stoppen.",
+  "quit.pomodoroSays": "Läuft er weiter, geht der Pomodoro weiter, während Octapse geschlossen ist, und endet von selbst.",
+  "quit.stop": "Stoppen und beenden",
+  "quit.keep": "Weiterlaufen lassen",
+  "quit.failed": "Der Timer ließ sich nicht stoppen, darum bleibt Octapse offen."
+}

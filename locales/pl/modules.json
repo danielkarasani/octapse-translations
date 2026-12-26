@@ -32,7 +32,6 @@
   "module.planner.name": "Planer",
   "module.planner.about": "Dzienna kolejka w Twojej kolejności, licznik skupienia i dziennik czasu w notatkach dziennych.",
   "module.reminders.name": "Przypomnienia",
-  "module.reminders.about": "Powiadamia przed terminem zadania, dla zadań z @remind. Na razie Linux.",
   "module.today.name": "Dziś",
   "module.today.about": "Jeden widok dnia: dzisiejsza notatka dzienna, lista skupienia i agenda.",
   "module.typst.name": "Typst",

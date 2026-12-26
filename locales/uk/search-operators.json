@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Шукати точніше",
+  "searchOps.line": "слова в одному рядку",
+  "searchOps.block": "слова в одному абзаці",
+  "searchOps.section": "слова під одним заголовком",
+  "searchOps.task": "слова в одному завданні",
+  "searchOps.taskTodo": "слова у відкритому завданні",
+  "searchOps.taskDone": "слова у виконаному завданні",
+  "searchOps.has": "Лише нотатки з таким вмістом:",
+  "searchOps.minus": "Мінус попереду вилучає ці нотатки: {example}"
+}

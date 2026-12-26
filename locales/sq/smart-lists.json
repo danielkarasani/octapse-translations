@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Shfaq",
+  "noteFilter.title": "Shënimet në listë",
+  "noteFilter.all": "Të gjitha shënimet",
+  "noteFilter.untagged": "Pa etiketa",
+  "noteFilter.today": "Ndryshuar sot",
+  "noteFilter.only.untagged": "Vetëm shënimet pa etiketa",
+  "noteFilter.only.today": "Vetëm shënimet e ndryshuara sot",
+  "noteFilter.none.untagged": "Çdo shënim ka një etiketë.",
+  "noteFilter.none.today": "Sot nuk është ndryshuar asnjë shënim.",
+  "noteFilter.showAll": "Shfaq të gjitha shënimet",
+  "treeBadge.today": "{count} sot",
+  "treeBadge.changed": "Ndryshuar sot: {count}",
+  "treeBadge.untagged": "{count} pa etiketa",
+  "treeBadge.setting": "Shfaq numrat nën dosje"
+}

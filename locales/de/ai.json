@@ -1,0 +1,20 @@
+{
+  "ai.title": "Von KI fernhalten",
+  "ai.intro": "Keine KI-Funktion von Octapse darf diese Ordner lesen, auch nichts, was darin liegt. Heute liest nichts deine Notizen mit KI; das gilt für alles, was noch kommt.",
+  "ai.none": "Kein Ordner wird ferngehalten.",
+  "ai.missing": "Dieser Ordner ist nicht zu finden. Bis er wieder da ist oder du ihn hier entfernst, darf KI gar nichts lesen.",
+  "ai.remove": "„{name}“ entfernen",
+  "ai.add": "Ordner hinzufügen…",
+  "ai.pick": "Einen Ordner von KI fernhalten",
+  "ai.use": "„{name}“ fernhalten",
+  "ai.useAll": "Den ganzen Notizordner fernhalten",
+  "ai.moves": "Ein Ordner, den du in Octapse verschiebst oder umbenennst, bleibt ferngehalten. Was du herausnimmst, nicht.",
+  "ai.oneNote": "Für eine einzelne Notiz öffne ihr ⋯-Menü und wähle „{menu}“.",
+  "ai.added": "„{name}“ wird jetzt von KI ferngehalten.",
+  "ai.removed": "„{name}“ steht nicht mehr in dieser Liste.",
+  "ai.noteHint": "Ist das an, darf keine KI-Funktion von Octapse diese Notiz lesen. Für ganze Ordner: „{settings}“ → „{page}“.",
+  "ai.held": "Auf einem anderen Gerät entfernt. Dieses Gerät hält ihn fern, bis du ihn hier erlaubst.",
+  "ai.allow": "Hier erlauben",
+  "ai.lost": "Dieses Gerät kann nicht mehr lesen, welche Ordner es ferngehalten hat. Bis du neu beginnst, darf KI gar nichts lesen.",
+  "ai.again": "Neu beginnen"
+}

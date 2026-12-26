@@ -26,5 +26,11 @@
   "settings.dueFormat": "Format für neue Fälligkeitsdaten",
   "settings.dueFormat.token": "@due(…): Octapse-Format, kann eine Uhrzeit enthalten",
   "settings.dueFormat.plugin": "📅: funktioniert in Obsidian mit dem Tasks-Plugin",
-  "settings.dueFormat.hint": "Im Notizordner gespeichert. Beide Formate werden immer gelesen, vorhandene Daten bleiben unverändert. Zeilen ohne Kästchen erhalten immer @due."
+  "settings.dueFormat.hint": "Im Notizordner gespeichert. Beide Formate werden immer gelesen, vorhandene Daten bleiben unverändert. Zeilen ohne Kästchen erhalten immer @due.",
+  "settings.weekStart": "Erster Tag der Woche",
+  "settings.clock": "Uhrzeit",
+  "settings.clock.24": "24 Stunden ({time})",
+  "settings.clock.12": "12 Stunden ({time})",
+  "settings.asLanguage": "Wie in deiner Sprache ({what})",
+  "settings.weekClock.hint": "So zeigt dieses Gerät Wochen und Uhrzeiten. Deine Notizen und wiederkehrende Aufgaben bleiben, wie sie sind."
 }

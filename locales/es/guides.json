@@ -1,6 +1,6 @@
 {
   "help.coming-from.title": "Vienes de otra app",
-  "help.coming-from.body": "¿Traes tus notas de otra app de notas? Una guía breve por app explica qué se traslada solo, cómo traer tus notas, cómo abrirlas aquí y qué se ve distinto.\n• Obsidian: abre tu carpeta de notas de Obsidian tal cual.\n• Logseq: abre la carpeta de tu grafo tal cual.\n• Joplin: exporta como Markdown + Front Matter y abre esa carpeta.\n• UpNote: exporta como Markdown y abre esa carpeta.\n• Bear: exporta como Markdown con adjuntos y abre esa carpeta.\n• Notion: exporta como Markdown y CSV, y luego importa el zip cuando el módulo Importar esté activado.\n• Evernote: exporta cada libreta como .enex y conserva los archivos; la importación directa llegará más adelante, o pega las notas a mano.\n• Apple Notes: exporta las notas como Markdown, o copia y pega.\n• Las guías también se abren desde la paleta de comandos («Vienes de…») y desde la pantalla de bienvenida.",
+  "help.coming-from.body": "¿Traes tus notas de otra app de notas? Una guía breve por app explica qué se traslada solo, cómo traer tus notas, cómo abrirlas aquí y qué se ve distinto.\n• Obsidian: abre tu carpeta de notas de Obsidian tal cual.\n• Logseq: abre la carpeta de tu grafo tal cual.\n• Joplin: exporta como Markdown + Front Matter y abre esa carpeta.\n• UpNote: exporta como Markdown y abre esa carpeta.\n• Bear: exporta como Markdown con adjuntos y abre esa carpeta.\n• Notion: exporta como Markdown y CSV, y luego importa el zip cuando el módulo Importar esté activado.\n• Evernote: exporta cada libreta como .enex y conserva los archivos; pega las notas a mano.\n• Apple Notes: exporta las notas como Markdown, o copia y pega.\n• Las guías también se abren desde la paleta de comandos («Vienes de…») y desde la pantalla de bienvenida.",
   "guides.title": "Vienes de otra app",
   "guides.command": "Vienes de…",
   "guides.welcome": "¿Vienes de otra app?",
@@ -23,7 +23,7 @@
   "guides.notion": "Notion",
   "guides.notion.line": "Exporta como Markdown y CSV, y luego importa el zip.",
   "guides.evernote": "Evernote",
-  "guides.evernote.line": "Exporta como .enex y conserva los archivos; pega las notas a mano hasta que llegue la importación.",
+  "guides.evernote.line": "Exporta como .enex y conserva los archivos; pega las notas a mano.",
   "guides.apple-notes": "Apple Notes",
   "guides.apple-notes.line": "Exporta las notas como Markdown, o copia y pega."
 }

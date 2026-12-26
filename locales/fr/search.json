@@ -37,7 +37,6 @@
   "search.fewerMatches": "Afficher moins de résultats",
   "search.filters": "Filtres actifs",
   "search.removeFilter": "Retirer le filtre {name}",
-  "tags.empty": "Pas encore de tags dans ce coffre.",
   "tags.list": "Tags",
   "tags.expand": "Développer {tag}",
   "tags.collapse": "Réduire {tag}",

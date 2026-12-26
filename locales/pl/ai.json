@@ -1,0 +1,20 @@
+{
+  "ai.title": "Trzymaj z dala od AI",
+  "ai.intro": "Żadna funkcja AI w Octapse nie może czytać tych folderów ani niczego w nich. Dziś nic nie czyta twoich notatek przy użyciu AI; to dotyczy wszystkiego, co się pojawi.",
+  "ai.none": "Żaden folder nie jest wyłączony.",
+  "ai.missing": "Nie można znaleźć tego folderu. Dopóki nie wróci lub nie usuniesz go stąd, AI nie może czytać niczego.",
+  "ai.remove": "Usuń „{name}”",
+  "ai.add": "Dodaj folder…",
+  "ai.pick": "Trzymaj folder z dala od AI",
+  "ai.use": "Trzymaj „{name}” z dala",
+  "ai.useAll": "Trzymaj cały folder notatek z dala",
+  "ai.moves": "Folder przeniesiony lub przemianowany w Octapse nadal jest z dala od AI. To, co z niego wyjmiesz, już nie.",
+  "ai.oneNote": "Dla jednej notatki otwórz jej menu ⋯ i wybierz „{menu}”.",
+  "ai.added": "„{name}” jest teraz z dala od AI.",
+  "ai.removed": "„{name}” nie ma już na tej liście.",
+  "ai.noteHint": "Gdy to włączone, żadna funkcja AI w Octapse nie może czytać tej notatki. Dla całych folderów: „{settings}” → „{page}”.",
+  "ai.held": "Usunięto na innym urządzeniu. To urządzenie trzyma go z dala, dopóki nie zezwolisz tutaj.",
+  "ai.allow": "Zezwól tutaj",
+  "ai.lost": "To urządzenie nie może już odczytać, które foldery trzymało z dala. Dopóki nie zaczniesz od nowa, AI nie może niczego czytać.",
+  "ai.again": "Zacznij od nowa"
+}

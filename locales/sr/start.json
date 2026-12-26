@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Нова белешка",
+  "notes.newName": "Назив белешке",
+  "notes.switchVaultFrom": "Промени складиште (отворено: {name})",
+  "help.open": "Помоћ",
+  "settings.open": "Подешавања",
   "start.pinned": "Закачено",
   "start.recent": "Недавно",
   "start.noPins": "Закачи белешку из њеног менија да би остала овде.",

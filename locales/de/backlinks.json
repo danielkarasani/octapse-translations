@@ -17,5 +17,15 @@
   "mentions.changed": "Diese Notiz wurde geändert; die Liste ist aktualisiert",
   "mentions.noneLinked": "Nichts verlinkt: Die Notizen wurden geändert oder ließen sich nicht lesen; die Liste ist aktualisiert",
   "mentions.next": "Nächste 500 verlinken",
-  "mentions.notReady": "Der Index liest noch Notizen ein; versuche es gleich noch einmal"
+  "mentions.notReady": "Der Index liest noch Notizen ein; versuche es gleich noch einmal",
+  "tagPage.open": "Seite von #{tag} öffnen",
+  "tagPage.back": "Zurück zu allen Tags",
+  "tagPage.note": "Notiz mit dem Namen dieses Tags",
+  "tagPage.several": "Notizen mit dem Namen dieses Tags",
+  "tagPage.none": "Noch heißt keine Notiz wie dieser Tag.",
+  "tagPage.unnameable": "Keine Notiz kann wie dieser Tag heißen: Notiznamen dürfen kein #, [, ] oder | enthalten.",
+  "tagPage.create": "Notiz „{tag}“ erstellen",
+  "tagPage.tagged": "Notizen mit diesem Tag",
+  "tagPage.taggedBelow": "Notizen mit diesem Tag oder einem Tag darunter",
+  "tagPage.empty": "Derzeit hat keine Notiz diesen Tag."
 }

@@ -1,0 +1,10 @@
+{
+  "quit.title": "Një kohëmatës po punon ende",
+  "quit.since": "{task}, që nga {time}",
+  "quit.stopSays": "“Ndal dhe dil” e shkruan kohën deri tani në shënimin e ditës.",
+  "quit.keepSays": "Nëse vazhdon, llogaritet edhe koha kur Octapse është i mbyllur. Hapni Octapse sot ose nesër për ta ndalur.",
+  "quit.pomodoroSays": "Nëse vazhdon, Pomodoro ecën ndërsa Octapse është i mbyllur dhe mbaron vetë.",
+  "quit.stop": "Ndal dhe dil",
+  "quit.keep": "Lëre të punojë",
+  "quit.failed": "Kohëmatësi nuk u ndal dot, prandaj Octapse mbetet i hapur."
+}

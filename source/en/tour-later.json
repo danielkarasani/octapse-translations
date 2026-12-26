@@ -10,7 +10,7 @@
   "hint.gotIt": "Got it",
   "hint.welcome.openFolder": "Already have notes in Markdown? Pick their folder: Octapse uses the files where they are and changes nothing until you edit.",
   "hint.export.first": "Export makes a copy. Your note stays as it is; “with linked notes” copies the notes it links to as well.",
-  "hint.sync.first": "Sync copies this vault to a WebDAV server you choose, such as Nextcloud. Nothing leaves this device until you press Start.",
+  "hint.sync.first": "Sync copies this notes folder to a WebDAV server you choose, such as Nextcloud. Nothing leaves this device until you press Start.",
   "settings.tourHints": "Tutorial hints",
   "settings.tourHints.note": "A short tip the first time you open a few features."
 }

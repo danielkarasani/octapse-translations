@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Yeni not",
+  "notes.newName": "Not adı",
+  "notes.switchVaultFrom": "Not klasörünü değiştir (şu an açık: {name})",
+  "help.open": "Yardım",
+  "settings.open": "Ayarlar",
   "start.pinned": "Sabitlenenler",
   "start.recent": "Son açılanlar",
   "start.noPins": "Burada tutmak için bir notu menüsünden sabitle.",

@@ -1,0 +1,10 @@
+{
+  "quit.title": "En Timer lauft no",
+  "quit.since": "{task}, sit {time}",
+  "quit.stopSays": "«Stoppe und beände» schriibt d Ziit bis jetzt i dini Tagesnotiz.",
+  "quit.keepSays": "Wänn er wiiterlauft, zellt au d Ziit, wo Octapse zue isch. Mach Octapse hüt oder morn uf, zum en stoppe.",
+  "quit.pomodoroSays": "Wänn er wiiterlauft, gaht de Pomodoro wiiter, au wänn Octapse zue isch, und hört vo sälber uf.",
+  "quit.stop": "Stoppe und beände",
+  "quit.keep": "Wiiterlaufe laa",
+  "quit.failed": "De Timer hät sich nöd la stoppe, drum bliibt Octapse offe."
+}

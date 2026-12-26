@@ -1,0 +1,7 @@
+{
+  "folderNotes.legend": "Folder notes",
+  "folderNotes.on": "Open a folder’s own note from its name",
+  "folderNotes.hint": "A folder’s own note has the folder’s name and lies in it, such as Projects/Projects.md. The arrow and the icon still open and close the folder.",
+  "folderNotes.new": "New folder note",
+  "folderNotes.has": "opens its own note"
+}

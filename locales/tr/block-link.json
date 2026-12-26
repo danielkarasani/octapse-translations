@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "“{name}”: bu bloğun artık ^{id} kimliği var. Geri alma bağlantıyı kaldırır; başka bağlantılar kullanabileceği için kimlik kalır.",
+  "blockLink.noLink": "“{name}”: bloğun artık ^{id} kimliği var, ama imleç bu arada başka yerde olduğu için bağlantı yazılmadı.",
+  "blockLink.unsaved": "“{name}” açık ve kaydedilemedi. Hiçbir şey yazılmadı.",
+  "blockLink.changed": "“{name}” bu arada değişti. Hiçbir şey yazılmadı; bloğu yeniden seç.",
+  "blockLink.noPlace": "Buraya bir kimlik koymak notun okunuşunu değiştirirdi, bu yüzden hiçbir şey yazılmadı. Üstteki ya da alttaki bloğa bağlantı ver.",
+  "blockLink.busy": "Hiçbir şey yazılmadı: bir içe aktarma ya da geri yükleme sürüyor. Bitince yeniden dene.",
+  "blockLink.none": "Önce imleci bir bloğun metnine getir.",
+  "blockLink.reading": "Bu not yalnızca okumak için açık. Önce düzenlemeye geç.",
+  "blockLink.lone": "Bu dosya hiçbir not klasöründe değil, bu yüzden ona giden bağlantı olamaz.",
+  "blockLink.copied": "Bu bloğun bağlantısı kopyalandı",
+  "blockLink.copiedNew": "Bu bloğun bağlantısı kopyalandı. Bloğun artık ^{id} kimliği var.",
+  "blockLink.copiedHeading": "Bu başlığın bağlantısı kopyalandı",
+  "blockLink.earlier": "Daha önceki bir başlığın adı aynı ve bağlantı oraya giderdi. İmleci bu başlığın altındaki metne getir.",
+  "blockLink.badHeading": "Bir bağlantı bu başlığın adını içeremez ([ ] | ya da başta ^). İmleci altındaki metne getir."
+}

@@ -32,7 +32,6 @@
   "module.planner.name": "日程",
   "module.planner.about": "按你自己的顺序排列当天的任务队列，提供专注计时器，并在日记中记录用时。",
   "module.reminders.name": "提醒",
-  "module.reminders.about": "为带有 @remind 的任务在到期前发送通知。目前仅支持 Linux。",
   "module.today.name": "今天",
   "module.today.about": "一个视图看全天：今天的日记、专注列表和议程。",
   "module.typst.name": "Typst",

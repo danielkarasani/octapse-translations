@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Buscar con más precisión",
+  "searchOps.line": "palabras en una misma línea",
+  "searchOps.block": "palabras en un mismo párrafo",
+  "searchOps.section": "palabras bajo un mismo encabezado",
+  "searchOps.task": "palabras en una misma tarea",
+  "searchOps.taskTodo": "palabras en una tarea pendiente",
+  "searchOps.taskDone": "palabras en una tarea hecha",
+  "searchOps.has": "Solo notas con este contenido:",
+  "searchOps.minus": "Un signo menos delante excluye esas notas: {example}"
+}

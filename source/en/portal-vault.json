@@ -1,0 +1,4 @@
+{
+  "portalVault.focus": "Changes other programs make to your notes show when you come back to this window: the Flatpak sees only the folder you chose, and Linux does not report changes made to it from outside.",
+  "portalVault.live": "To see them at once, run this command in a terminal with your notes folder in it, restart Octapse and choose the folder again:"
+}

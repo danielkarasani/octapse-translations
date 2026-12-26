@@ -12,6 +12,8 @@
   "tasks.more": "Daha fazla göster",
   "tasks.repeated": "Bitti. Sonraki: {date}",
   "tasks.repeatedNoDate": "Bitti. Sonraki, bunun üstünde.",
+  "tasks.subtasksDone": "{count} alt görev de işaretlendi.",
+  "tasks.subtasksDone.one": "{count} alt görev de işaretlendi.",
   "tasks.undo": "Geri al",
   "tasks.undoChanged": "Not bu arada değişti; hiçbir şey geri alınmadı.",
   "tasks.dateMenu": "Tarih: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Artık planlı değil.",
   "tasks.dateSame": "Görevin tarihi zaten bu.",
   "tasks.dateBusy": "Bu notta ekranda olmayan kaydedilmemiş değişiklikler var. Notu aç, sonra yeniden dene.",
-  "tasks.dateRefused": "Bu tarih, satırın daha fazlasını değiştirmeden listeden değiştirilemez. Notta değiştir."
+  "tasks.dateRefused": "Bu tarih, satırın daha fazlasını değiştirmeden listeden değiştirilemez. Notta değiştir.",
+  "settings.ticks": "Görevleri işaretleme",
+  "settings.ticks.date": "Bir görev işaretlendiğinde tarihi yaz",
+  "settings.ticks.date.hint": "Obsidian’ın Tasks eklentisi gibi satırın sonuna ✅ ve günü ekler. Görev yeniden açılınca bu tarih kaldırılır.",
+  "settings.ticks.subtasks": "Bir görev işaretlenince alt görevleri de işaretle",
+  "settings.ticks.subtasks.hint": "Altında girintili duran her açık görev de işaretlenir; iptal edilenler kalır. Görev yeniden açılınca alt görevleri olduğu gibi kalır.",
+  "tasks.fields.changed": "Bu sayfayı açtığından beri alanlar başka yerde değişti, bu yüzden hiçbir şey kaydedilmedi. Onların yerine seninkileri koymak için yeniden kaydet. Önce diğerlerini görmek için ayarları kapatıp yeniden aç."
 }

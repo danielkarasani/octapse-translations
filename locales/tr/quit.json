@@ -1,0 +1,10 @@
+{
+  "quit.title": "Bir zamanlayıcı hâlâ çalışıyor",
+  "quit.since": "{task}, {time} saatinden beri",
+  "quit.stopSays": "“Durdur ve çık” şu ana kadarki süreyi günlük notuna yazar.",
+  "quit.keepSays": "Çalışmaya devam ederse Octapse kapalıyken geçen süre de sayılır. Durdurmak için Octapse’i bugün ya da yarın aç.",
+  "quit.pomodoroSays": "Çalışmaya devam ederse Pomodoro, Octapse kapalıyken sürer ve kendiliğinden biter.",
+  "quit.stop": "Durdur ve çık",
+  "quit.keep": "Çalışmaya devam etsin",
+  "quit.failed": "Zamanlayıcı durdurulamadı, bu yüzden Octapse açık kalıyor."
+}

@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Zobrazit",
+  "noteFilter.title": "Poznámky v seznamu",
+  "noteFilter.all": "Všechny poznámky",
+  "noteFilter.untagged": "Bez štítků",
+  "noteFilter.today": "Změněné dnes",
+  "noteFilter.only.untagged": "Jen poznámky bez štítků",
+  "noteFilter.only.today": "Jen poznámky změněné dnes",
+  "noteFilter.none.untagged": "Každá poznámka má štítek.",
+  "noteFilter.none.today": "Dnes nebyla změněna žádná poznámka.",
+  "noteFilter.showAll": "Zobrazit všechny poznámky",
+  "treeBadge.today": "{count} dnes",
+  "treeBadge.changed": "Změněno dnes: {count}",
+  "treeBadge.untagged": "{count} bez štítků",
+  "treeBadge.setting": "Zobrazovat čísla pod složkami"
+}

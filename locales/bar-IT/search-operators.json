@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Genauer suachn",
+  "searchOps.line": "Wörter in oaner Zeil",
+  "searchOps.block": "Wörter in oam Absatz",
+  "searchOps.section": "Wörter unter oaner Überschrift",
+  "searchOps.task": "Wörter in oaner Aufgab",
+  "searchOps.taskTodo": "Wörter in oaner offenen Aufgab",
+  "searchOps.taskDone": "Wörter in oaner erledigten Aufgab",
+  "searchOps.has": "Lei Notizn mit so an Inhalt:",
+  "searchOps.minus": "A Minus davor losst de Notizn weg: {example}"
+}

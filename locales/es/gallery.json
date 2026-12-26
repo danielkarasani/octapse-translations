@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Ver plantillas listas",
+  "gallery.preview": "Vista previa de «{name}»",
+  "gallery.sample": "Una nota nueva creada con esta plantilla se ve así:",
+  "gallery.into": "Las plantillas añadidas van a la carpeta «{folder}». Allí son notas tuyas, para cambiarlas como quieras.",
+  "gallery.makes": "Con la primera plantilla que añadas se crea la carpeta «{folder}». Allí son notas tuyas, para cambiarlas como quieras.",
+  "gallery.add": "Añadir a mis plantillas",
+  "gallery.addAs": "Añadir como «{name}»",
+  "gallery.there": "Ahí ya hay una nota llamada «{name}». Se queda como está.",
+  "gallery.added": "«{name}» ya es una de tus plantillas."
+}

@@ -1,0 +1,20 @@
+{
+  "ai.title": "Mantener lejos de la IA",
+  "ai.intro": "Ninguna función de IA de Octapse puede leer estas carpetas ni lo que contienen. Hoy nada lee tus notas con IA; esto vale para todo lo que pueda venir.",
+  "ai.none": "No se mantiene lejos ninguna carpeta.",
+  "ai.missing": "No se encuentra esta carpeta. Hasta que vuelva o la quites aquí, la IA no puede leer nada.",
+  "ai.remove": "Quitar «{name}»",
+  "ai.add": "Añadir carpeta…",
+  "ai.pick": "Mantener una carpeta lejos de la IA",
+  "ai.use": "Mantener lejos «{name}»",
+  "ai.useAll": "Mantener lejos toda la carpeta de notas",
+  "ai.moves": "Una carpeta que muevas o renombres en Octapse sigue lejos de la IA. Lo que saques de ella, no.",
+  "ai.oneNote": "Para una sola nota, abre su menú ⋯ y elige «{menu}».",
+  "ai.added": "«{name}» se mantiene ahora lejos de la IA.",
+  "ai.removed": "«{name}» ya no está en esta lista.",
+  "ai.noteHint": "Cuando está activado, ninguna función de IA de Octapse puede leer esta nota. Para carpetas enteras: «{settings}» → «{page}».",
+  "ai.held": "Quitada en otro dispositivo. Este dispositivo la mantiene apartada hasta que la permitas aquí.",
+  "ai.allow": "Permitir aquí",
+  "ai.lost": "Este dispositivo ya no puede leer qué carpetas ha mantenido apartadas. Hasta que empieces de nuevo, la IA no puede leer nada.",
+  "ai.again": "Empezar de nuevo"
+}

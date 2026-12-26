@@ -1,0 +1,14 @@
+{
+  "linkMode.showAs": "Show as",
+  "linkMode.text": "Text",
+  "linkMode.chip": "Chip",
+  "linkMode.card": "Card",
+  "linkMode.embed": "Embed",
+  "linkMode.now.text": "Shown as text",
+  "linkMode.now.chip": "Shown as a chip",
+  "linkMode.now.card": "Shown as a card",
+  "linkMode.now.embed": "Shown as an embed",
+  "linkMode.gone": "The link changed meanwhile. Open this again.",
+  "linkMode.noteChips": "Show links to notes as chips",
+  "linkMode.noteChips.hint": "An icon and the name in a small frame. Your notes stay as they are written."
+}

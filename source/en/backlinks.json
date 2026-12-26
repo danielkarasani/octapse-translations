@@ -17,5 +17,15 @@
   "mentions.changed": "This note changed; the list is updated",
   "mentions.noneLinked": "Nothing linked: the notes changed or could not be read; the list is updated",
   "mentions.next": "Link the next 500",
-  "mentions.notReady": "The index is still reading notes; try again in a moment"
+  "mentions.notReady": "The search data is still being built; try again in a moment",
+  "tagPage.open": "Open the page of #{tag}",
+  "tagPage.back": "Back to all tags",
+  "tagPage.note": "Note named after this tag",
+  "tagPage.several": "Notes named after this tag",
+  "tagPage.none": "No note is named after this tag yet.",
+  "tagPage.unnameable": "No note can be named after this tag: note names cannot hold #, [, ] or |.",
+  "tagPage.create": "Create note “{tag}”",
+  "tagPage.tagged": "Notes with this tag",
+  "tagPage.taggedBelow": "Notes with this tag or a tag below it",
+  "tagPage.empty": "No note has this tag now."
 }

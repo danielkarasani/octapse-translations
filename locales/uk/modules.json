@@ -32,7 +32,6 @@
   "module.planner.name": "Планувальник",
   "module.planner.about": "Черга дня у вашому порядку, таймер фокусу й облік часу у ваших щоденних нотатках.",
   "module.reminders.name": "Нагадування",
-  "module.reminders.about": "Сповіщає перед терміном завдання для завдань із @remind. Поки що Linux.",
   "module.today.name": "Сьогодні",
   "module.today.about": "Один вигляд для дня: сьогоднішня щоденна нотатка, список фокусу й порядок денний.",
   "module.typst.name": "Typst",

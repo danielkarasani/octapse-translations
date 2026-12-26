@@ -1,0 +1,10 @@
+{
+  "quit.title": "A Timer laft no",
+  "quit.since": "{task}, seit {time}",
+  "quit.stopSays": "„Stoppen und beenden“ schreibt de Zeit bis iatz in deine Togesnotiz.",
+  "quit.keepSays": "Wenn er weiterlaft, zählt a de Zeit, wo Octapse zua isch. Mach Octapse heit oder morgn au, um ihn zu stoppen.",
+  "quit.pomodoroSays": "Wenn er weiterlaft, geaht der Pomodoro weiter, wenn Octapse zua isch, und heart von selber au.",
+  "quit.stop": "Stoppen und beenden",
+  "quit.keep": "Weiterlafn lossn",
+  "quit.failed": "Der Timer hot si nit stoppen lossn, drum bleibt Octapse offn."
+}

@@ -37,7 +37,6 @@
   "search.fewerMatches": "收起部分匹配",
   "search.filters": "已启用的筛选",
   "search.removeFilter": "移除筛选“{name}”",
-  "tags.empty": "此笔记库中还没有标签。",
   "tags.list": "标签",
   "tags.expand": "展开 {tag}",
   "tags.collapse": "收起 {tag}",

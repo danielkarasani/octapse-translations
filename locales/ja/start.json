@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "新規ノート",
+  "notes.newName": "ノート名",
+  "notes.switchVaultFrom": "ノートフォルダを切り替え（現在：{name}）",
+  "help.open": "ヘルプ",
+  "settings.open": "設定",
   "start.pinned": "ピン留め",
   "start.recent": "最近",
   "start.noPins": "ノートのメニューからピン留めすると、ここに表示されます。",

@@ -1,0 +1,20 @@
+{
+  "ai.title": "Keep away from AI",
+  "ai.intro": "No AI feature of Octapse may read these folders, or anything inside them. Nothing reads your notes with AI today; this is for all that may come.",
+  "ai.none": "No folder is kept away.",
+  "ai.missing": "This folder cannot be found. Until it is back or you remove it here, AI may read nothing at all.",
+  "ai.held": "Removed on another device. This device keeps it away until you allow it here.",
+  "ai.allow": "Allow here",
+  "ai.lost": "This device can no longer read which folders it has kept away. Until you start again, AI may read nothing at all.",
+  "ai.again": "Start again",
+  "ai.remove": "Remove “{name}”",
+  "ai.add": "Add folder…",
+  "ai.pick": "Keep a folder away from AI",
+  "ai.use": "Keep “{name}” away",
+  "ai.useAll": "Keep the whole notes folder away",
+  "ai.moves": "A folder you move or rename in Octapse stays kept away. What you move out of it does not.",
+  "ai.oneNote": "For a single note, open its ⋯ menu and choose “{menu}”.",
+  "ai.added": "“{name}” is now kept away from AI.",
+  "ai.removed": "“{name}” is no longer in this list.",
+  "ai.noteHint": "When this is on, no AI feature of Octapse may read this note. For whole folders: “{settings}” → “{page}”."
+}

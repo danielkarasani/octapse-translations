@@ -1,0 +1,20 @@
+{
+  "ai.title": "Tieni lontano dall’IA",
+  "ai.intro": "Nessuna funzione IA di Octapse può leggere queste cartelle né ciò che contengono. Oggi nulla legge le tue note con l’IA; questo vale per tutto ciò che verrà.",
+  "ai.none": "Nessuna cartella è esclusa.",
+  "ai.missing": "Questa cartella non si trova. Finché non torna o non la rimuovi qui, l’IA non può leggere nulla.",
+  "ai.remove": "Rimuovi “{name}”",
+  "ai.add": "Aggiungi cartella…",
+  "ai.pick": "Tieni una cartella lontano dall’IA",
+  "ai.use": "Tieni lontano “{name}”",
+  "ai.useAll": "Tieni lontano l’intero vault",
+  "ai.moves": "Una cartella che sposti o rinomini in Octapse resta esclusa. Ciò che porti fuori da essa no.",
+  "ai.oneNote": "Per una singola nota, apri il suo menu ⋯ e scegli “{menu}”.",
+  "ai.added": "Ora “{name}” è lontano dall’IA.",
+  "ai.removed": "“{name}” non è più in questo elenco.",
+  "ai.noteHint": "Quando è attivo, nessuna funzione IA di Octapse può leggere questa nota. Per cartelle intere: “{settings}” → “{page}”.",
+  "ai.held": "Rimossa su un altro dispositivo. Questo dispositivo la tiene lontana finché non la consenti qui.",
+  "ai.allow": "Consenti qui",
+  "ai.lost": "Questo dispositivo non riesce più a leggere quali cartelle ha tenuto lontane. Finché non ricominci, l’IA non può leggere nulla.",
+  "ai.again": "Ricomincia"
+}

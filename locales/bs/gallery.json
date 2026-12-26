@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Pregledaj gotove šablone",
+  "gallery.preview": "Pregled „{name}”",
+  "gallery.sample": "Nova bilješka iz ovog šablona izgleda ovako:",
+  "gallery.into": "Dodani šabloni idu u folder „{folder}”. Tamo su tvoje vlastite bilješke i mijenjaš ih kako želiš.",
+  "gallery.makes": "S prvim šablonom koji dodaš nastaje folder „{folder}”. Tamo su tvoje vlastite bilješke i mijenjaš ih kako želiš.",
+  "gallery.add": "Dodaj mojim šablonima",
+  "gallery.addAs": "Dodaj kao „{name}”",
+  "gallery.there": "Bilješka s imenom „{name}” već je tamo. Ostaje kako jeste.",
+  "gallery.added": "„{name}” je sada jedan od tvojih šablona."
+}

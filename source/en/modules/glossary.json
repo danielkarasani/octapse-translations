@@ -1,0 +1,19 @@
+{
+  "symbols": "Symbols",
+  "from": "From {title}",
+  "also": "Also in {title}",
+  "inNote": "In this note",
+  "others": "Other symbols",
+  "noneHere": "This note uses none of the symbols below.",
+  "filter": "Find a symbol or meaning",
+  "found": "{count} found",
+  "notFound": "No symbol or meaning holds “{filter}”.",
+  "more": "Show more",
+  "noNote": "No note is open.",
+  "reading": "Reading…",
+  "failed": "The symbols could not be read.",
+  "empty": "No glossary reaches this note yet.",
+  "how": "To make one, write #glossary in a note and add a table: the symbol in the first column, what it means in the second. It counts for the notes in the same folder and in the folders below it.",
+  "example": "#glossary\n\n| Symbol | Meaning |\n|---|---|\n| T | temperature |\n| $\\eta$ | efficiency |",
+  "exampleLabel": "Example of a glossary note"
+}

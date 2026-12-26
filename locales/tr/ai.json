@@ -1,0 +1,20 @@
+{
+  "ai.title": "Yapay zekâdan uzak tut",
+  "ai.intro": "Octapse’in hiçbir yapay zekâ özelliği bu klasörleri ve içindekileri okuyamaz. Bugün notlarını yapay zekâyla okuyan bir şey yok; bu, ileride gelecek her şey için geçerlidir.",
+  "ai.none": "Uzak tutulan klasör yok.",
+  "ai.missing": "Bu klasör bulunamıyor. Geri gelene ya da sen onu buradan kaldırana kadar yapay zekâ hiçbir şey okuyamaz.",
+  "ai.remove": "“{name}” klasörünü kaldır",
+  "ai.add": "Klasör ekle…",
+  "ai.pick": "Bir klasörü yapay zekâdan uzak tut",
+  "ai.use": "“{name}” klasörünü uzak tut",
+  "ai.useAll": "Bütün not klasörünü uzak tut",
+  "ai.moves": "Octapse’te taşıdığın ya da yeniden adlandırdığın klasör uzak tutulmaya devam eder. İçinden çıkardıkların ise uzak tutulmaz.",
+  "ai.oneNote": "Tek bir not için ⋯ menüsünü aç ve “{menu}” öğesini seç.",
+  "ai.added": "“{name}” artık yapay zekâdan uzak tutuluyor.",
+  "ai.removed": "“{name}” artık bu listede değil.",
+  "ai.noteHint": "Bu açıkken Octapse’in hiçbir yapay zekâ özelliği bu notu okuyamaz. Bütün klasörler için: “{settings}” → “{page}”.",
+  "ai.held": "Başka bir cihazda kaldırıldı. Sen burada izin verene kadar bu cihaz onu uzak tutar.",
+  "ai.allow": "Burada izin ver",
+  "ai.lost": "Bu cihaz hangi klasörleri uzak tuttuğunu artık okuyamıyor. Yeniden başlayana kadar yapay zekâ hiçbir şey okuyamaz.",
+  "ai.again": "Yeniden başla"
+}

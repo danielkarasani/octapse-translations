@@ -37,7 +37,6 @@
   "search.fewerMatches": "Shfaq më pak përputhje",
   "search.filters": "Filtrat aktivë",
   "search.removeFilter": "Hiq filtrin {name}",
-  "tags.empty": "Ende nuk ka etiketa në këtë depo.",
   "tags.list": "Etiketat",
   "tags.expand": "Zgjero {tag}",
   "tags.collapse": "Palos {tag}",

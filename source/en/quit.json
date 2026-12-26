@@ -1,0 +1,10 @@
+{
+  "quit.title": "A timer is still running",
+  "quit.since": "{task}, since {time}",
+  "quit.stopSays": "“Stop and quit” writes the time up to now in your daily note.",
+  "quit.keepSays": "If it keeps running, the time while Octapse is closed counts too. Open Octapse today or tomorrow to stop it.",
+  "quit.pomodoroSays": "If it keeps running, the Pomodoro goes on while Octapse is closed and ends by itself.",
+  "quit.stop": "Stop and quit",
+  "quit.keep": "Keep running",
+  "quit.failed": "The timer could not be stopped, so Octapse stays open."
+}

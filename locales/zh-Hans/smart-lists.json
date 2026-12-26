@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "显示",
+  "noteFilter.title": "列表中显示的笔记",
+  "noteFilter.all": "所有笔记",
+  "noteFilter.untagged": "无标签",
+  "noteFilter.today": "今天修改",
+  "noteFilter.only.untagged": "仅无标签的笔记",
+  "noteFilter.only.today": "仅今天修改的笔记",
+  "noteFilter.none.untagged": "每条笔记都有标签。",
+  "noteFilter.none.today": "今天没有修改过笔记。",
+  "noteFilter.showAll": "显示所有笔记",
+  "treeBadge.today": "今天 {count}",
+  "treeBadge.changed": "今天修改 {count}",
+  "treeBadge.untagged": "无标签 {count}",
+  "treeBadge.setting": "在文件夹下显示数量"
+}

@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Показать",
+  "noteFilter.title": "Заметки в списке",
+  "noteFilter.all": "Все заметки",
+  "noteFilter.untagged": "Без тегов",
+  "noteFilter.today": "Изменённые сегодня",
+  "noteFilter.only.untagged": "Только заметки без тегов",
+  "noteFilter.only.today": "Только заметки, изменённые сегодня",
+  "noteFilter.none.untagged": "У каждой заметки есть тег.",
+  "noteFilter.none.today": "Сегодня не изменена ни одна заметка.",
+  "noteFilter.showAll": "Показать все заметки",
+  "treeBadge.today": "{count} сегодня",
+  "treeBadge.changed": "Изменено сегодня: {count}",
+  "treeBadge.untagged": "{count} без тегов",
+  "treeBadge.setting": "Показывать числа под папками"
+}

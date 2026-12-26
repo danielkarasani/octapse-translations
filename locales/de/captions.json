@@ -1,0 +1,12 @@
+{
+  "caption.command": "Bildunterschrift bearbeiten",
+  "caption.label": "Bildunterschrift",
+  "caption.save": "Speichern",
+  "caption.close": "Schließen",
+  "caption.none": "Setze den Cursor zuerst auf ein Bild",
+  "caption.reading": "Diese Notiz ist in der Leseansicht. Wechsle zum Bearbeiten und bearbeite dann die Bildunterschrift.",
+  "caption.gone": "Das Bild hat sich geändert: Öffne seine Bildunterschrift erneut.",
+  "caption.marks": "Eine Bildunterschrift kann hier kein |, [ oder ] enthalten",
+  "caption.slash": "Vor einer Breitenangabe kann eine Bildunterschrift nicht mit \\ enden",
+  "caption.number": "Eine Zahl allein würde als Breite des Bildes gelesen. Füge ein Wort hinzu."
+}

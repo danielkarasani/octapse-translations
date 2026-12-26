@@ -17,6 +17,9 @@
   "settings.preset.hint": "Die Farben der ganzen App, hell und dunkel. Jedes Farbschema bringt seinen eigenen Akzent mit; die Akzentfarben oben ersetzen ihn.",
   "settings.accent": "Akzentfarbe",
   "settings.accent.theme": "Aus dem Farbschema",
+  "settings.accent.system": "System",
+  "settings.accent.system.hint": "System übernimmt die Akzentfarbe dieses Geräts, dunkler oder heller, wo Text es braucht.",
+  "settings.accent.system.none": "Dieses Gerät nennt gerade keine Akzentfarbe, deshalb gilt die Standardfarbe.",
   "settings.accent.salmon": "Lachs",
   "settings.accent.amber": "Bernstein",
   "settings.accent.rose": "Rose",
@@ -40,5 +43,7 @@
   "settings.sidebarTabs.both": "Icons und Beschriftungen",
   "settings.sidebarTabs.labels": "Nur Beschriftungen",
   "settings.sidebarTabs.icons": "Nur Icons",
-  "settings.sidebarTabs.hint": "Für die Tabs über der Notizliste auf breiteren Bildschirmen. Auf dem Smartphone zeigt die Leiste unten immer Icons und Beschriftungen."
+  "settings.sidebarTabs.hint": "Für die Tabs über der Notizliste auf breiteren Bildschirmen. Auf dem Smartphone zeigt die Leiste unten immer Icons und Beschriftungen.",
+  "settings.preset.slate": "Schiefer",
+  "settings.preset.eink": "E-Ink"
 }

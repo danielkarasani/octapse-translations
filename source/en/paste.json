@@ -7,5 +7,17 @@
   "fold.unfoldAll": "Unfold all",
   "fold.nothingToFold": "Nothing in this note folds: headings with text under them, list items with nested lines and callouts with a fold mark do.",
   "fold.nothingFolded": "Nothing in this note is folded.",
-  "fold.allFolded": "Everything in this note that folds is folded."
+  "fold.allFolded": "Everything in this note that folds is folded.",
+  "file.page": "{name} › p. {page}",
+  "file.writing": "still being written",
+  "sound.from": "{name} from {time}",
+  "csv.show": "Show as table",
+  "csv.hide": "Hide table",
+  "csv.loading": "Reading the table…",
+  "csv.label": "Table {name}",
+  "csv.empty": "This file is empty.",
+  "csv.failed": "The table could not be read.",
+  "csv.cutRows": "Only the start of this file is shown: {count} rows.",
+  "csv.cutRows.one": "Only the start of this file is shown: 1 row.",
+  "csv.cutColumns": "Only the first {count} columns are shown."
 }

@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "表示",
+  "noteFilter.title": "一覧に表示するノート",
+  "noteFilter.all": "すべてのノート",
+  "noteFilter.untagged": "タグなし",
+  "noteFilter.today": "今日更新",
+  "noteFilter.only.untagged": "タグなしのノートのみ",
+  "noteFilter.only.today": "今日更新したノートのみ",
+  "noteFilter.none.untagged": "すべてのノートにタグがあります。",
+  "noteFilter.none.today": "今日更新したノートはありません。",
+  "noteFilter.showAll": "すべてのノートを表示",
+  "treeBadge.today": "今日 {count}",
+  "treeBadge.changed": "今日更新 {count}",
+  "treeBadge.untagged": "タグなし {count}",
+  "treeBadge.setting": "フォルダの下に数を表示"
+}

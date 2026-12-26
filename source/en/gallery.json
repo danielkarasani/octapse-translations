@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Browse ready templates",
+  "gallery.preview": "Preview of “{name}”",
+  "gallery.sample": "A new note made from this template looks like this:",
+  "gallery.into": "Added templates go into the folder “{folder}”. There they are your own notes, to change as you like.",
+  "gallery.makes": "With the first template you add, the folder “{folder}” is created. There they are your own notes, to change as you like.",
+  "gallery.add": "Add to my templates",
+  "gallery.addAs": "Add as “{name}”",
+  "gallery.there": "A note called “{name}” is there already. It stays as it is.",
+  "gallery.added": "“{name}” is now one of your templates."
+}

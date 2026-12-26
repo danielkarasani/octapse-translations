@@ -1,0 +1,21 @@
+{
+  "templates.command": "テンプレートからノートを作成",
+  "templates.from": "テンプレートから…",
+  "templates.newFrom": "「{name}」から新規ノート",
+  "templates.find": "テンプレートを検索",
+  "templates.list": "テンプレート",
+  "templates.folder": "テンプレートフォルダ: {folder}",
+  "templates.choose": "フォルダを選択…",
+  "templates.chooseTitle": "テンプレートのあるフォルダ",
+  "templates.use": "{name} を使う",
+  "templates.useTop": "ノートフォルダ自体を使う",
+  "templates.none": "テンプレートフォルダがまだ選ばれていません。テンプレートは普通のノートです。テンプレートを1つのフォルダに入れて、ここで選んでください。このデバイスに記憶されます。",
+  "templates.empty": "「{folder}」にノートがありません。テンプレートは普通のノートです。そこにノートを入れるか、別のフォルダを選んでください。",
+  "templates.noMatch": "「{query}」に一致するテンプレートはありません。",
+  "templates.places": "新しいノートでは {{title}}、{{date}}、{{time}} が置き換えられます。{{cursor}} は入力を始める位置です。",
+  "templates.more": "最初の {count} 件のテンプレートだけを表示しています。ほかのものを見るには、より小さいフォルダを選んでください。",
+  "templates.gone": "テンプレート「{name}」はもうありません。何も作成されませんでした。",
+  "templates.folderGone": "フォルダ「{folder}」が見つかりません。別のフォルダを選んでください。",
+  "templates.unsaved": "テンプレート「{name}」は開いていて、最後の変更を保存できませんでした。何も作成されていません。",
+  "templates.changed": "その間にテンプレートが変更されました。まだ何も作成されていません。現在の内容で使うには、もう一度「作成」を押してください。"
+}

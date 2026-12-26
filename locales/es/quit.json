@@ -1,0 +1,10 @@
+{
+  "quit.title": "Todavía hay un temporizador en marcha",
+  "quit.since": "{task}, desde las {time}",
+  "quit.stopSays": "«Detener y salir» escribe el tiempo hasta ahora en la nota del día.",
+  "quit.keepSays": "Si sigue en marcha, también cuenta el tiempo en que Octapse está cerrado. Abre Octapse hoy o mañana para detenerlo.",
+  "quit.pomodoroSays": "Si sigue en marcha, el Pomodoro continúa mientras Octapse está cerrado y termina solo.",
+  "quit.stop": "Detener y salir",
+  "quit.keep": "Dejar en marcha",
+  "quit.failed": "No se pudo detener el temporizador, así que Octapse sigue abierto."
+}

@@ -12,6 +12,8 @@
   "tasks.more": "さらに表示",
   "tasks.repeated": "完了しました。次：{date}",
   "tasks.repeatedNoDate": "完了しました。次のタスクは、その上にあります。",
+  "tasks.subtasksDone": "サブタスク {count} 件にもチェックを付けました。",
+  "tasks.subtasksDone.one": "サブタスク {count} 件にもチェックを付けました。",
   "tasks.undo": "元に戻す",
   "tasks.undoChanged": "ノートが途中で変更されたため、何も元に戻していません。",
   "tasks.dateMenu": "日付：{text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "予定を外しました。",
   "tasks.dateSame": "このタスクはすでにその日付です。",
   "tasks.dateBusy": "このノートには、画面に表示されていない未保存の変更があります。ノートを開いてから、もう一度お試しください。",
-  "tasks.dateRefused": "この日付は、行のほかの部分も変えないと、一覧からは変更できません。ノートで変更してください。"
+  "tasks.dateRefused": "この日付は、行のほかの部分も変えないと、一覧からは変更できません。ノートで変更してください。",
+  "settings.ticks": "タスクのチェック",
+  "settings.ticks.date": "タスクにチェックを付けたときに日付を書く",
+  "settings.ticks.date.hint": "Obsidian の Tasks プラグインと同じように、行の末尾に ✅ と日付を追加します。タスクを未完了に戻すと、その日付は削除されます。",
+  "settings.ticks.subtasks": "タスクにチェックを付けるとサブタスクにも付ける",
+  "settings.ticks.subtasks.hint": "その下に字下げされた未完了のタスクすべてにもチェックを付けます。キャンセルしたものはそのままです。タスクを未完了に戻しても、サブタスクは変わりません。",
+  "tasks.fields.changed": "このページを開いた後にフィールドが別の場所で変更されたため、何も保存しませんでした。もう一度保存すると、あなたの内容に置き換わります。先に変更後の内容を見るには、設定を閉じて開き直してください。"
 }

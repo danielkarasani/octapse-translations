@@ -1,0 +1,13 @@
+{
+  "sound.player": "Sound: {name}",
+  "sound.play": "Play",
+  "sound.pause": "Pause",
+  "sound.back": "Back 10 seconds",
+  "sound.backShort": "−10 s",
+  "sound.position": "Position",
+  "sound.time": "{at} of {length}",
+  "sound.speed": "Speed",
+  "sound.rate": "{n}×",
+  "sound.noDevice": "No sound output found",
+  "sound.failed": "This sound cannot be played here. Open it in another app through its name."
+}

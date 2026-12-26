@@ -12,6 +12,9 @@
   "tasks.more": "Prikaži više",
   "tasks.repeated": "Gotovo. Sljedeće: {date}",
   "tasks.repeatedNoDate": "Gotovo. Sljedeći je iznad njega.",
+  "tasks.subtasksDone": "Označeno i {count} podzadataka.",
+  "tasks.subtasksDone.one": "Označen i {count} podzadatak.",
+  "tasks.subtasksDone.few": "Označena i {count} podzadatka.",
   "tasks.undo": "Poništi",
   "tasks.undoChanged": "Bilješka se u međuvremenu promijenila; ništa nije poništeno.",
   "tasks.dateMenu": "Datum: {text}",
@@ -21,5 +24,11 @@
   "tasks.unplanned": "Više nije planirano.",
   "tasks.dateSame": "Zadatak već ima taj datum.",
   "tasks.dateBusy": "Ova bilješka ima nespremljene promjene koje nisu na zaslonu. Otvori bilješku, pa pokušaj ponovno.",
-  "tasks.dateRefused": "Ovaj datum nije moguće promijeniti s popisa bez promjene većeg dijela retka. Promijeni ga u bilješci."
+  "tasks.dateRefused": "Ovaj datum nije moguće promijeniti s popisa bez promjene većeg dijela retka. Promijeni ga u bilješci.",
+  "settings.ticks": "Označavanje zadataka",
+  "settings.ticks.date": "Upiši datum kad se zadatak označi",
+  "settings.ticks.date.hint": "Dodaje ✅ i dan na kraj retka, kao dodatak Tasks za Obsidian. Kad se zadatak ponovno otvori, taj se datum uklanja.",
+  "settings.ticks.subtasks": "Označavanje zadatka označava i njegove podzadatke",
+  "settings.ticks.subtasks.hint": "Označava se i svaki otvoreni zadatak uvučen ispod njega; otkazani ostaju. Kad se zadatak ponovno otvori, njegovi podzadaci ostaju kakvi jesu.",
+  "tasks.fields.changed": "Polja su promijenjena drugdje otkad je ova stranica otvorena, pa ništa nije spremljeno. Spremi ponovno da ih zamijeniš svojima. Da najprije vidiš druga polja, zatvori postavke i ponovno ih otvori."
 }

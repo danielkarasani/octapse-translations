@@ -1,0 +1,22 @@
+{
+  "backlinks.order": "Order",
+  "backlinks.sortBy": "Sort",
+  "backlinks.groupBy": "Group",
+  "backlinks.sort.path": "Path",
+  "backlinks.sort.name": "Name",
+  "backlinks.sort.modified": "Date changed",
+  "backlinks.sort.count": "Most links",
+  "backlinks.group.none": "No groups",
+  "backlinks.group.folder": "By folder",
+  "backlinks.group.note": "By note",
+  "backlinks.group.relation": "By relation",
+  "backlinks.topFolder": "Top of the vault",
+  "backlinks.asTree": "As tree",
+  "backlinks.linksOf": "Links of {title}",
+  "backlinks.above": "Already above",
+  "backlinks.branchNone": "No links to other notes",
+  "backlinks.onCanvas": "Canvas",
+  "backlinks.canvasOff": "Canvases open with the Canvas module: switch it on in Settings → Modules",
+  "backlinks.groupLinks": "{count} links",
+  "backlinks.groupLinks.one": "1 link"
+}

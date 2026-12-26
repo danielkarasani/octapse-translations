@@ -12,6 +12,8 @@
   "tasks.more": "Afficher plus",
   "tasks.repeated": "Terminée. Prochaine : {date}",
   "tasks.repeatedNoDate": "Terminée. La suivante est juste au-dessus.",
+  "tasks.subtasksDone": "{count} sous-tâches cochées aussi.",
+  "tasks.subtasksDone.one": "{count} sous-tâche cochée aussi.",
   "tasks.undo": "Annuler",
   "tasks.undoChanged": "La note a changé entre-temps ; rien n’a été annulé.",
   "tasks.dateMenu": "Date : {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "N’est plus planifiée.",
   "tasks.dateSame": "La tâche a déjà cette date.",
   "tasks.dateBusy": "Cette note a des modifications non enregistrées qui ne sont pas à l’écran. Ouvrir la note, puis réessayer.",
-  "tasks.dateRefused": "Cette date ne peut pas être changée depuis la liste sans modifier davantage la ligne. La changer dans la note."
+  "tasks.dateRefused": "Cette date ne peut pas être changée depuis la liste sans modifier davantage la ligne. La changer dans la note.",
+  "settings.ticks": "Cocher des tâches",
+  "settings.ticks.date": "Écrire la date quand une tâche est cochée",
+  "settings.ticks.date.hint": "Ajoute ✅ et le jour à la fin de la ligne, comme l’extension Tasks pour Obsidian. Rouvrir la tâche retire cette date.",
+  "settings.ticks.subtasks": "Cocher une tâche coche ses sous-tâches",
+  "settings.ticks.subtasks.hint": "Chaque tâche ouverte en retrait sous elle est cochée aussi ; les tâches annulées restent. Rouvrir la tâche laisse ses sous-tâches telles quelles.",
+  "tasks.fields.changed": "Les champs ont été modifiés ailleurs depuis l’ouverture de cette page, rien n’a donc été enregistré. Enregistrez de nouveau pour les remplacer par les vôtres. Pour voir d’abord les autres, fermez les réglages et rouvrez-les."
 }

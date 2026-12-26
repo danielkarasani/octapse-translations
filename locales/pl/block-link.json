@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "„{name}”: ten blok ma teraz ID ^{id}. Cofnięcie usuwa link; ID zostaje, bo mogą go używać inne linki.",
+  "blockLink.noLink": "„{name}”: blok ma teraz ID ^{id}, ale nie zapisano linku, bo kursor jest już gdzie indziej.",
+  "blockLink.unsaved": "Notatka „{name}” jest otwarta i nie udało się jej zapisać. Niczego nie zapisano.",
+  "blockLink.changed": "Notatka „{name}” zmieniła się w międzyczasie. Niczego nie zapisano; wybierz blok ponownie.",
+  "blockLink.noPlace": "ID w tym miejscu zmieniłoby sposób odczytu notatki, więc niczego nie zapisano. Połącz blok powyżej lub poniżej.",
+  "blockLink.busy": "Niczego nie zapisano: trwa import lub przywracanie. Spróbuj ponownie po zakończeniu.",
+  "blockLink.none": "Najpierw ustaw kursor w tekście bloku.",
+  "blockLink.reading": "Ta notatka jest otwarta tylko do odczytu. Najpierw przełącz na edycję.",
+  "blockLink.lone": "Ten plik jest poza folderami notatek, więc żaden link do niego nie prowadzi.",
+  "blockLink.copied": "Skopiowano link do tego bloku",
+  "blockLink.copiedNew": "Skopiowano link do tego bloku. Blok ma teraz ID ^{id}.",
+  "blockLink.copiedHeading": "Skopiowano link do tego nagłówka",
+  "blockLink.earlier": "Wcześniejszy nagłówek ma tę samą nazwę i link prowadziłby do niego. Ustaw kursor w tekście pod tym nagłówkiem.",
+  "blockLink.badHeading": "Link nie może zawierać nazwy tego nagłówka ([ ] | lub ^ na początku). Ustaw kursor w tekście pod nim."
+}

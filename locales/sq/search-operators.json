@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Kërko më saktë",
+  "searchOps.line": "fjalë në një rresht",
+  "searchOps.block": "fjalë në një paragraf",
+  "searchOps.section": "fjalë nën një titull",
+  "searchOps.task": "fjalë në një detyrë",
+  "searchOps.taskTodo": "fjalë në një detyrë të hapur",
+  "searchOps.taskDone": "fjalë në një detyrë të kryer",
+  "searchOps.has": "Vetëm shënime me këtë përmbajtje:",
+  "searchOps.minus": "Një minus përpara i lë jashtë ato shënime: {example}"
+}

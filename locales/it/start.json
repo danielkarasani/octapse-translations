@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nuova nota",
+  "notes.newName": "Nome della nota",
+  "notes.switchVaultFrom": "Cambia vault (aperto ora: {name})",
+  "help.open": "Aiuto",
+  "settings.open": "Impostazioni",
   "start.pinned": "Fissate",
   "start.recent": "Recenti",
   "start.noPins": "Fissa una nota dal suo menu per tenerla qui.",

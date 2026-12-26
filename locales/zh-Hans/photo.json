@@ -1,0 +1,20 @@
+{
+  "photo.open": "详细信息",
+  "photo.openOf": "{name} 的详细信息",
+  "photo.title": "照片详细信息",
+  "photo.size": "大小",
+  "photo.pixels": "{width} × {height} 像素",
+  "photo.taken": "拍摄时间",
+  "photo.camera": "相机",
+  "photo.lens": "镜头",
+  "photo.exposure": "曝光",
+  "photo.seconds": "{time} 秒",
+  "photo.place": "地点",
+  "photo.noPlace": "此文件未保存地点。",
+  "photo.unreadPlace": "此文件可能包含 Octapse 无法读取为坐标的地点。",
+  "photo.copyPlace": "复制坐标",
+  "photo.copied": "已复制坐标",
+  "photo.copyFailed": "无法复制。请选中坐标并复制。",
+  "photo.export": "若要分享时不带地点和相机信息，请导出笔记：副本中不含这些信息，导出结果会列出无法清除的照片。此文件保持不变。",
+  "photo.none": "无法从此文件读取详细信息。"
+}

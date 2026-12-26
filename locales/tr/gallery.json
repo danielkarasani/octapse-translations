@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Hazır şablonlara göz at",
+  "gallery.preview": "“{name}” önizlemesi",
+  "gallery.sample": "Bu şablondan yapılan yeni bir not şöyle görünür:",
+  "gallery.into": "Eklenen şablonlar “{folder}” klasörüne gider. Orada senin kendi notlarındır, istediğin gibi değiştir.",
+  "gallery.makes": "Eklediğin ilk şablonla “{folder}” klasörü oluşturulur. Orada senin kendi notlarındır, istediğin gibi değiştir.",
+  "gallery.add": "Şablonlarıma ekle",
+  "gallery.addAs": "“{name}” adıyla ekle",
+  "gallery.there": "“{name}” adlı bir not orada zaten var. Olduğu gibi kalır.",
+  "gallery.added": "“{name}” artık şablonlarından biri."
+}

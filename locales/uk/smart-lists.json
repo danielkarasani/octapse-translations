@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Показати",
+  "noteFilter.title": "Нотатки у списку",
+  "noteFilter.all": "Усі нотатки",
+  "noteFilter.untagged": "Без тегів",
+  "noteFilter.today": "Змінені сьогодні",
+  "noteFilter.only.untagged": "Лише нотатки без тегів",
+  "noteFilter.only.today": "Лише нотатки, змінені сьогодні",
+  "noteFilter.none.untagged": "Кожна нотатка має тег.",
+  "noteFilter.none.today": "Сьогодні не змінено жодної нотатки.",
+  "noteFilter.showAll": "Показати всі нотатки",
+  "treeBadge.today": "{count} сьогодні",
+  "treeBadge.changed": "Змінено сьогодні: {count}",
+  "treeBadge.untagged": "{count} без тегів",
+  "treeBadge.setting": "Показувати числа під папками"
+}

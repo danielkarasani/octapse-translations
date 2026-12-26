@@ -1,0 +1,20 @@
+{
+  "photo.open": "Ayrıntılar",
+  "photo.openOf": "Ayrıntılar: {name}",
+  "photo.title": "Fotoğraf ayrıntıları",
+  "photo.size": "Boyut",
+  "photo.pixels": "{width} × {height} piksel",
+  "photo.taken": "Çekildiği tarih",
+  "photo.camera": "Kamera",
+  "photo.lens": "Lens",
+  "photo.exposure": "Pozlama",
+  "photo.seconds": "{time} sn",
+  "photo.place": "Yer",
+  "photo.noPlace": "Bu dosyada kayıtlı bir yer yok.",
+  "photo.unreadPlace": "Bu dosyada Octapse’in koordinat olarak okuyamadığı bir yer bulunabilir.",
+  "photo.copyPlace": "Koordinatları kopyala",
+  "photo.copied": "Koordinatlar kopyalandı",
+  "photo.copyFailed": "Kopyalanamadı. Koordinatları seçip kopyalayın.",
+  "photo.export": "Yer ve kamera bilgisi olmadan paylaşmak için notu dışa aktarın: kopyalarda bunlar bulunmaz; dışa aktarma, temizleyemediği her fotoğrafı belirtir. Bu dosya olduğu gibi kalır.",
+  "photo.none": "Bu dosyadan ayrıntı okunamadı."
+}

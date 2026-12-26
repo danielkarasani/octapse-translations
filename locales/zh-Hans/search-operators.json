@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "更精确地搜索",
+  "searchOps.line": "同一行中的词",
+  "searchOps.block": "同一段落中的词",
+  "searchOps.section": "同一标题下的词",
+  "searchOps.task": "同一任务中的词",
+  "searchOps.taskTodo": "未完成任务中的词",
+  "searchOps.taskDone": "已完成任务中的词",
+  "searchOps.has": "仅限包含以下内容的笔记：",
+  "searchOps.minus": "在前面加减号可排除这些笔记：{example}"
+}

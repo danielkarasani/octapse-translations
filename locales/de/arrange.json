@@ -1,0 +1,22 @@
+{
+  "backlinks.order": "Reihenfolge",
+  "backlinks.sortBy": "Sortieren",
+  "backlinks.groupBy": "Gruppieren",
+  "backlinks.sort.path": "Pfad",
+  "backlinks.sort.name": "Name",
+  "backlinks.sort.modified": "Änderungsdatum",
+  "backlinks.sort.count": "Meiste Links",
+  "backlinks.group.none": "Keine Gruppen",
+  "backlinks.group.folder": "Nach Ordner",
+  "backlinks.group.note": "Nach Notiz",
+  "backlinks.group.relation": "Nach Beziehung",
+  "backlinks.topFolder": "Oberste Ebene",
+  "backlinks.asTree": "Als Baum",
+  "backlinks.linksOf": "Links von {title}",
+  "backlinks.above": "Steht schon darüber",
+  "backlinks.branchNone": "Keine Links auf andere Notizen",
+  "backlinks.onCanvas": "Canvas",
+  "backlinks.canvasOff": "Ein Canvas öffnet sich mit dem Modul Canvas: Schalte es unter Einstellungen → Module ein",
+  "backlinks.groupLinks": "{count} Links",
+  "backlinks.groupLinks.one": "1 Link"
+}

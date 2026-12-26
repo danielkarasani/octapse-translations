@@ -1,0 +1,21 @@
+{
+  "templates.command": "Vytvořit poznámku ze šablony",
+  "templates.from": "Ze šablony…",
+  "templates.newFrom": "Nová poznámka z „{name}“",
+  "templates.find": "Najít šablonu",
+  "templates.list": "Šablony",
+  "templates.folder": "Složka se šablonami: {folder}",
+  "templates.choose": "Vybrat složku…",
+  "templates.chooseTitle": "Složka s vašimi šablonami",
+  "templates.use": "Použít {name}",
+  "templates.useTop": "Použít samotné úložiště",
+  "templates.none": "Zatím není vybrána složka se šablonami. Šablona je obyčejná poznámka: dejte šablony do jedné složky a vyberte ji zde. Toto zařízení si ji zapamatuje.",
+  "templates.empty": "Ve složce „{folder}“ nejsou žádné poznámky. Šablona je obyčejná poznámka: dejte tam nějakou, nebo vyberte jinou složku.",
+  "templates.noMatch": "Dotazu „{query}“ neodpovídá žádná šablona.",
+  "templates.places": "V nové poznámce se doplní {{title}}, {{date}} a {{time}}. {{cursor}} je místo, kde začnete psát.",
+  "templates.more": "Zobrazuje se jen prvních {count} šablon. Chcete-li vidět ostatní, vyberte menší složku.",
+  "templates.gone": "Šablona „{name}“ už neexistuje. Nic nebylo vytvořeno.",
+  "templates.folderGone": "Složka „{folder}“ nebyla nalezena. Vyberte jinou.",
+  "templates.unsaved": "Šablona „{name}“ je otevřená a její poslední změny se nepodařilo uložit. Nic nebylo vytvořeno.",
+  "templates.changed": "Šablona se mezitím změnila. Zatím nebylo nic vytvořeno: stisknutím Vytvořit ji použijete v nynější podobě."
+}

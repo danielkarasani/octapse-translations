@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "„{name}“: Der Block hot iatz de ID ^{id}. Rückgängig nimmt den Link zruck; de ID bleibt, weil ondere Links sie brauchn kennen.",
+  "blockLink.noLink": "„{name}“: Der Block hot iatz de ID ^{id}, ober es isch koan Link gschriebn wordn, weil der Cursor derweil woonderscht isch.",
+  "blockLink.unsaved": "„{name}“ isch offn und hot nit gspeichert werdn kennen. Es isch nix gschriebn wordn.",
+  "blockLink.changed": "„{name}“ hot sich derweil gändert. Es isch nix gschriebn wordn; wähl den Block nomol.",
+  "blockLink.noPlace": "A ID tat do ändern, wia de Notiz glesn werd, drum isch nix gschriebn wordn. Verlink den Block drüber oder drunter.",
+  "blockLink.busy": "Es isch nix gschriebn wordn: A Import oder a Wiederherstellung lauft. Probier’s nomol, wenn’s fertig isch.",
+  "blockLink.none": "Setz den Cursor zerscht in Text van an Block.",
+  "blockLink.reading": "De Notiz isch lei zun Lesn offn. Wechsl zerscht zun Bearbeitn.",
+  "blockLink.lone": "De Datei liegt außerholb von jedn Notizordner, drum führt koan Link zu ihr.",
+  "blockLink.copied": "Link zu den Block kopiert",
+  "blockLink.copiedNew": "Link zu den Block kopiert. Der Block hot iatz de ID ^{id}.",
+  "blockLink.copiedHeading": "Link zu der Überschrift kopiert",
+  "blockLink.earlier": "A frühere Überschrift hoaßt gleich, und der Link tat dorthin führn. Setz den Cursor in Text unter der Überschrift.",
+  "blockLink.badHeading": "A Link konn den Nomen van der Überschrift nit enthaltn ([ ] | oder ^ am Onfong). Setz den Cursor in Text drunter."
+}

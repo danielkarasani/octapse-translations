@@ -1,0 +1,21 @@
+{
+  "templates.command": "Notiz aus Vorlog onlegn",
+  "templates.from": "Aus Vorlog…",
+  "templates.newFrom": "Neue Notiz aus „{name}“",
+  "templates.find": "Vorlog suachn",
+  "templates.list": "Vorlogn",
+  "templates.folder": "Vorlognordner: {folder}",
+  "templates.choose": "Ordner wähln…",
+  "templates.chooseTitle": "Ordner mit deine Vorlogn",
+  "templates.use": "{name} verwendn",
+  "templates.useTop": "In Notizordner selber verwendn",
+  "templates.none": "Es isch no koa Vorlognordner gwählt. A Vorlog isch a gonz normale Notiz: Leg deine Vorlogn in an Ordner und wähl ihn do. Des Gerät merkt sich ihn.",
+  "templates.empty": "In „{folder}“ sein koane Notizn. A Vorlog isch a gonz normale Notiz: Leg oane dort eini oder wähl an ondern Ordner.",
+  "templates.noMatch": "Koa Vorlog passt zu „{query}“.",
+  "templates.places": "In der neuen Notiz werdn {{title}}, {{date}} und {{time}} ersetzt. Ba {{cursor}} fongsch on zu schreibn.",
+  "templates.more": "Lei die erschtn {count} Vorlogn werdn onzoag. Wähl an kloanern Ordner, um die ondern zu segn.",
+  "templates.gone": "Die Vorlog „{name}“ gibt’s nimmer. Es isch nix onglegt wordn.",
+  "templates.folderGone": "Der Ordner „{folder}“ isch net gfundn wordn. Wähl an ondern.",
+  "templates.unsaved": "Die Vorlog „{name}“ isch offn, und die letztn Änderungen hobm nit gspeichert werdn kennen. Es isch nix onglegt wordn.",
+  "templates.changed": "Die Vorlog isch inzwischn gändert wordn. Es isch no nix onglegt: Druck nomol „Onlegn“, um sie so zu verwendn, wia sie iatz isch."
+}

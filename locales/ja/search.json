@@ -37,7 +37,6 @@
   "search.fewerMatches": "表示する一致を減らす",
   "search.filters": "有効な絞り込み",
   "search.removeFilter": "絞り込み {name} を解除",
-  "tags.empty": "このノートフォルダには、まだタグがありません。",
   "tags.list": "タグ",
   "tags.expand": "{tag} を展開",
   "tags.collapse": "{tag} を折りたたむ",

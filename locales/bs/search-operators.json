@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Traži preciznije",
+  "searchOps.line": "riječi u jednom redu",
+  "searchOps.block": "riječi u jednom pasusu",
+  "searchOps.section": "riječi pod jednim naslovom",
+  "searchOps.task": "riječi u jednom zadatku",
+  "searchOps.taskTodo": "riječi u otvorenom zadatku",
+  "searchOps.taskDone": "riječi u završenom zadatku",
+  "searchOps.has": "Samo bilješke s ovakvim sadržajem:",
+  "searchOps.minus": "Minus ispred izostavlja te bilješke: {example}"
+}

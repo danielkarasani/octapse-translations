@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Zeige",
+  "noteFilter.title": "Notize i de Lischte",
+  "noteFilter.all": "Alli Notize",
+  "noteFilter.untagged": "Ohni Tag",
+  "noteFilter.today": "Hüt gänderet",
+  "noteFilter.only.untagged": "Nur Notize ohni Tag",
+  "noteFilter.only.today": "Nur hüt gändereti Notize",
+  "noteFilter.none.untagged": "Jedi Notiz het en Tag.",
+  "noteFilter.none.today": "Hüt isch kei Notiz gänderet worde.",
+  "noteFilter.showAll": "Alli Notize zeige",
+  "treeBadge.today": "{count} hüt",
+  "treeBadge.changed": "{count} hüt gänderet",
+  "treeBadge.untagged": "{count} ohni Tag",
+  "treeBadge.setting": "Zahle under Ordner zeige"
+}

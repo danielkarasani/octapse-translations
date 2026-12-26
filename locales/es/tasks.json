@@ -12,6 +12,8 @@
   "tasks.more": "Mostrar más",
   "tasks.repeated": "Hecha. Siguiente: {date}",
   "tasks.repeatedNoDate": "Hecha. La siguiente está encima.",
+  "tasks.subtasksDone": "También se marcaron {count} subtareas.",
+  "tasks.subtasksDone.one": "También se marcó {count} subtarea.",
   "tasks.undo": "Deshacer",
   "tasks.undoChanged": "La nota cambió entretanto; no se deshizo nada.",
   "tasks.dateMenu": "Fecha: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Ya no está planificada.",
   "tasks.dateSame": "La tarea ya tiene esa fecha.",
   "tasks.dateBusy": "Esta nota tiene cambios sin guardar que no están en pantalla. Abre la nota e inténtalo de nuevo.",
-  "tasks.dateRefused": "Esta fecha no se puede cambiar desde la lista sin cambiar más de la línea. Cámbiala en la nota."
+  "tasks.dateRefused": "Esta fecha no se puede cambiar desde la lista sin cambiar más de la línea. Cámbiala en la nota.",
+  "settings.ticks": "Marcar tareas",
+  "settings.ticks.date": "Escribir la fecha al marcar una tarea",
+  "settings.ticks.date.hint": "Añade ✅ y el día al final de la línea, como el plugin Tasks para Obsidian. Al volver a abrir la tarea se quita esa fecha.",
+  "settings.ticks.subtasks": "Marcar una tarea marca sus subtareas",
+  "settings.ticks.subtasks.hint": "También se marca cada tarea abierta con sangría debajo de ella; las canceladas se quedan igual. Al volver a abrir la tarea, sus subtareas quedan como están.",
+  "tasks.fields.changed": "Los campos se cambiaron en otro lugar desde que abriste esta página, así que no se guardó nada. Guarda de nuevo para poner los tuyos en su lugar. Para ver antes los otros, cierra los ajustes y vuelve a abrirlos."
 }

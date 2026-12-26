@@ -1,0 +1,16 @@
+{
+  "blockLink.written": "„{name}“: Dieser Block hat jetzt die ID ^{id}. Rückgängig nimmt den Link zurück; die ID bleibt, weil andere Links sie nutzen können.",
+  "blockLink.noLink": "„{name}“: Der Block hat jetzt die ID ^{id}, aber es wurde kein Link geschrieben, weil der Cursor inzwischen woanders steht.",
+  "blockLink.unsaved": "„{name}“ ist offen und konnte nicht gespeichert werden. Es wurde nichts geschrieben.",
+  "blockLink.changed": "„{name}“ hat sich zwischenzeitlich geändert. Es wurde nichts geschrieben; wähle den Block noch einmal.",
+  "blockLink.noPlace": "Eine ID würde hier ändern, wie die Notiz gelesen wird, deshalb wurde nichts geschrieben. Verlinke den Block darüber oder darunter.",
+  "blockLink.busy": "Es wurde nichts geschrieben: Ein Import oder eine Wiederherstellung läuft. Versuche es danach erneut.",
+  "blockLink.none": "Setze den Cursor zuerst in den Text eines Blocks.",
+  "blockLink.reading": "Diese Notiz ist nur zum Lesen geöffnet. Wechsle zuerst zum Bearbeiten.",
+  "blockLink.lone": "Diese Datei liegt außerhalb jedes Notizordners, deshalb führt kein Link zu ihr.",
+  "blockLink.copied": "Link zu diesem Block kopiert",
+  "blockLink.copiedNew": "Link zu diesem Block kopiert. Der Block hat jetzt die ID ^{id}.",
+  "blockLink.copiedHeading": "Link zu dieser Überschrift kopiert",
+  "blockLink.earlier": "Eine frühere Überschrift heißt genauso, und der Link würde dorthin führen. Setze den Cursor in den Text unter dieser Überschrift.",
+  "blockLink.badHeading": "Ein Link kann den Namen dieser Überschrift nicht enthalten ([ ] | oder ^ am Anfang). Setze den Cursor in den Text darunter."
+}

@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Przeglądaj gotowe szablony",
+  "gallery.preview": "Podgląd „{name}”",
+  "gallery.sample": "Tak wygląda nowa notatka z tego szablonu:",
+  "gallery.into": "Dodane szablony trafiają do folderu „{folder}”. Tam są twoimi własnymi notatkami i możesz je dowolnie zmieniać.",
+  "gallery.makes": "Z pierwszym dodanym szablonem powstanie folder „{folder}”. Tam są twoimi własnymi notatkami i możesz je dowolnie zmieniać.",
+  "gallery.add": "Dodaj do moich szablonów",
+  "gallery.addAs": "Dodaj jako „{name}”",
+  "gallery.there": "Notatka o nazwie „{name}” już tam jest. Zostaje bez zmian.",
+  "gallery.added": "„{name}” jest teraz jednym z twoich szablonów."
+}

@@ -121,5 +121,17 @@
   "ranking.orderFailed": "Die Reihenfolge des Ordners konnte nicht geschrieben werden: {error}",
   "ranking.rankingOf": "Ranking von „{name}“",
   "ranking.continueRanking": "Ranking fortsetzen",
-  "ranking.noteNotSaved": "Das Ranking öffnet sich, sobald diese Notiz gespeichert ist."
+  "ranking.noteNotSaved": "Das Ranking öffnet sich, sobald diese Notiz gespeichert ist.",
+  "ranking.topNotes": "Beste Notizen",
+  "ranking.topCount": "{count} Notizen",
+  "ranking.topCount.one": "1 Notiz",
+  "ranking.topFewer": "Eine Notiz weniger",
+  "ranking.topMore": "Eine Notiz mehr",
+  "ranking.pinTop": "An Startseite anheften",
+  "ranking.openTop": "Zusammen öffnen, jede in einem Tab",
+  "ranking.pinnedTop": "{count} Notizen an die Startseite angeheftet.",
+  "ranking.pinnedTop.one": "1 Notiz an die Startseite angeheftet.",
+  "ranking.pinnedBefore": "Diese Notizen sind schon angeheftet.",
+  "ranking.pinFailed": "Das Anheften ließ sich nicht speichern: {error}",
+  "ranking.openedTop": "{count} Notizen sind geöffnet. Wechsle zwischen ihnen über „Offene Notizen“ im Menü der Notiz."
 }

@@ -1,0 +1,11 @@
+{
+  "gallery.command": "浏览现成的模板",
+  "gallery.preview": "“{name}”的预览",
+  "gallery.sample": "用这个模板新建的笔记是这样的：",
+  "gallery.into": "添加的模板会放进文件夹“{folder}”。在那里它们就是你自己的笔记，可以随意修改。",
+  "gallery.makes": "添加第一个模板时，会创建文件夹“{folder}”。在那里它们就是你自己的笔记，可以随意修改。",
+  "gallery.add": "添加到我的模板",
+  "gallery.addAs": "添加为“{name}”",
+  "gallery.there": "那里已经有一条名为“{name}”的笔记。它会保持不变。",
+  "gallery.added": "“{name}”现在是你的模板之一。"
+}

@@ -12,6 +12,8 @@
   "tasks.more": "Mostrar mais",
   "tasks.repeated": "Concluída. Próxima: {date}",
   "tasks.repeatedNoDate": "Concluída. A próxima está acima dela.",
+  "tasks.subtasksDone": "{count} subtarefas também foram marcadas.",
+  "tasks.subtasksDone.one": "{count} subtarefa também foi marcada.",
   "tasks.undo": "Desfazer",
   "tasks.undoChanged": "A nota mudou nesse meio-tempo; nada foi desfeito.",
   "tasks.dateMenu": "Data: {text}",
@@ -21,5 +23,11 @@
   "tasks.unplanned": "Não está mais planejada.",
   "tasks.dateSame": "A tarefa já tem essa data.",
   "tasks.dateBusy": "Esta nota tem alterações não salvas que não estão na tela. Abra a nota e tente de novo.",
-  "tasks.dateRefused": "Esta data não pode ser alterada pela lista sem mudar mais da linha. Altere-a na nota."
+  "tasks.dateRefused": "Esta data não pode ser alterada pela lista sem mudar mais da linha. Altere-a na nota.",
+  "settings.ticks": "Marcar tarefas",
+  "settings.ticks.date": "Escrever a data quando uma tarefa é marcada",
+  "settings.ticks.date.hint": "Adiciona ✅ e o dia no fim da linha, como o plugin Tasks para Obsidian. Reabrir a tarefa remove essa data.",
+  "settings.ticks.subtasks": "Marcar uma tarefa marca suas subtarefas",
+  "settings.ticks.subtasks.hint": "Cada tarefa aberta recuada abaixo dela também é marcada; as canceladas ficam como estão. Reabrir a tarefa deixa suas subtarefas como estão.",
+  "tasks.fields.changed": "Os campos foram alterados em outro lugar desde que você abriu esta página, por isso nada foi salvo. Salve de novo para colocar os seus no lugar deles. Para ver os outros antes, feche as configurações e abra-as de novo."
 }

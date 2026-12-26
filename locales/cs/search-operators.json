@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Hledat přesněji",
+  "searchOps.line": "slova na jednom řádku",
+  "searchOps.block": "slova v jednom odstavci",
+  "searchOps.section": "slova pod jedním nadpisem",
+  "searchOps.task": "slova v jednom úkolu",
+  "searchOps.taskTodo": "slova v otevřeném úkolu",
+  "searchOps.taskDone": "slova v hotovém úkolu",
+  "searchOps.has": "Jen poznámky s tímto obsahem:",
+  "searchOps.minus": "Minus vpředu tyto poznámky vynechá: {example}"
+}

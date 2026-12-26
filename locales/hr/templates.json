@@ -1,0 +1,21 @@
+{
+  "templates.command": "Stvori bilješku iz predloška",
+  "templates.from": "Iz predloška…",
+  "templates.newFrom": "Nova bilješka iz „{name}”",
+  "templates.find": "Pronađi predložak",
+  "templates.list": "Predlošci",
+  "templates.folder": "Mapa s predlošcima: {folder}",
+  "templates.choose": "Odaberi mapu…",
+  "templates.chooseTitle": "Mapa s tvojim predlošcima",
+  "templates.use": "Koristi {name}",
+  "templates.useTop": "Koristi samo spremište",
+  "templates.none": "Mapa s predlošcima još nije odabrana. Predložak je obična bilješka: stavi predloške u jednu mapu i odaberi je ovdje. Ovaj je uređaj pamti.",
+  "templates.empty": "U „{folder}” nema bilješki. Predložak je obična bilješka: stavi neku tamo ili odaberi drugu mapu.",
+  "templates.noMatch": "Nijedan predložak ne odgovara upitu „{query}”.",
+  "templates.places": "U novoj bilješci popunjavaju se {{title}}, {{date}} i {{time}}. {{cursor}} je mjesto gdje počinješ pisati.",
+  "templates.more": "Prikazano je samo prvih {count} predložaka. Odaberi manju mapu da vidiš ostale.",
+  "templates.gone": "Predloška „{name}” više nema. Ništa nije stvoreno.",
+  "templates.folderGone": "Mapa „{folder}” nije pronađena. Odaberi drugu.",
+  "templates.unsaved": "Predložak „{name}” je otvoren, a njegove posljednje promjene nisu se mogle spremiti. Ništa nije stvoreno.",
+  "templates.changed": "Predložak je u međuvremenu promijenjen. Još ništa nije stvoreno: pritisni ponovno Stvori da ga koristiš kakav je sada."
+}

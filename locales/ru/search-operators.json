@@ -1,0 +1,11 @@
+{
+  "searchOps.title": "Искать точнее",
+  "searchOps.line": "слова в одной строке",
+  "searchOps.block": "слова в одном абзаце",
+  "searchOps.section": "слова под одним заголовком",
+  "searchOps.task": "слова в одной задаче",
+  "searchOps.taskTodo": "слова в открытой задаче",
+  "searchOps.taskDone": "слова в выполненной задаче",
+  "searchOps.has": "Только заметки с таким содержимым:",
+  "searchOps.minus": "Минус впереди исключает эти заметки: {example}"
+}

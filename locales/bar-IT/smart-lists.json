@@ -1,0 +1,16 @@
+{
+  "noteFilter.show": "Zoagn",
+  "noteFilter.title": "Notizn in da Listn",
+  "noteFilter.all": "Olle Notizn",
+  "noteFilter.untagged": "Ohne Tag",
+  "noteFilter.today": "Heit gändert",
+  "noteFilter.only.untagged": "Lei Notizn ohne Tag",
+  "noteFilter.only.today": "Lei heit gänderte Notizn",
+  "noteFilter.none.untagged": "Jede Notiz hot an Tag.",
+  "noteFilter.none.today": "Heit isch koane Notiz gändert wordn.",
+  "noteFilter.showAll": "Olle Notizn zoagn",
+  "treeBadge.today": "{count} heit",
+  "treeBadge.changed": "{count} heit gändert",
+  "treeBadge.untagged": "{count} ohne Tag",
+  "treeBadge.setting": "Zohln unter Ordner zoagn"
+}

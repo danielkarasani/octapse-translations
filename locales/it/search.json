@@ -37,7 +37,6 @@
   "search.fewerMatches": "Mostra meno corrispondenze",
   "search.filters": "Filtri attivi",
   "search.removeFilter": "Rimuovi il filtro {name}",
-  "tags.empty": "Ancora nessun tag in questo vault.",
   "tags.list": "Tag",
   "tags.expand": "Espandi {tag}",
   "tags.collapse": "Comprimi {tag}",

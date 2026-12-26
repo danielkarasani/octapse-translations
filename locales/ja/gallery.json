@@ -1,0 +1,11 @@
+{
+  "gallery.command": "用意されたテンプレートを見る",
+  "gallery.preview": "「{name}」のプレビュー",
+  "gallery.sample": "このテンプレートから作った新しいノートの例：",
+  "gallery.into": "追加したテンプレートはフォルダ「{folder}」に入ります。そこでは自分のノートなので、自由に変更できます。",
+  "gallery.makes": "最初のテンプレートを追加すると、フォルダ「{folder}」が作成されます。そこでは自分のノートなので、自由に変更できます。",
+  "gallery.add": "自分のテンプレートに追加",
+  "gallery.addAs": "「{name}」として追加",
+  "gallery.there": "「{name}」という名前のノートがすでにあります。そのまま残ります。",
+  "gallery.added": "「{name}」が自分のテンプレートに加わりました。"
+}

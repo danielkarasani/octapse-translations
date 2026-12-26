@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nová poznámka",
+  "notes.newName": "Název poznámky",
+  "notes.switchVaultFrom": "Přepnout úložiště (nyní otevřené: {name})",
+  "help.open": "Nápověda",
+  "settings.open": "Nastavení",
   "start.pinned": "Připnuté",
   "start.recent": "Nedávné",
   "start.noPins": "Připni poznámku z její nabídky a zůstane tady.",

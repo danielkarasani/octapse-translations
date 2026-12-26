@@ -18,5 +18,20 @@
   "drag.link.self": "Eine Notiz kann nicht auf sich selbst verlinken",
   "drag.link.moved": "Die Notiz hat sich inzwischen geändert. Lege sie noch einmal ab.",
   "drag.link.menu": "Link in geöffnete Notiz einfügen",
-  "drag.sheet.place": "{title}, {n} von {size}"
+  "drag.sheet.place": "{title}, {n} von {size}",
+  "drag.folders.hint": "Zum Verschieben auf einem Ordner ablegen",
+  "drag.folders.many": "{count} Notizen in „{folder}“ verschieben?",
+  "drag.folders.many.one": "{count} Notiz in „{folder}“ verschieben?",
+  "drag.resize.list": "Breite der Notizliste",
+  "drag.resize.side": "Breite des Seitenpanels",
+  "drag.resize.split": "Teilung zwischen den Notizen",
+  "tabs.all": "Alle Tabs",
+  "tabs.search": "Tabs durchsuchen",
+  "tabs.openCount": "Offene Tabs ({count})",
+  "tabs.closed": "Zuletzt geschlossen",
+  "tabs.offScreen": "nicht sichtbar",
+  "tabs.noMatch": "Kein Tab passt zu „{query}“.",
+  "tabs.nothingClosed": "Kein geschlossener Tab zum erneuten Öffnen.",
+  "command.searchTabs": "Tabs durchsuchen",
+  "command.reopenTab": "Geschlossenen Tab wieder öffnen"
 }

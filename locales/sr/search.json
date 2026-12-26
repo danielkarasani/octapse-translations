@@ -40,7 +40,6 @@
   "search.fewerMatches": "Прикажи мање погодака",
   "search.filters": "Активни филтери",
   "search.removeFilter": "Уклони филтер {name}",
-  "tags.empty": "У овом складишту још нема ознака.",
   "tags.list": "Ознаке",
   "tags.expand": "Рашири {tag}",
   "tags.collapse": "Скупи {tag}",

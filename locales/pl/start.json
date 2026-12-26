@@ -1,4 +1,9 @@
 {
+  "notes.newTitle": "Nowa notatka",
+  "notes.newName": "Nazwa notatki",
+  "notes.switchVaultFrom": "Zmień folder notatek (otwarty: {name})",
+  "help.open": "Pomoc",
+  "settings.open": "Ustawienia",
   "start.pinned": "Przypięte",
   "start.recent": "Ostatnie",
   "start.noPins": "Przypnij notatkę z jej menu, aby trzymać ją tutaj.",

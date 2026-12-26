@@ -1,0 +1,11 @@
+{
+  "gallery.command": "Pregledaj gotove predloške",
+  "gallery.preview": "Pregled „{name}”",
+  "gallery.sample": "Nova bilješka iz ovog predloška izgleda ovako:",
+  "gallery.into": "Dodani predlošci idu u mapu „{folder}”. Ondje su tvoje vlastite bilješke i mijenjaš ih kako želiš.",
+  "gallery.makes": "S prvim predloškom koji dodaš nastaje mapa „{folder}”. Ondje su tvoje vlastite bilješke i mijenjaš ih kako želiš.",
+  "gallery.add": "Dodaj mojim predlošcima",
+  "gallery.addAs": "Dodaj kao „{name}”",
+  "gallery.there": "Bilješka s imenom „{name}” već je ondje. Ostaje kako jest.",
+  "gallery.added": "„{name}” je sada jedan od tvojih predložaka."
+}
