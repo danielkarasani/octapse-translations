@@ -4,9 +4,10 @@ Exported from the app; do not edit here. Each file is a flat JSON object, key â†
 
 ## Re-run the export
 
+In the app's repository, with a clone of this one beside it:
+
 ```
-git clone --depth 1 https://github.com/danielkarasani/octapse ../octapse
-node tools/export.mjs ../octapse
+node tools/i18n/export.mjs ../octapse-translations
 ```
 
-`en.ts` becomes `core.json`; `en-<area>.ts` becomes `<area>.json`. Keys keep the app's order. The script only reads the `.ts` files as text; it runs none of their code.
+`en.ts` becomes `core.json`, `en-<area>.ts` becomes `<area>.json`, the texts of a module become `modules/<id>.json`. Keys keep the app's order.
